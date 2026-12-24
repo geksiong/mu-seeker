@@ -2,7 +2,7 @@
 title: "Theravada: the path step by step"
 summary: What the oldest living school believes, what it hopes for, and exactly what its meditators do.
 group: schools
-order: 28
+order: 33
 next:
   - early
   - pure-land

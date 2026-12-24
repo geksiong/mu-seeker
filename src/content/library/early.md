@@ -2,7 +2,7 @@
 title: The early discourses
 summary: "Six talks that Zen takes for granted: suffering, non-self, the arrow, the middle, mindfulness, and the questions the Buddha left alone."
 group: texts
-order: 3
+order: 4
 next:
   - heart
   - platform
@@ -40,7 +40,7 @@ This is remembered as the first talk, given to five former companions in a deer 
 - It can end. This is to be **realised**.
 - There is a path, with eight parts: view, intention, speech, action, livelihood, effort, mindfulness and concentration. This is to be **practised**.
 
-The tasks matter. The truths are not four beliefs to sign up to. They are closer to a doctor's diagnosis, cause, prognosis and treatment.
+(Each part is explained in [The four truths and the eightfold path](/library/path/).) The tasks matter. The truths are not four beliefs to sign up to. They are closer to a doctor's diagnosis, cause, prognosis and treatment.
 
 ## The characteristic of not-self
 

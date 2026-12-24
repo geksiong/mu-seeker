@@ -2,7 +2,7 @@
 title: Women in Zen
 summary: Teachers, nuns and laywomen from China to the present, and why you may not have heard of them.
 group: history
-order: 48
+order: 54
 next:
   - vimalakirti
   - story
@@ -78,7 +78,7 @@ Some of his later writings, addressed to monks, seem to give monastic life a hig
 
 In modern Japan nuns had to campaign for access to higher training, for ranks equal to those of priests and for the right to lead ordinary temples. Most of this was won only during the 20th century, and in practice the numbers are still very uneven.
 
-In the West the picture changed quickly. Jiyu Kennett, an Englishwoman who trained in Japan, founded Shasta Abbey in California in 1970. Maurine Stuart taught Rinzai Zen in Massachusetts. Charlotte Joko Beck, who came to Zen in her forties, wrote some of the clearest books there are about practice and ordinary life. Many Western centres today are led by women. They also did much of the work of exposing teachers who abused their students, and of writing the rules that now protect people.
+In the [West](/library/west/) the picture changed quickly. Jiyu Kennett, an Englishwoman who trained in Japan, founded Shasta Abbey in California in 1970. Maurine Stuart taught Rinzai Zen in Massachusetts. Charlotte Joko Beck, who came to Zen in her forties, wrote some of the clearest books there are about practice and ordinary life. Many Western centres today are led by women. Women also did much of the work of [speaking out](/library/west/) about teachers who abused their students.
 
 Several Zen communities have added women's names to the lineage that they chant each morning, which for centuries was a list of men only.
 

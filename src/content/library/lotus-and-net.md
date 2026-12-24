@@ -2,7 +2,7 @@
 title: "Tiantai, Huayan and Nichiren"
 summary: Two great Chinese visions of how everything fits together, and the Japanese prophet who put one of them into seven syllables.
 group: schools
-order: 32
+order: 37
 next:
   - lotus
   - one-buddhism

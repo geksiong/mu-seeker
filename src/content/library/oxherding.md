@@ -2,7 +2,7 @@
 title: The Ten Ox-Herding Pictures
 summary: The whole path in ten images, with what each stage looks like in practice.
 group: texts
-order: 14
+order: 15
 next:
   - koans
   - linji

@@ -2,7 +2,7 @@
 title: The Record of Linji, and why he shouts
 summary: What the founder of Rinzai was actually teaching, with the shouting explained.
 group: texts
-order: 12
+order: 13
 next:
   - koans
   - beat

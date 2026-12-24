@@ -2,7 +2,7 @@
 title: The schools of Zen
 summary: Rinzai, Sōtō, Ōbaku and the newer lines. How they really differ, what is only stereotype, and what it means for a beginner.
 group: schools
-order: 35
+order: 40
 next:
   - korea-vietnam
   - starting
@@ -65,7 +65,7 @@ Japanese Rinzai monks were fascinated and a little shocked. The newcomers pushed
 
 In 1954 Yasutani Haku'un, a Sōtō priest who had also trained in koans, broke away and founded what is now called Sanbō Zen. It is small in Japan. But several of the people who brought Zen to the West came through it or were shaped by it. It opened koan training to lay people, including women, foreigners and practising Christians.
 
-So a "Zen centre" in Europe or America may well combine Sōtō sitting with Rinzai koans, and tell you that this is simply Zen. That is no problem, but it is worth knowing. It is also worth knowing that Yasutani published ugly nationalist and antisemitic views during the war, for which his successors have apologised. See [Story and history](/library/story/).
+So a "Zen centre" in Europe or America may well combine Sōtō sitting with Rinzai koans, and tell you that this is simply Zen. That is no problem, but it is worth knowing. It is also worth knowing that Yasutani published ugly [nationalist and antisemitic views](https://tricycle.org/magazine/yasutani-roshi-hardest-koan/) during the war, for which a successor [apologised in 2000](https://en.wikipedia.org/wiki/Hakuun_Yasutani). See [Story and history](/library/story/).
 
 ## Outside Japan
 
@@ -73,7 +73,7 @@ In China, Korea and Vietnam the division between Rinzai and Sōtō hardly matter
 
 ## What they agree on
 
-It is easy to lose sight of this. Both chant the [Heart Sutra](/library/heart/). Both take the same precepts and the same four vows. Both sit for long hours, clean, cook and beg. Both say that you should not cling to awakening, and that you should not settle for anything less. Dōgen collected three hundred koans. Hakuin told people to keep sitting after kenshō until the day they died.
+It is easy to lose sight of this. Both chant the [Heart Sutra](/library/heart/). Both take the same precepts and the same [four vows](/library/bodhisattva/). Both sit for long hours, clean, cook and beg. Both say that you should not cling to awakening, and that you should not settle for anything less. Dōgen collected three hundred koans. Hakuin told people to keep sitting after kenshō until the day they died.
 
 A fair summary would be that Rinzai stresses the *sudden* and Sōtō the *already*, and that each needs the other to stay healthy.
 

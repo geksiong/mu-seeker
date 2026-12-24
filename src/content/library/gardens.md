@@ -2,7 +2,7 @@
 title: Zen gardens
 summary: Rock, gravel and moss. Who really made them, why “Zen garden” is a young phrase, and how to look at one.
 group: arts
-order: 40
+order: 45
 next:
   - work
   - wabi-sabi

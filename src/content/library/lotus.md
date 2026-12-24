@@ -2,7 +2,7 @@
 title: The Lotus and Flower Garland Sutras
 summary: "Two giants in the background: skilful means, and a universe in every speck of dust."
 group: texts
-order: 8
+order: 9
 next:
   - emptiness
   - platform
@@ -32,6 +32,8 @@ Neither of these is a "Zen sutra", but they shaped the world that Chinese and Ja
 **The jewel in the robe.** A man sleeps at a friend's house. The friend sews a priceless jewel into his clothes and leaves on business. The man wakes, wanders and lives in poverty, without knowing what he carries.
 
 **The timeless Buddha.** The sutra also reveals that the Buddha did not awaken for the first time under the tree. He has been awake for an unimaginable age, and only seems to pass away so that people will not take him for granted.
+
+**The one who hears.** Chapter 25 is about [Guanyin](/library/bodhisattva/), the bodhisattva of compassion, who takes whatever form will help and answers whoever calls. It circulated as a sutra of its own, and is chanted in Zen temples to this day. For many people in East Asia it is the part of the Lotus that they know.
 
 Hakuin is said to have found the Lotus disappointing when he read it as a young man, because it seemed to be nothing but parables. He took it up again at forty-one, heard a cricket, and wept aloud as he understood it. He dated his mature freedom from that night. Dōgen quotes it more than any other sutra.
 

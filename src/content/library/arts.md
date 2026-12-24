@@ -2,7 +2,7 @@
 title: Zen and the arts
 summary: Ink, tea, gardens, haiku and archery. What Zen really gave them, and how much of “Zen art” is a modern idea.
 group: arts
-order: 37
+order: 42
 next:
   - wabi-sabi
   - tea
@@ -73,7 +73,7 @@ The Japanese scholar Shōji Yamada looked into it. Awa, it turned out, had never
 
 In ordinary Japan, archery was a sport and a discipline that few people connected with Zen. The connection travelled to the West, and then back to Japan, where the book was translated and admired.
 
-Herrigel may still have learned something true about effort and letting go. See [No-mind](/library/no-mind/). But he found what he came for, which is always a reason to look twice. He was also, back in Germany, a member of the Nazi party. The arts of egolessness do not guarantee anything.
+Herrigel may still have learned something true about effort and letting go. See [No-mind](/library/no-mind/). But he found what he came for, which is always a reason to look twice. He was also, back in Germany, [a member of the Nazi party](https://en.wikipedia.org/wiki/Eugen_Herrigel). The arts of egolessness do not guarantee anything.
 
 ## Where the idea came from
 

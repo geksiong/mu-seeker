@@ -2,7 +2,7 @@
 title: Work and ordinary life
 summary: Why Zen monks sweep, cook and dig, and what it would mean to wash a bowl as if it mattered.
 group: practice
-order: 26
+order: 31
 next:
   - dogen
   - starting

@@ -2,7 +2,7 @@
 title: The Lankavatara Sutra
 summary: "Mind, projection and the turning around: the difficult book Bodhidharma is said to have carried."
 group: texts
-order: 7
+order: 8
 next:
   - buddha-nature
   - modern

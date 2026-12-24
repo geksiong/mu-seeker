@@ -2,7 +2,7 @@
 title: How can it all be Buddhism?
 summary: Silent sitting, calling on a saviour, imagining yourself as a god. What, if anything, holds these together?
 group: schools
-order: 33
+order: 38
 next:
   - choosing
   - reading

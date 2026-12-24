@@ -13,6 +13,9 @@ const articles = readdirSync(new URL('../../src/content/library', import.meta.ur
 });
 const pages = new Set(['/', '/zen/', '/trace/', '/compare/', '/journal/', '/library/', '/inquire/', '/sit/',
   ...articles.map(a => `/library/${a.id}/`), ...ids('experiments').map(i => `/inquire/${i}/`), ...ids('sits').map(i => `/sit/${i}/`)]);
+/* Links may also point at a section of an article, by its heading. */
+for (const { id, body } of articles) for (const [, heading] of body.matchAll(/^##+ (.+)$/gm))
+  pages.add(`/library/${id}/#${heading.toLowerCase().replace(/[^\p{L}\p{N} -]/gu, '').replace(/ /g, '-')}`);
 
 describe('articles', () => {
   it.each(articles)('$id links only to pages that exist', ({ body, read }) => {

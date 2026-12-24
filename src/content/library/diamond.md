@@ -2,7 +2,7 @@
 title: The Diamond Sutra
 summary: A conversation about how to help everyone without believing in anyone.
 group: texts
-order: 5
+order: 6
 next:
   - platform
   - emptiness
@@ -43,7 +43,7 @@ One formula appears again and again, in slightly varying words. What the Buddha 
 - On examination there is no fixed, separate thing matching the word.
 - So we can go on using the word, knowing that it is a word.
 
-The third step is the one people miss. The sutra does not finish at "there are no persons". It gives you the ordinary world back, held more loosely. A Zen saying makes the same move: first mountains are mountains, then they are not mountains, then they are mountains again.
+The third step is the one people miss. The sutra does not finish at "there are no persons". It gives you the ordinary world back, held more loosely. A [Zen saying](/library/awakening/#mountains-and-rivers) makes the same move: first mountains are mountains, then they are not mountains, then they are mountains again.
 
 ## The raft
 

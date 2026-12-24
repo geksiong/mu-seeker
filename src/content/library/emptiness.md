@@ -2,7 +2,7 @@
 title: Emptiness
 summary: Empty of what? The most important word in Zen, and the easiest to get wrong.
 group: ideas
-order: 16
+order: 18
 next:
   - heart
   - nonself

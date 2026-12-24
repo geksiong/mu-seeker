@@ -2,7 +2,7 @@
 title: The way of tea
 summary: Boiling water, making tea and drinking it. How that became a practice, what happens in the room, and what it shares with Zen.
 group: arts
-order: 39
+order: 44
 next:
   - wabi-sabi
   - work
@@ -38,7 +38,7 @@ Every movement has been fixed in advance: how to fold the cloth, where to put do
 
 **As a party.** Warriors and merchants took it up in a different spirit, with tasting contests, gambling, and displays of costly Chinese porcelain.
 
-**As a path.** In the 15th century Murata Jukō moved it into a small room, and began to use plain local pots next to the imported ones. Tradition says that he studied with the unconventional Zen master Ikkyū, who told him that the Buddha's teaching is also found in tea. Historians are not sure that this happened. Takeno Jōō carried on in the 16th century, and his student Sen no Rikyū (1522 to 1591) gave the way of tea the form that it still has. The taste they developed is called [wabi](/library/wabi-sabi/).
+**As a path.** In the 15th century Murata Jukō moved it into a small room, and began to use plain local pots next to the imported ones. Tradition says that he studied with the unconventional Zen master [Ikkyū](/library/bankei-ikkyu/), who told him that the Buddha's teaching is also found in tea. Historians are not sure that this happened. Takeno Jōō carried on in the 16th century, and his student Sen no Rikyū (1522 to 1591) gave the way of tea the form that it still has. The taste they developed is called [wabi](/library/wabi-sabi/).
 
 ## Rikyū's secret
 

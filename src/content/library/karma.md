@@ -2,7 +2,7 @@
 title: Karma and rebirth
 summary: Not fate, and not a cosmic court. What the teachings say, where Zen teachers differ, and whether you have to believe it.
 group: ideas
-order: 22
+order: 25
 next:
   - nonself
   - early

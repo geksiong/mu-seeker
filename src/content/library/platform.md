@@ -2,7 +2,7 @@
 title: "The Platform Sutra: an introduction"
 summary: Huineng’s life and teaching, what “no-thought” means, and who may have written it.
 group: texts
-order: 9
+order: 10
 next:
   - platform-text
   - story

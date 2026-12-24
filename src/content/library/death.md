@@ -2,7 +2,7 @@
 title: Death and impermanence
 summary: What Zen does with the one thing nobody gets round, from a mustard seed to the poems monks wrote on their last day.
 group: ideas
-order: 21
+order: 24
 next:
   - karma
   - dogen

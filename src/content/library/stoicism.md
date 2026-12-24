@@ -2,7 +2,7 @@
 title: Zen and Stoicism
 summary: Two practical arts of living, one built on reason and the other on seeing through the reasoner.
 group: beside
-order: 43
+order: 48
 next:
   - modern
   - early

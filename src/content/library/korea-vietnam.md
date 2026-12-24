@@ -2,7 +2,7 @@
 title: Zen in Korea and Vietnam
 summary: Two living traditions that are often left out. A question carried for three months, and an emperor who went up a mountain.
 group: schools
-order: 36
+order: 41
 next:
   - koans
   - women
@@ -65,7 +65,7 @@ Korean Seon has survived a great deal. A Confucian dynasty restricted Buddhism f
 
 In the West, Korean Zen is known mostly through Seung Sahn (1927 to 2004), who arrived in the United States in 1972 and repaired washing machines in a laundromat while he learned English. His English stayed short, and he made a teaching out of it: "Only don't know." His Kwan Um School has centres in many countries.
 
-In 1988 he admitted to sexual relationships with several students, although he was understood to be a celibate monk. Some students left. The school later adopted an ethics policy. The advice on teachers in [Starting to sit](/library/starting/) applies to every tradition, and to the charming ones most of all.
+In the late 1980s it became known that he had had [sexual relationships with students](https://info-buddhism.com/Encountering_the_Shadow_in_Buddhist_America_Katy-Butler.html), although he was understood to be a celibate monk, and he [admitted it](https://en.wikipedia.org/wiki/Seungsahn). Some students left. The school later adopted an ethics policy. The advice on teachers in [Starting to sit](/library/starting/) applies to every tradition, and to the charming ones most of all.
 
 ## Vietnam
 

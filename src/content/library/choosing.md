@@ -2,7 +2,7 @@
 title: Do you have to choose?
 summary: Whether a Zen student should stick to Zen, when other schools can really help, and when mixing does harm.
 group: schools
-order: 34
+order: 39
 next:
   - starting
   - buddhist-schools
@@ -69,7 +69,7 @@ So the traditional answer might be put like this: be broad in what you learn and
 
 Zen leaves a lot unsaid. There are times when a Zen student should look next door, and a good Zen teacher will send you there.
 
-**You do not know the basics.** Zen texts take the four noble truths, the precepts and the [teachings on non-self](/library/nonself/) for granted. The [early discourses](/library/early/) and Theravada teachers explain them step by step.
+**You do not know the basics.** Zen texts take the four noble truths, the [precepts](/library/precepts/) and the [teachings on non-self](/library/nonself/) for granted. The [early discourses](/library/early/) and Theravada teachers explain them step by step.
 
 **Your mind will not settle at all.** "Just sit" can be useless advice for a very scattered mind. A few months of careful breath meditation in the Theravada style is an excellent foundation, and nobody will think less of you.
 

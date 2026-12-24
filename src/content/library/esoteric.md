@@ -2,7 +2,7 @@
 title: "The esoteric path: Tibet and Shingon"
 summary: Mantras, mudras, mandalas and deities. What they are for, how the practice actually works, and why much of it is kept private.
 group: schools
-order: 30
+order: 35
 next:
   - mantra
   - lotus-and-net
@@ -81,7 +81,7 @@ The most approachable Shingon practice is *ajikan*. You sit in front of a scroll
 
 "Esoteric" means that you need a teacher and permission. The reasons given are sensible. Images of rage and sex are easy to misunderstand, and strong methods can hurt people who are not ready.
 
-It has a cost as well. Students take vows of loyalty to a teacher whom they are told to see as a buddha. Some well-known lamas have used this to abuse people sexually and financially, and secrecy protected them. The Dalai Lama has said that students should examine a teacher for years before accepting one, and that misconduct should be made public. If you feel drawn to this path, take him at his word.
+It has a cost as well. Students take vows of loyalty to a teacher whom they are told to see as a buddha. It has been abused. In 2017 eight long-standing students of Sogyal Rinpoche, author of *The Tibetan Book of Living and Dying*, accused him in an open letter of physical, sexual and emotional abuse. He retired, and a law firm engaged by his own organisation [upheld most of the allegations](https://en.wikipedia.org/wiki/Sogyal_Rinpoche). He said that he had never acted from a selfish or harmful motive. The Dalai Lama has said that students should examine a teacher for years before accepting one, and that misconduct should be made public. If you feel drawn to this path, take him at his word.
 
 ## Beside Zen
 

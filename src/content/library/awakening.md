@@ -2,11 +2,14 @@
 title: Awakening
 summary: What kenshō and satori are said to be, what they are not, and why Zen teachers are wary of people who claim them.
 group: practice
-order: 24
+order: 28
 next:
   - hakuin
   - oxherding
 read:
+  - title: Translations of the mountains and rivers saying
+    note: Suzuki, Watts and others side by side, with the Chinese. (The page dates Weixin to the 9th century. His teacher lived in the 11th.)
+    url: https://terebess.hu/zen/qingyuan.html
   - title: Philip Kapleau, The Three Pillars of Zen
     note: Contains first-hand accounts of kenshō by modern lay people. They made the book famous, and have also given many readers the wrong thing to hope for.
   - title: "Victor Sōgen Hori, Kōan and Kenshō in the Rinzai Zen Curriculum"
@@ -62,6 +65,29 @@ The trigger is often trivial. Traditional stories mention a pebble striking bamb
 An old argument in Zen asks whether awakening is sudden or gradual. The answer that most of the tradition came to is: both. The [Korean](/library/korea-vietnam/) master Jinul put it as *sudden awakening, gradual cultivation*. The sun comes up all at once, but the frost takes the morning to melt. A baby is completely human at birth, and still has to grow up.
 
 So in Rinzai training kenshō is close to the beginning. After it come many years of koans, whose purpose is largely to find the places where the insight does not yet reach. In the [ox-herding pictures](/library/oxherding/) the ox is first seen in picture three, and there are ten. [Hakuin](/library/hakuin/) had his first opening at about 24, thought that nobody had seen so deeply in centuries, and then took nearly twenty more years to find out what was missing.
+
+## Mountains and rivers
+
+The best-known description of the whole course is only a few lines long. It comes from Qingyuan Weixin, a little-known Chinese master of the Song dynasty, speaking to his monks. This is translated for this app from the Chinese.
+
+> Thirty years ago, before I had practised Zen,\
+> I saw mountains as mountains and rivers as rivers.\
+> Later I met a good teacher in person and found a way in.\
+> Then I saw that mountains are not mountains and rivers are not rivers.\
+> Now I have found a place to rest, and as before\
+> I see mountains simply as mountains, and rivers simply as rivers.
+
+**At first** a mountain is a mountain. This is how we all start. The world is made of separate things with names on them, and I am another separate thing, looking at them.
+
+**Then** the names come loose. You look into it, through the teaching on [emptiness](/library/emptiness/) and in your own sitting, and there is no "mountain" apart from rock, rain, time and the eye that sees it. This may be a first kenshō. It can be a joy, and it can also be a place to get stuck. People here tend to talk about nothing being real.
+
+**At last** a mountain is a mountain again. Outwardly nothing has changed, and you could not tell the third stage from the first by asking what is on the horizon. But the mountain is no longer over there, with someone over here who needs something from it. It is not a symbol of anything, or a veil over something truer. It is this mountain.
+
+The [ox-herding pictures](/library/oxherding/) have the same shape. The empty circle is not the last picture. After it come a river and flowering trees.
+
+The lines are often quoted without their ending, and the ending matters. Weixin went on: "These three ways of seeing, are they the same or different? If any of you can sort them out, I will agree that you have met me face to face." So he does not hand it over as a map with three stations. If you say that the first and the third are the same, why the thirty years? If you say that they are different, what exactly has been added to the mountain?
+
+D. T. Suzuki made the saying famous in English in the 1920s, and it is where the 1967 song "There Is a Mountain", by Donovan, comes from. The Chinese text is in a 13th-century collection, [the *Compendium of Five Lamps*](https://zh.wikisource.org/wiki/五燈會元/卷第十七).
 
 ## Another view, from the Sōtō side
 

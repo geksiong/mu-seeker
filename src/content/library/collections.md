@@ -2,7 +2,7 @@
 title: The great koan collections
 summary: "The Gateless Gate, the Blue Cliff Record and others: what is in them and how they are built."
 group: texts
-order: 13
+order: 14
 next:
   - koans
   - oxherding
@@ -51,7 +51,7 @@ A Japanese Rinzai collection of 272 cases, without commentary, still used in tra
 ## How to read a collection
 
 - **One case at a time.** Reading ten in a row is like eating ten desserts.
-- **Learn who is who.** Most cases involve about twenty people. Once you know that Zhaozhou is quiet and Deshan carries a stick, the stories open up.
+- **Learn who is who.** Most cases involve about twenty people, who are introduced in [The great Tang masters](/library/masters/). Once you know that Zhaozhou is quiet and Deshan carries a stick, the stories open up.
 - **Find the question behind the question.** When a monk asks, "Why did Bodhidharma come from the west?", he is asking what the point of Zen is.
 - **Watch for the moment of hesitation.** "The monk hesitated" is nearly always where the case turns.
 - **Use notes without shame.** Many supposedly mysterious lines are proverbs, puns or quotations that any Song reader would have recognised. Learning this does not spoil the koan. It removes the wrong difficulty and leaves you with the right one.

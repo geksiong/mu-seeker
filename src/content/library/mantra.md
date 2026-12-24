@@ -2,7 +2,7 @@
 title: Mantras and dharanis
 summary: The Heart Sutra ends with a mantra. What does it mean, does Zen really use such things, and what are they supposed to do?
 group: schools
-order: 31
+order: 36
 next:
   - heart
   - esoteric

@@ -2,7 +2,7 @@
 title: Hakuin, who rebuilt Rinzai Zen
 summary: Terror of hell, a breakdown, the sound of one hand, and why seeing your nature is only the start.
 group: practice
-order: 25
+order: 29
 next:
   - koans
   - linji
@@ -91,6 +91,6 @@ Ice and water are an exact choice. Ice does not need anything added in order to 
 
 ## What to make of him
 
-He could be unfair. He attacked rival teachers, the silent sitting of the Sōtō school, and Bankei's more relaxed style, in language that would not be polite today. He was not modest. His severity has also been used to justify harshness by people without his humour.
+He could be unfair. He attacked rival teachers, the silent sitting of the Sōtō school, and [Bankei's](/library/bankei-ikkyu/) more relaxed style, in language that would not be polite today. He was not modest. His severity has also been used to justify harshness by people without his humour.
 
 But he left three things that make sense for anybody. Take the question all the way down into the body. Look after that body. And if your practice is only about you, it has not started yet.

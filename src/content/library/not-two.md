@@ -2,7 +2,7 @@
 title: Not two
 summary: What Zen means by duality, why it calls it a problem, and why the answer is not “everything is one”.
 group: ideas
-order: 19
+order: 21
 next:
   - trust-in-mind
   - no-mind
@@ -45,7 +45,7 @@ If two is wrong, the natural conclusion is that everything is one. Zen is carefu
 
 Think of a wave and the sea. They are not two, because you cannot take the wave out of the water. They are not simply one, either. This wave is high and that one is low, and one of them may knock you over. Or think of your two hands. They belong to one body, and yet the left hand is not the right.
 
-"All is one" goes wrong in two ways. It becomes a new belief to hold, with its own opposite. And it smooths over the actual world: this person, this problem, this cup. An old Zen saying has it that before you study Zen, mountains are mountains; when you get some insight, mountains are not mountains; and when you really understand, mountains are mountains again. The differences come back. What does not come back is the belief that they are walls.
+"All is one" goes wrong in two ways. It becomes a new belief to hold, with its own opposite. And it smooths over the actual world: this person, this problem, this cup. An [old Zen saying](/library/awakening/#mountains-and-rivers) has it that before you study Zen, mountains are mountains; when you get some insight, mountains are not mountains; and when you really understand, mountains are mountains again. The differences come back. What does not come back is the belief that they are walls.
 
 This is also where Zen and Hindu Advaita part company, although both use the word "non-dual". See [Zen and Advaita Vedanta](/library/advaita/).
 

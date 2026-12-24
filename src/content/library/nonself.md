@@ -2,7 +2,7 @@
 title: "Non-self: what it does and does not claim"
 summary: If there is no self, who is reading this? A serious answer to a fair question.
 group: ideas
-order: 17
+order: 19
 next:
   - buddha-nature
   - early

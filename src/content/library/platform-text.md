@@ -2,7 +2,7 @@
 title: The Platform Sutra, abridged
 summary: Ten key passages from the oldest version, in plain English.
 group: texts
-order: 10
+order: 11
 next:
   - linji
   - nonself

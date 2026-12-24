@@ -2,7 +2,7 @@
 title: The Vimalakirti Sutra
 summary: A sick householder, a goddess, a very small room, and the most famous silence in Buddhism.
 group: texts
-order: 6
+order: 7
 next:
   - emptiness
   - platform

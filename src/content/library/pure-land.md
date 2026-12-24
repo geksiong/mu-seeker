@@ -2,7 +2,7 @@
 title: "Pure Land: calling the name"
 summary: The most popular Buddhism in East Asia. A vow, a name, and the idea that you cannot save yourself.
 group: schools
-order: 29
+order: 34
 next:
   - esoteric
   - buddha-nature

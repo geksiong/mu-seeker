@@ -2,7 +2,7 @@
 title: The Buddhist schools side by side
 summary: What each path thinks the problem is, what it hopes for, who does the work, and what you would actually be doing.
 group: schools
-order: 27
+order: 32
 next:
   - one-buddhism
   - theravada

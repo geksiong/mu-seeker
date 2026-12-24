@@ -2,7 +2,7 @@
 title: Wabi-sabi
 summary: Beauty that is plain, worn and passing. Where the idea came from, what it has to do with Zen, and what gets sold under its name.
 group: arts
-order: 38
+order: 43
 next:
   - tea
   - death
