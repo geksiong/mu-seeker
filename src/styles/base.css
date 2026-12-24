@@ -111,7 +111,7 @@ h3 {
 [lang=vi] {
   font-family: system-ui,sans-serif;
 }
-:is(h1,h2,h3,.river strong) [lang=vi] {
+:is(h1,h2,h3,.river strong,.folds summary) [lang=vi] {
   font-family: Georgia,"Noto Serif",serif;
 }
 .big {

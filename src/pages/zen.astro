@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import More from '../components/More.astro';
 import Remains from '../components/Remains.astro';
+import Words from '../components/Words.astro';
 import '../styles/zen.css';
 import { entry, list } from '../lib/content';
 import { href } from '../lib/site';
@@ -19,11 +20,11 @@ const [verse, teachings, branches, modern] = await Promise.all([list('verse'), l
   </section>
   <section><h2>What it stands on</h2>
     <p>Zen can sound as if it had thrown Buddhism out. It is closer to the truth to say that it swallowed it. Almost everything a Zen teacher says assumes these eight teachings.</p>
-    <div class="folds">{teachings.map(({ data: t }) => <details><summary>{t.name}</summary><p>{t.plain}</p><p><strong>In Zen.</strong> {t.zen}</p><p><strong>Today.</strong> {t.today}</p><More article={t.article} /></details>)}</div>
+    <div class="folds">{teachings.map(({ data: t }) => <details><summary>{t.name}</summary><p><Words text={t.plain} /></p><p><strong>In Zen.</strong> <Words text={t.zen} /></p><p><strong>Today.</strong> <Words text={t.today} /></p><More article={t.article} /></details>)}</div>
     <p>Two more ideas follow from these and turn up everywhere in Zen: <a href={href('/library/not-two/')}>not two</a>, on why it distrusts opposites, and <a href={href('/library/no-mind/')}>no-mind</a>, on thinking without getting stuck. Newcomers also often ask about <a href={href('/library/karma/')}>karma and rebirth</a>.</p>
   </section>
   <section><h2>Its Buddhist family</h2>
-    <div class="folds">{branches.map(({ data: b }) => <details><summary>{b.name}</summary><p class="soft">{b.where}</p><p>{b.what}</p><p>{b.zen}</p></details>)}</div>
+    <div class="folds">{branches.map(({ data: b }) => <details><summary><Words text={b.name} /></summary><p class="soft">{b.where}</p><p><Words text={b.what} /></p><p><Words text={b.zen} /></p></details>)}</div>
     <p><a href={href('/trace/')}>See how they are related</a></p>
   </section>
   <Remains />

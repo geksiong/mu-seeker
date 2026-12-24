@@ -1,9 +1,10 @@
 ---
 /* A title in "Go further". Links to other sites get an icon, kept on the line of the last word. */
 import { href } from '../lib/site';
+import Words from './Words.astro';
 interface Props { title: string; url?: string }
 const { title, url } = Astro.props, cut = title.lastIndexOf(' ') + 1;
 ---
-{!url ? <strong>{title}</strong>
-  : url.startsWith('/') ? <a href={href(url)}>{title}</a>
-  : <a href={url} target="_blank" rel="noopener noreferrer">{title.slice(0, cut)}<span class="last">{title.slice(cut)}<i class="leaves" aria-hidden="true"></i></span><span class="sr"> (opens another site in a new tab)</span></a>}
+{!url ? <strong><Words text={title} /></strong>
+  : url.startsWith('/') ? <a href={href(url)}><Words text={title} /></a>
+  : <a href={url} target="_blank" rel="noopener noreferrer"><Words text={title.slice(0, cut)} /><span class="last"><Words text={title.slice(cut)} /><i class="leaves" aria-hidden="true"></i></span><span class="sr"> (opens another site in a new tab)</span></a>}

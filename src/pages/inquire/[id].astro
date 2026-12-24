@@ -3,6 +3,7 @@
 import type { CollectionEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import More from '../../components/More.astro';
+import Words from '../../components/Words.astro';
 import '../../styles/inquire.css';
 import { entry, list } from '../../lib/content';
 import { href } from '../../lib/site';
@@ -17,7 +18,7 @@ const { id, data } = Astro.props.experiment, after = data.after!, sit = await en
   <div class="lab" data-experiment={id}></div>
   <section class="after" data-after hidden>
     <h2>What the tradition says</h2>
-    {after.text.map(t => <p>{t}</p>)}
+    {after.text.map(t => <p><Words text={t} /></p>)}
     <More article={after.article} />
     <journal-note about={data.name} prompt={after.ask}></journal-note>
     <p><a class="btn main" href={href(`/sit/${sit.id}/`)}>{after.invite}</a></p>

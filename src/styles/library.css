@@ -43,7 +43,7 @@
 .read blockquote p:last-child {
   margin: 0;
 }
-.verse span {
+.verse>span {
   display: block;
   padding-left: 1.3em;
   text-indent: -1.3em;
