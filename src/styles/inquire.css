@@ -193,3 +193,31 @@
     max-width: 760px;
   }
 }
+.two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 22px 0;
+}
+.two .btn {
+  min-height: 72px;
+}
+.twist {
+  display: block;
+  font-weight: 500;
+  color: var(--kaki);
+}
+.stick {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+}
+.stick line {
+  stroke: var(--ink);
+  stroke-width: 11;
+  stroke-linecap: round;
+}
+.stick text {
+  font: 700 15px var(--text);
+  fill: var(--ink);
+}

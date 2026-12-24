@@ -64,6 +64,20 @@ test('a cup of tea', async ({ page }) => {
   await expect(page.locator('.node')).toHaveCount(1);
 });
 
+test('picking and choosing', async ({ page }) => {
+  await page.goto('/inquire/choose/');
+  for (let i = 0; i < 6; i++) await page.getByRole('button', { name: 'Like', exact: true }).click();
+  await expect(page.locator('.lab')).toContainText('on the one day you had planned to be outside');
+  for (const verdict of ['Dislike', 'Dislike', 'Dislike', 'Like', 'Like', 'Like']) await page.getByRole('button', { name: verdict, exact: true }).click();
+  await expect(page.locator('.lab')).toContainText('3 of 6 changed sides.');
+  await page.getByRole('button', { name: 'One more thing' }).click();
+  for (let i = 0; i < 3; i++) { await expect(page.locator(after)).toBeHidden(); await page.getByRole('button', { name: 'Cut off' }).click(); }
+  await expect(page.locator(after)).toBeVisible();
+  await page.getByRole('button', { name: 'Start again' }).click();
+  await expect(page.locator('.lab')).toContainText('1 of 6');
+  await expect(page.locator(after)).toBeHidden();
+});
+
 test('the koan room carries its koan into the sit', async ({ page }) => {
   await page.goto('/inquire/koan/');
   await page.locator('[data-choice=koan] button').nth(3).click();

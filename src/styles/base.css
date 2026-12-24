@@ -185,3 +185,7 @@ blockquote {
     padding-top: 0;
   }
 }
+/* text that is focused only so that screen readers announce it */
+[tabindex="-1"]:focus-visible {
+  outline: none;
+}

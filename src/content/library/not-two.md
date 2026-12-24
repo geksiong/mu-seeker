@@ -23,7 +23,7 @@ read:
 
 ## How a pair is made
 
-Take *tall* and *short*. Nobody is tall alone. A child is tall beside a cat and short beside a parent. The two words come into being together, like the two ends of a stick, and you cannot saw off one end and be left with a stick that has only the other.
+Take *tall* and *short*. Nobody is tall alone. A child is tall beside a cat and short beside a parent. The two words come into being together, like the two ends of a stick, and you cannot saw off one end and be left with a stick that has only the other. You can try it in [Picking and choosing](/inquire/choose/).
 
 The same is true of pairs that matter more to us: success and failure, beautiful and ugly, spiritual and worldly, us and them. Each side needs the other in order to mean anything. This is [emptiness](/library/emptiness/) applied to opposites. Neither side has any independent existence.
 

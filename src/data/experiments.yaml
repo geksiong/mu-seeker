@@ -52,6 +52,19 @@
     sit: just
     invite: Just sit
     ask: Who did your last meal depend on?
+- id: choose
+  name: Picking and choosing
+  time: 3 min
+  summary: Judge six things, fast. Then meet them again and see whether the verdict holds.
+  after:
+    text:
+      - "The best-known poem in Zen begins: “The supreme Way is not difficult. It only dislikes picking and choosing.” It is not asking you to have no preferences. You may go on liking cake. It is about forgetting that the verdict is something you add, and then going to war with whatever landed on the wrong side."
+      - "“Like” and “dislike” need each other, as the two ends of a stick do. A life with only the good end cannot be had, and much of our tiredness comes from trying. This is what Zen means by duality: taking a pair the mind has made and believing that each side stands on its own."
+      - It does not follow that nothing matters. Some things hurt people, and saying no to them is not a matter of taste. You can do that more clearly when you are not also fighting the rain.
+    article: not-two
+    sit: just
+    invite: Sit without choosing
+    ask: Which verdict did you most want to be right about?
 - id: koan
   name: Koan room
   time: No limit
