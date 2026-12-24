@@ -83,7 +83,7 @@ His best-known text for ordinary people is the *Song of Zazen*, which is still c
 > and crying out from thirst.
 >
 > What is there now to look for?\
-> Since stillness is right here before us,\
+> Since nirvana is right here before us,\
 > this very place is the land of lotuses,\
 > this very body is the Buddha.
 

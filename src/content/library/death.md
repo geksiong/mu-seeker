@@ -50,7 +50,7 @@ There is a story about exactly this in the [Blue Cliff Record](/library/collecti
 
 On the way home Jianyuan became desperate: "Tell me now, or I will hit you." "Hit me if you like," said Daowu, "but I won't say." And he hit him.
 
-Daowu is not being coy. Whatever he answered would have become a belief, something for Jianyuan to hold between himself and the coffin. He would rather take a beating than give that to him. Jianyuan understood only years later, after his teacher himself had died.
+Daowu is not being coy. Whatever he answered would have become a belief, something for Jianyuan to hold between himself and the coffin. He would rather take a beating than give that to him. Jianyuan understood only later, after Daowu himself had died. He told the story to another teacher, Shishuang, and asked him the same question. Shishuang gave exactly the same answer, and this time he heard it.
 
 ## Life is complete, and so is death
 
