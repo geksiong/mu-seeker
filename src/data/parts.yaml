@@ -1,0 +1,19 @@
+# Parts that can be removed in "Take the Buddhism out".
+- id: meditation
+  name: Meditation
+  gloss: Attention training
+- id: insight
+  name: Insight
+  gloss: Looking into who is looking
+- id: ethics
+  name: Precepts
+  gloss: A promise about how you will act
+- id: compassion
+  name: The vow
+  gloss: Practice for the sake of all beings
+- id: sangha
+  name: Teacher and community
+  gloss: People who can tell you that you are fooling yourself
+- id: ritual
+  name: Ritual and form
+  gloss: Bowing, chanting, robes, incense

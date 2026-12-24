@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import '../styles/disc.css';
+import '../styles/opening.css';
+import { href } from '../lib/site';
+---
+<Base bare>
+  <div class="threshold">
+    <h1 class="sr">Seeker</h1>
+    <div class="disc"><canvas aria-hidden="true"></canvas></div>
+    <p class="big" aria-live="polite" data-line></p>
+    <div class="row"><a class="btn main" href={href('/')} data-enter hidden>Look</a></div>
+    <a class="skip" href={href('/')}>Skip</a>
+  </div>
+  <script>import '../scripts/opening';</script>
+</Base>

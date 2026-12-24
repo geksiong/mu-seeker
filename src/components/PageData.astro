@@ -1,0 +1,6 @@
+---
+/* Leaves data in the page for its script, read with pageData(). */
+interface Props { id?: string; value: unknown }
+const { id = 'data', value } = Astro.props;
+---
+<script type="application/json" id={id} set:html={JSON.stringify(value).replace(/</g, '\\u003c')} />

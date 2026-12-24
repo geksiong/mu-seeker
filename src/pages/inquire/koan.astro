@@ -1,0 +1,41 @@
+---
+import Base from '../../layouts/Base.astro';
+import Choice from '../../components/Choice.astro';
+import More from '../../components/More.astro';
+import '../../styles/inquire.css';
+import { entry, list } from '../../lib/content';
+import { href } from '../../lib/site';
+const koans = await list('koans'), { data } = await entry({ collection: 'experiments', id: 'koan' });
+---
+<Base title={data.name} description={data.summary} tab="/inquire/" interactive>
+  <a class="back" href={href('/inquire/')}>All experiments</a>
+  <h1>{data.name}</h1>
+  <div class="lab">
+    <Choice name="koan" label="Choose a koan" options={koans.map(k => [k.id, k.data.name])} look="chips scroll" />
+    {koans.map((k, i) => (
+      <div data-koan={k.id} data-name={k.data.name} hidden={i > 0}>
+        <blockquote>{k.data.text}</blockquote>
+        <p class="soft">{k.data.source}</p>
+        <p class="big">{k.data.ask}</p>
+      </div>
+    ))}
+    <div class="koan-words" aria-hidden="true"></div>
+    <form class="row" id="offer">
+      <label for="answer" class="sr">Your response</label>
+      <input id="answer" type="text" maxlength="120" autocomplete="off" placeholder="Say something" />
+      <button class="btn">Offer</button>
+    </form>
+    <p class="soft" role="status" data-said></p>
+    <p><a class="btn main" href={href('/sit/koan/')}>Carry this into sitting</a></p>
+    {koans.map((k, i) => (
+      <details data-koan={k.id} data-name={k.data.name} hidden={i > 0}><summary>Some background</summary><p>{k.data.context}</p><More article={k.data.article} /></details>
+    ))}
+    <details><summary>How koans are really used</summary>
+      <p>In a Rinzai monastery you take your koan to the teacher several times a day in a short private meeting, show what you have, and are usually sent away with a ring of the bell. What is tested is not cleverness but whether you have become the question.</p>
+      <p>An app cannot do that, and this one does not pretend to. It will never tell you that you are right. If a koan gets hold of you, look for a teacher and a group with a clear code of ethics.</p>
+      <More article={{ collection: 'library', id: 'koans' }} />
+    </details>
+    <journal-note about="Koan" prompt="Anything worth keeping?"></journal-note>
+  </div>
+  <script>import '../../scripts/koan-room';</script>
+</Base>

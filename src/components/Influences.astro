@@ -1,0 +1,18 @@
+---
+import { list } from '../lib/content';
+import More from './More.astro';
+import PageData from './PageData.astro';
+const ideas = (await list('influences')).map(({ data: { text, answer, why } }) => ({ text, answer, why }));
+---
+<section class="after">
+  <h2>Taoist, Buddhist or both?</h2>
+  <p>Zen is often described as Buddhism that met Taoism. Where does each idea in it come from?</p>
+  <div data-influences aria-live="polite"></div>
+  <div data-pattern hidden>
+    <p>Look at the pattern. Zen’s manner owes a great deal to Taoism: its humour, its trust in the natural, its impatience with words. Its bones are Buddhist: non-self, emptiness, precepts, and the vow to free all beings.</p>
+    <p>Some writers call Zen a child of the two. Others see it as fully Buddhist, speaking with a Chinese accent. The influence was strongest in Zen’s early centuries in China, and it has never been entirely separate since.</p>
+    <More article={{ collection: 'library', id: 'taoism' }} />
+  </div>
+</section>
+<PageData id="influences" value={ideas} />
+<script>import '../scripts/influences';</script>

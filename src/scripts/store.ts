@@ -1,0 +1,23 @@
+/* Everything Seeker remembers, all of it on this device. */
+export interface JournalEntry { t: number; about: string; text: string }
+interface Saved {
+  seen: boolean;
+  journal: JournalEntry[];
+  koan: string;
+  /** Chosen minutes for each sit. */
+  sit: Record<string, number>;
+  talk: 'all' | 'few' | 'none';
+  chime: boolean;
+  telling: 'story' | 'history';
+  other: string;
+}
+
+/* Storage can be blocked or full, so every access is guarded. */
+export const store = {
+  get<K extends keyof Saved>(key: K, fallback: Saved[K]): Saved[K] {
+    try { return JSON.parse(localStorage.getItem('seeker.' + key)!) ?? fallback; } catch { return fallback; }
+  },
+  set<K extends keyof Saved>(key: K, value: Saved[K]): boolean {
+    try { localStorage.setItem('seeker.' + key, JSON.stringify(value)); return true; } catch { return false; }
+  }
+};

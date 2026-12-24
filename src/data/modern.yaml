@@ -1,0 +1,31 @@
+# Zen and right now. "sit" links to a sit.
+- id: the-attention-economy
+  name: The attention economy
+  text: "Your feed is designed so that the next thing always looks better than this one. Buddhism has long had a name for that pull: tanha, thirst."
+  try: Before you unlock your phone, take one breath and feel the pull itself.
+  sit: count
+- id: the-self-as-a-brand
+  name: The self as a brand
+  text: Profiles ask us to be one consistent, improving product. Linji’s person of no rank has nothing to promote.
+  try: Notice the moment an experience turns into something to post.
+  sit: who
+- id: burnout
+  name: Burnout
+  text: Hakuin worked himself to collapse in the pursuit of enlightenment. Spiritual ambition is still ambition.
+  try: Rest without calling it recovery.
+  sit: butter
+- id: outrage-and-certainty
+  name: Outrage and certainty
+  text: Zen values “great doubt”. Not cynicism, but the honesty to hold a view without becoming it.
+  try: "Say the strongest opinion you hold today, then add: “and I may be wrong.”"
+  sit: koan
+- id: a-warming-planet
+  name: A warming planet
+  text: If nothing exists alone, there is no “environment” out there for me to be concerned about. There is only this, and I am part of it.
+  try: Trace one object on your desk back to the soil.
+  sit: walk
+- id: grief-and-loss
+  name: Grief and loss
+  text: Impermanence does not mean you should not cry. When the poet Issa’s small daughter died, he wrote that the world of dew is a world of dew, and yet, and yet.
+  try: Let sadness be here without giving it a job.
+  sit: just

@@ -1,0 +1,7 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { href, minutes } from '../lib/site';
+interface Props { article: CollectionEntry<'library'> }
+const { article } = Astro.props;
+---
+<li><a href={href(`/library/${article.id}/`)}><strong>{article.data.title}</strong><span>{article.data.summary}</span><small>{minutes(article.body)} min read</small></a></li>

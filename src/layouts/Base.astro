@@ -1,0 +1,48 @@
+---
+import '../styles/base.css';
+import '../styles/shell.css';
+import '../styles/controls.css';
+import { areas } from '../lib/vocabulary';
+import { href } from '../lib/site';
+
+interface Props { title?: string; description?: string; /** The navigation tab to mark as current. */ tab?: string; bare?: boolean; interactive?: boolean }
+const { title, tab, bare, interactive, description = 'Explore Zen by looking: experiments on the self, guided meditation, a lineage map and comparisons with other traditions.' } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{title ? `${title} · Seeker` : 'Seeker'}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#131314" media="(prefers-color-scheme: dark)" />
+    <link rel="manifest" href={href('/manifest.webmanifest')} />
+    <link rel="icon" href={href('/icons/icon.svg')} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={href('/icons/icon-192.png')} />
+    <script is:inline>try { const t = JSON.parse(localStorage.getItem('seeker.theme')); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+    <slot name="head" />
+  </head>
+  <body class:list={{ opening: bare }}>
+    {!bare && (
+      <header class="bar">
+        <a href={href('/')} class="mark">Seeker</a>
+        <span><a href={href('/journal/')}>Journal</a><button type="button" id="theme">Night</button></span>
+      </header>
+    )}
+    <main>
+      {interactive && <noscript><p class="soft">This page needs JavaScript. The library can be read without it.</p></noscript>}
+      <slot />
+    </main>
+    {!bare && (
+      <nav aria-label="Main">
+        {areas.filter(a => a.tab).map(a => <a href={href(a.path)} aria-current={a.path === tab ? (a.path === Astro.url.pathname.replace(href(''), '') ? 'page' : 'true') : undefined}>{a.name}</a>)}
+      </nav>
+    )}
+    <slot name="overlay" />
+    {!bare && <script>import '../scripts/theme';</script>}
+    <script>
+      if (import.meta.env.PROD && 'serviceWorker' in navigator) navigator.serviceWorker.register(import.meta.env.BASE_URL.replace(/\/?$/, '/') + 'sw.js').catch(() => {});
+    </script>
+  </body>
+</html>

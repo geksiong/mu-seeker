@@ -1,0 +1,166 @@
+# Comparison questions. "answers" needs one entry for every tradition.
+- id: self
+  name: Self
+  ask: What am I?
+  zen: "Look for the self and you find sensations, thoughts and habits, but no owner. This is not a claim that you do not exist. You exist the way a wave does: real, and never separate from the sea."
+  answers:
+    tao:
+      view: A passing shape taken by the Dao. Zhuangzi dreams he is a butterfly and wakes unsure who is dreaming whom.
+      meets: Both loosen the grip of a fixed identity, often with a joke.
+      parts: Taoism does not analyse the self into parts or treat clinging to it as the root of all suffering. Some Taoist paths aim to preserve and refine the person.
+    advaita:
+      view: Your true Self, Atman, is pure awareness and identical with Brahman, the one reality.
+      meets: Both ask “who am I?” and strip away body, thought and role. Ramana Maharshi’s inquiry looks very like Bassui’s.
+      parts: Advaita finds a changeless Self at the end. Buddhism denies exactly that. Zen talk of “true self” sounds close to Advaita, and Buddhists have argued about it for centuries.
+    stoic:
+      view: You are your faculty of choice, a fragment of the reason that orders the universe.
+      meets: Both separate what happens from what you add to it.
+      parts: The Stoic guards an inner citadel. Zen asks who is inside it, and lets the walls go.
+    christ:
+      view: A soul created by God and in God’s image. Meister Eckhart speaks of a “ground” where the soul and God are one.
+      meets: Self-emptying, letting go, and dying before you die. D. T. Suzuki found Eckhart remarkably close.
+      parts: The soul is created and loved by another. Zen has no creator and nobody on the other side of the relationship.
+    sufi:
+      view: The commanding ego, the nafs, is a veil. In fana it passes away in God.
+      meets: Both see the ordinary ego as a habit that can fall away.
+      parts: What remains after fana is God, the only true reality. In Zen what remains is the teacup and the rain, with nothing behind them.
+    exist:
+      view: There is no given essence. You make yourself by choosing, and cannot avoid it.
+      meets: Sartre too finds no solid self inside consciousness.
+      parts: For Sartre that lack is a burden carried alone. For Zen it is a relief, and it was never alone.
+    psych:
+      view: "A working model the brain and social life build: useful, flexible and partly fictional."
+      meets: Research on memory and confabulation also finds a story where we expect an author.
+      parts: Therapy usually aims for a healthier self, not to see through it. People often need a steady sense of self before loosening it.
+- id: suffering
+  name: Suffering
+  ask: Why does it hurt?
+  zen: Pain is part of life. Much of our suffering comes from demanding that things be other than they are. The way out is not to escape the feeling but to meet it completely, with nobody standing apart from it.
+  answers:
+    tao:
+      view: We suffer when we push against the grain of things and grade everything as good or bad.
+      meets: Both diagnose resistance, and both distrust striving.
+      parts: For Taoism the trouble is mostly artificiality. For Buddhism even a natural, simple life is touched by craving and impermanence.
+    advaita:
+      view: "Suffering comes from ignorance: mistaking the Self for body and mind."
+      meets: Both say the root problem is a mistake about who we are.
+      parts: Advaita’s cure is knowing the Self that was never touched. Zen’s is not to stand anywhere outside what is happening.
+    stoic:
+      view: We are disturbed not by events but by our judgements about them.
+      meets: This is very close to the Buddha’s two arrows.
+      parts: The Stoic corrects the judgement by reasoning. Zen looks at the one who is judging. Stoics also trust that events are providentially ordered, and Zen does not.
+    christ:
+      view: Suffering belongs to a broken world, and can become a way to share in Christ’s own.
+      meets: Both refuse to run. The “dark night” of John of the Cross echoes Zen’s “great doubt”.
+      parts: Christianity can find redemptive meaning in suffering. Zen does not give it a purpose.
+    sufi:
+      view: The pain of separation from the Beloved. Rumi’s reed flute cries for the reed bed.
+      meets: Longing itself becomes the path, as doubt does in Rinzai.
+      parts: Sufi longing has a Beloved. Zen lets the question burn without saying who set the fire.
+    exist:
+      view: Anxiety and absurdity come with freedom and with knowing we will die.
+      meets: Both say that comfort built on denial does not last.
+      parts: Camus asks us to rebel against absurdity. Zen asks whether a demand for meaning is being added to the moment.
+    psych:
+      view: "Many causes: biology, trauma, circumstances, and habits such as avoidance and rumination."
+      meets: Acceptance-based therapies also find that struggling with feelings adds to them.
+      parts: Clinical illness needs clinical care. Zen is not a treatment, and telling someone their depression is “attachment” does harm.
+- id: real
+  name: Reality
+  ask: What is all this?
+  zen: Everything arises depending on everything else, so nothing stands by itself. That is what emptiness means. It is not a void behind the world. It is how the world is.
+  answers:
+    tao:
+      view: "The Dao: nameless source and way of all things, which gives them life and does not own them."
+      meets: Both say words fall short, and point to rivers, uncarved wood and ordinary work.
+      parts: The Dao is described as mother or source. Emptiness is not a source and nothing comes out of it.
+    advaita:
+      view: Only Brahman is finally real. The world of many things is appearance.
+      meets: Both teach non-duality.
+      parts: "Advaita’s non-duality is one reality without a second. Zen’s is “not one, not two”: the many things are not dissolved into a One."
+    stoic:
+      view: A single living cosmos, ordered throughout by logos, or divine reason.
+      meets: Both see each thing as part of one interconnected whole.
+      parts: Stoics see reason and purpose in it. Zen makes no claim that the universe is rational.
+    christ:
+      view: God, beyond every name. The Cloud of Unknowing says God can be loved but not thought.
+      meets: Both take the road of unsaying, and arrive at silence.
+      parts: The Christian silence is full of a presence who loves back. Zen leaves even “presence” unsaid.
+    sufi:
+      view: There is no reality but God. For Ibn Arabi, all things are God’s self-disclosure.
+      meets: The ordinary world shines once the veil lifts.
+      parts: For Sufism the shining comes from the One. For Zen a pine tree does not reveal something else. It is a pine tree.
+    exist:
+      view: The world simply is, without built-in reasons.
+      meets: Both stay with bare existence. Heidegger is reported to have felt a kinship with Suzuki’s Zen.
+      parts: In Nausea, Sartre’s hero is sickened by sheer existence. Zen poets meet the same bareness with ease.
+    psych:
+      view: The brain does not record the world. It predicts and constructs an experience of it.
+      meets: The Lankavatara too says that experience is shaped by mind.
+      parts: Psychology describes a mechanism and stays neutral about ultimate reality. Zen is not a theory of the brain, and brain scans neither prove nor refute it.
+- id: practice
+  name: Practice
+  ask: What should I do?
+  zen: Sit. Work. Keep the precepts. In Rinzai, throw yourself into a koan with a teacher until you stop looking for the way out. Then do the washing up.
+  answers:
+    tao:
+      view: Wuwei, action without forcing. Zhuangzi’s butcher never dulls his knife. Also “sitting and forgetting”, breath and body work.
+      meets: The effortless skill Zen admires, and part of Hakuin’s healing methods, have Taoist roots.
+      parts: Rinzai training is often fierce effort, and its frame of vows, precepts and ordination is Buddhist.
+    advaita:
+      view: Hear the teaching, reflect on it, contemplate it, until knowledge is direct.
+      meets: Direct inquiry with a teacher, and a final trust in seeing over doing.
+      parts: Classical Advaita relies on the authority of the Upanishads. Zen tells you not to lean on scripture, while chanting it daily.
+    stoic:
+      view: Review your day, rehearse misfortune, attend to what is up to you, do your duty.
+      meets: Practice for ordinary people in the middle of public life.
+      parts: Stoic exercises work through reason and words. Koans are built to make that tool fail.
+    christ:
+      view: Prayer, liturgy, service, and contemplative silence such as centering prayer.
+      meets: Monastic hours, silence and work look almost alike. Christian monks have practised in Zen halls, and Thomas Merton wrote about both.
+      parts: Prayer is addressed to someone and rests on grace. Zazen is addressed to no one.
+    sufi:
+      view: Dhikr, the remembrance of God, with music, poetry and a guide.
+      meets: One phrase repeated until it says itself is not far from working on Mu. In both, the teacher is essential.
+      parts: Dhikr fills the heart with a name. Mu has nothing in it to be filled with.
+    exist:
+      view: Live authentically. Choose, own your choice, act without guarantees.
+      meets: Both insist that nobody can do it for you.
+      parts: Existentialism offers few exercises. Zen puts the body first and gives you a schedule.
+    psych:
+      view: Therapy, exposure, skills, relationships, and sometimes medicine.
+      meets: Mindfulness training is now part of several evidence-based therapies.
+      parts: Therapy aims at functioning and wellbeing. Zen may bring those, but aiming for them is, in Zen terms, one more thing to put down.
+- id: death
+  name: Death
+  ask: What happens when I die?
+  zen: "The great matter. Zen inherits the Buddhist teaching of rebirth, yet its teachers often turn the question round: who is it that was born? A monk asked what happens after death. “I don’t know.” “But you’re a Zen master!” “Yes, but not a dead one.”"
+  answers:
+    tao:
+      view: One change among many. Zhuangzi sang and drummed on a tub after his wife died.
+      meets: Both decline to treat death as an error.
+      parts: Other Taoist traditions sought long life or immortality. Buddhism says even gods die.
+    advaita:
+      view: The body dies. The Self was never born.
+      meets: “Unborn” is Bankei’s favourite word as well.
+      parts: In Advaita the unborn is an eternal Self. In Zen it is not a thing that lasts.
+    stoic:
+      view: Nature takes back what it lent. Rehearse it daily, so that it does not frighten you.
+      meets: "Remembering death to wake up to life. The board struck in Zen halls says: do not waste time."
+      parts: Most Stoics did not teach continuing cycles of personal rebirth or an end to them.
+    christ:
+      view: Judgement, resurrection and eternal life with God.
+      meets: Both speak of dying to the self now, before the body does.
+      parts: Christian hope is for this person to be raised. Zen makes no such promise.
+    sufi:
+      view: A return to the Beloved. The anniversary of Rumi’s death is kept as his wedding night.
+      meets: “Die before you die” could hang in a Zen hall.
+      parts: Sufism looks forward to a meeting and a judgement. Zen asks who would be there to attend.
+    exist:
+      view: The end. For Heidegger, facing it honestly makes a life your own.
+      meets: Neither lets you treat it as something that happens to other people.
+      parts: For most existentialists death closes one separate life. Zen questions the separate life.
+    psych:
+      view: An ending whose fear shapes much of what we do. Grief is love adjusting.
+      meets: Both find that turning toward death can loosen its hold.
+      parts: Psychology helps us live with mortality and does not say what death is. Zen practice claims to resolve the question, though not in words.

@@ -1,0 +1,58 @@
+# The experiments. The interactive part of each is src/scripts/experiments/<id>.ts.
+# "after" is revealed when the experiment has been done.
+- id: self
+  name: Find the self
+  time: 4 min
+  summary: Sort yourself into “me”, “mine” and “not me”. See who is left holding the list.
+  after:
+    text:
+      - Buddhism sorts a person into these five heaps, or aggregates. (Our items fit them only roughly.) In one of his first talks the Buddha goes through them one at a time. Is this lasting? If it changes and lets you down, does it make sense to say “this is me, this is mine, this is my self”?
+      - He does not conclude that you do not exist. When asked outright whether there is a self, he stayed silent. Non-self is a way of looking, not a belief to take on. If it leaves you feeling unreal or frightened, stop here and do something ordinary with your hands.
+      - "Zen turns the list into a question you ask directly: who is hearing, who is choosing? Linji’s name for what is here before any label is “the true person of no rank”: you, without your position on any scale."
+    article: nonself
+    sit: who
+    invite: Sit with “Who is hearing?”
+    ask: Which one was hardest to place?
+- id: stream
+  name: Thought stream
+  time: 3 min
+  summary: Write thoughts down as they come and watch them go. Did you pick any of them?
+  after:
+    text:
+      - In Buddhist psychology the mind is a sixth sense. As the ear receives sounds, the mind receives thoughts. We do not say “I am that car horn”, but we do say “I am a failure” when that sentence passes through.
+      - So meditation is not emptying the mind. Huineng warned against sitting there trying to blank it out. In the Platform Sutra “no-thought” means to think without getting stuck to what you think.
+      - "Modern psychology calls something like this decentring: seeing a thought as an event, not as a fact. It is one of the ways that mindfulness-based therapy seems to help."
+    article: platform
+    sit: count
+    invite: Sit and count the breath
+    ask: What do your thoughts like to talk about?
+- id: arrow
+  name: The second arrow
+  time: 5 min
+  summary: "Take a small upset apart: what happened, and what was added."
+  after:
+    text:
+      - "The Buddha compared pain to being hit by an arrow. An untrained person, he said, is then hit by a second one: the grief, blame and dread about the first. A practised person feels only the first arrow. They still feel it."
+      - This is not an argument for putting up with things. Some added sentences turn out to be true, and some first arrows need a boundary, an apology or a phone call. It is easier to know which when you are not full of arrows.
+      - Zen is suspicious even of “I must not shoot second arrows”, which is a third. Seeing it is enough.
+    article: early
+    sit: butter
+    invite: Rest with the soft butter method
+    ask: What does the first arrow feel like by itself?
+- id: tea
+  name: A cup of tea
+  time: 4 min
+  summary: Trace what a cup depends on until it has no edge. Then take one thing away.
+  after:
+    text:
+      - "This is dependent arising. “This is, because that is.” The cup is not an illusion: it is warm and you can drink from it. But look for a cup that exists by itself and there is none. Buddhists call that absence emptiness."
+      - Notice that “you” were one of the threads. The same goes for you.
+      - Huayan Buddhism pictured a net with a jewel at every knot, each reflecting all the rest. Thích Nhất Hạnh called it interbeing. The point is practical. If things are made of conditions, then conditions are where change is possible.
+    article: emptiness
+    sit: just
+    invite: Just sit
+    ask: Who did your last meal depend on?
+- id: koan
+  name: Koan room
+  time: No limit
+  summary: Keep company with one question. Background and guidance are there when you want them.

@@ -1,0 +1,45 @@
+---
+import Base from '../layouts/Base.astro';
+import Choice from '../components/Choice.astro';
+import More from '../components/More.astro';
+import '../styles/trace.css';
+import { entry, list } from '../lib/content';
+import { kinds, lanes } from '../lib/vocabulary';
+
+const lineage = await list('lineage');
+await Promise.all(lineage.flatMap(n => n.data.from.map(entry))); /* every ancestor must exist */
+const lane = (id: string) => lanes.findIndex(l => l.id === id);
+const article = (id: string) => ({ collection: 'library' as const, id });
+---
+<Base title="Trace" tab="/trace/" interactive>
+  <header class="top"><h1>Trace</h1>
+    <p>How a flower held up in India became a cushion in your living room. The threads show who descends from or draws on whom.</p>
+    <p>Zen is a tradition of wonderful stories, and many are not history. Tap a name and switch between the two.</p>
+  </header>
+  <Choice name="kind" label="Show" options={[['all', 'Everything'], ...kinds.map(k => [k.id, k.name] as const)]} look="chips scroll" />
+  <div class="lanes" aria-hidden="true">{lanes.map(l => <span>{l.name}</span>)}</div>
+  <div class="riverbed" data-telling="story">
+    <svg class="threads" aria-hidden="true"></svg>
+    <ol class="river">
+      {lineage.map(({ id, data: n }) => (
+        <li id={id} data-kind={n.kind} data-from={n.from.map(f => f.id).join(' ')}>
+          <i class={`dot ${n.kind}`} style={`--lane:${lane(n.lane)}`}></i>
+          <div>
+            <button type="button" aria-expanded="false" aria-controls={`tale-${id}`}><small>{n.when} · {lanes[lane(n.lane)].name}</small><strong>{n.name}</strong><span>{n.summary}</span></button>
+            <div class="tale" id={`tale-${id}`} hidden>
+              <Choice name="telling" label="Which telling" options={[['story', 'The story told'], ['history', 'What historians say']]} look="chips small" />
+              <p data-tells="story">{n.story}</p>
+              <p data-tells="history">{n.history}</p>
+              <More article={n.article} />
+            </div>
+          </div>
+        </li>
+      ))}
+    </ol>
+  </div>
+  <section class="after"><h2>If you want to read one thing</h2>
+    <p>Start with the Heart Sutra, because it is one page long and Zen people chant it every day. Then the Platform Sutra, which tells a story and explains itself as it goes. After that, take the Gateless Gate one case at a time, and the Record of Linji for the clearest statement of what Rinzai is about.</p>
+    <More article={article('reading')} /><More article={article('heart')} /><More article={article('story')} />
+  </section>
+  <script>import '../scripts/trace';</script>
+</Base>

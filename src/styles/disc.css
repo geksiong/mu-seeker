@@ -1,0 +1,14 @@
+/* The round holder of the brushed circle. */
+.disc {
+  flex: none;
+  width: min(76vw,46vh,440px);
+  aspect-ratio: 1;
+}
+.disc.breathe {
+  animation: breath 10s ease-in-out infinite;
+}
+.disc.held {
+  opacity: .35;
+  animation-play-state: paused;
+}
+@keyframes breath{0%,100%{transform:scale(.93)}42%{transform:scale(1.05)}}

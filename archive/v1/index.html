@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Seeker</title>
+<meta name="description" content="Explore Zen by looking: experiments on the self, guided meditation, a lineage map and comparisons with other traditions.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131314" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+<script>try{const t=JSON.parse(localStorage.getItem('seeker.theme'));if(t)document.documentElement.dataset.theme=t}catch{}</script>
+</head>
+<body>
+<header class="bar"><a href="#/home" class="mark">Seeker</a><span><a href="#/journal">Journal</a><button type="button" id="theme">Night</button></span></header>
+<main id="main" tabindex="-1"><noscript><p>Seeker needs JavaScript to run.</p></noscript></main>
+<nav aria-label="Main"><a href="#/inquire">Inquire</a><a href="#/sit">Sit</a><a href="#/trace">Trace</a><a href="#/compare">Compare</a><a href="#/library">Library</a></nav>
+<div id="stage" role="dialog" aria-modal="true" aria-label="Meditation" hidden></div>
+<script src="js/content.js"></script>
+<script src="js/core.js"></script>
+<script src="js/library/texts.js"></script>
+<script src="js/library/essays.js"></script>
+<script src="js/library/beside.js"></script>
+<script src="js/library.js"></script>
+<script src="js/inquire.js"></script>
+<script src="js/sit.js"></script>
+<script src="js/explore.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

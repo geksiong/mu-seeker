@@ -1,0 +1,15 @@
+---
+import { list } from '../lib/content';
+import More from './More.astro';
+const parts = await list('parts');
+---
+<section class="after">
+  <h2>Take the Buddhism out</h2>
+  <p>Secular Zen keeps some parts and leaves others. That can be a fair choice. Tap a part to remove it and see what you are left with.</p>
+  <div class="stones">
+    {parts.map(p => <button type="button" aria-pressed="true" data-part={p.id}><strong>{p.data.name}</strong><span>{p.data.gloss}</span></button>)}
+  </div>
+  <div class="remains" data-remains aria-live="polite"></div>
+  <More article={{ collection: 'library', id: 'beat' }} />
+</section>
+<script>import '../scripts/remains';</script>

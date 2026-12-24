@@ -1,0 +1,21 @@
+---
+import Base from '../../layouts/Base.astro';
+import ArticleItem from '../../components/ArticleItem.astro';
+import '../../styles/library.css';
+import { list } from '../../lib/content';
+import { href } from '../../lib/site';
+import { groups } from '../../lib/vocabulary';
+const articles = await list('library');
+---
+<Base title="Library" tab="/library/">
+  <header class="top"><h1>Library</h1><p>Longer articles for when a few lines are not enough. Each ends with books and free translations, so you can carry on without this app.</p></header>
+  {groups.map(group => (
+    <section class="shelf"><h2>{group.name}</h2>
+      {'about' in group && <p>{group.about}</p>}
+      <ul class="list">
+        {group.id === 'start' && <li><a href={href('/zen/')}><strong>What is Zen?</strong><span>A short overview: what it is, what it stands on, and why it is still Buddhism.</span></a></li>}
+        {articles.filter(a => a.data.group === group.id).map(article => <ArticleItem article={article} />)}
+      </ul>
+    </section>
+  ))}
+</Base>

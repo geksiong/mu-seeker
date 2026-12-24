@@ -1,0 +1,50 @@
+/* The shape of all content. A missing field or a misspelt value stops the build. */
+import { defineCollection, reference } from 'astro:content';
+import { file, glob } from 'astro/loaders';
+import { z } from 'astro/zod';
+import { parse } from 'yaml';
+import { groups, kinds, lanes, origins } from './lib/vocabulary';
+
+const article = reference('library').optional();
+/* Astro does not promise to keep entries in order, so each one is numbered by its place in the file. */
+const parser = (text: string) => (parse(text) as Record<string, unknown>[]).map((entry, order) => ({ ...entry, order }));
+const data = <T extends z.ZodRawShape>(name: string, shape: T) =>
+  defineCollection({ loader: file(`src/data/${name}.yaml`, { parser }), schema: z.object({ id: z.string(), order: z.number(), ...shape }) });
+
+export const collections = {
+  library: defineCollection({
+    loader: glob({ base: './src/content/library', pattern: '*.md' }),
+    schema: z.object({
+      title: z.string(),
+      summary: z.string(),
+      group: z.enum(groups.map(g => g.id)),
+      order: z.number(),
+      next: z.array(reference('library')),
+      read: z.array(z.object({ title: z.string(), note: z.string(), url: z.string().optional() })).min(1)
+    })
+  }),
+  experiments: data('experiments', {
+    name: z.string(), time: z.string(), summary: z.string(),
+    after: z.object({ text: z.array(z.string()), article: reference('library'), sit: reference('sits'), invite: z.string(), ask: z.string() }).optional()
+  }),
+  koans: data('koans', { name: z.string(), phrase: z.string(), text: z.string(), ask: z.string(), source: z.string(), context: z.string(), article }),
+  sits: data('sits', {
+    name: z.string(), native: z.string().optional(), minutes: z.number(), summary: z.string(), about: z.string(),
+    seated: z.boolean(), breathe: z.boolean(), koan: z.boolean(), lines: z.array(z.string()), article
+  }),
+  lineage: data('lineage', {
+    name: z.string(), when: z.string(), lane: z.enum(lanes.map(l => l.id)), kind: z.enum(kinds.map(k => k.id)),
+    from: z.array(reference('lineage')), summary: z.string(), story: z.string(), history: z.string(), article
+  }),
+  traditions: data('traditions', { name: z.string(), article: reference('library') }),
+  questions: data('questions', {
+    name: z.string(), ask: z.string(), zen: z.string(),
+    answers: z.record(z.string(), z.object({ view: z.string(), meets: z.string(), parts: z.string() }))
+  }),
+  influences: data('influences', { text: z.string(), answer: z.enum(origins), why: z.string() }),
+  verse: data('verse', { line: z.string(), meaning: z.string(), article }),
+  teachings: data('teachings', { name: z.string(), plain: z.string(), zen: z.string(), today: z.string(), article }),
+  branches: data('branches', { name: z.string(), where: z.string(), what: z.string(), zen: z.string() }),
+  parts: data('parts', { name: z.string(), gloss: z.string() }),
+  modern: data('modern', { name: z.string(), text: z.string(), try: z.string(), sit: reference('sits') })
+};

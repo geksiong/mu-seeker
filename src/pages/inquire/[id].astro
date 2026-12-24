@@ -1,0 +1,26 @@
+---
+/* Every experiment except the koan room, which has a page of its own. */
+import type { CollectionEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import More from '../../components/More.astro';
+import '../../styles/inquire.css';
+import { entry, list } from '../../lib/content';
+import { href } from '../../lib/site';
+
+export const getStaticPaths = async () => (await list('experiments')).filter(e => e.data.after).map(e => ({ params: { id: e.id }, props: { experiment: e } }));
+interface Props { experiment: CollectionEntry<'experiments'> }
+const { id, data } = Astro.props.experiment, after = data.after!, sit = await entry(after.sit);
+---
+<Base title={data.name} description={data.summary} tab="/inquire/" interactive>
+  <a class="back" href={href('/inquire/')}>All experiments</a>
+  <h1>{data.name}</h1>
+  <div class="lab" data-experiment={id}></div>
+  <section class="after" data-after hidden>
+    <h2>What the tradition says</h2>
+    {after.text.map(t => <p>{t}</p>)}
+    <More article={after.article} />
+    <journal-note about={data.name} prompt={after.ask}></journal-note>
+    <p><a class="btn main" href={href(`/sit/${sit.id}/`)}>{after.invite}</a></p>
+  </section>
+  <script>import '../../scripts/experiments/run';</script>
+</Base>

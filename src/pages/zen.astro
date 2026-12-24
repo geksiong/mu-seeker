@@ -1,0 +1,37 @@
+---
+import Base from '../layouts/Base.astro';
+import More from '../components/More.astro';
+import Remains from '../components/Remains.astro';
+import '../styles/zen.css';
+import { entry, list } from '../lib/content';
+import { href } from '../lib/site';
+const [verse, teachings, branches, modern] = await Promise.all([list('verse'), list('teachings'), list('branches'), list('modern')]);
+---
+<Base title="What is Zen?" description="A short overview: what it is, what it stands on, and why it is still Buddhism." tab="/library/">
+  <a class="back" href={href('/library/')}>Library</a>
+  <header class="top"><h1>What is Zen?</h1>
+    <p>A school of Mahayana Buddhism that took shape in China from about the 6th century. It holds that what the Buddha woke up to can be seen directly, by you, here, and it uses sitting, questions, work and a teacher to get you to look.</p>
+    <p>It is not a mood, a style of interior or a synonym for calm.</p>
+  </header>
+  <section><h2>In its own words</h2>
+    <p>Four lines, credited to Bodhidharma but put together centuries after him, are Zen’s best-known description of itself. Open each one.</p>
+    <div class="folds">{verse.map(({ data: v }) => <details><summary>{v.line}</summary><p>{v.meaning}</p><More article={v.article} /></details>)}</div>
+  </section>
+  <section><h2>What it stands on</h2>
+    <p>Zen can sound as if it had thrown Buddhism out. It is closer to the truth to say that it swallowed it. Almost everything a Zen teacher says assumes these eight teachings.</p>
+    <div class="folds">{teachings.map(({ data: t }) => <details><summary>{t.name}</summary><p>{t.plain}</p><p><strong>In Zen.</strong> {t.zen}</p><p><strong>Today.</strong> {t.today}</p><More article={t.article} /></details>)}</div>
+  </section>
+  <section><h2>Its Buddhist family</h2>
+    <div class="folds">{branches.map(({ data: b }) => <details><summary>{b.name}</summary><p class="soft">{b.where}</p><p>{b.what}</p><p>{b.zen}</p></details>)}</div>
+    <p><a href={href('/trace/')}>See how they are related</a></p>
+  </section>
+  <Remains />
+  <section><h2>Zen and right now</h2>
+    <p>Old teachings, present trouble. Each comes with something to try and a sit to go with it.</p>
+    <div class="folds">{modern.map(async ({ data: m }) => <details><summary>{m.name}</summary><p>{m.text}</p><p><strong>Try.</strong> {m.try}</p><p><a href={href(`/sit/${m.sit.id}/`)}>{(await entry(m.sit)).data.name}</a></p></details>)}</div>
+    <More article={{ collection: 'library', id: 'modern' }} />
+  </section>
+  <section><h2>About the words here</h2>
+    <p>Sayings and koans are paraphrased, not quoted from published translations. Dates follow common scholarly usage, and many early ones are uncertain. To go further, look for Peter Harvey’s An Introduction to Buddhism, Heinrich Dumoulin’s Zen Buddhism: A History, and John McRae’s Seeing Through Zen, which is a good antidote to the second.</p>
+  </section>
+</Base>

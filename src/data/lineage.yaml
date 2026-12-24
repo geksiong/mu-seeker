@@ -1,0 +1,362 @@
+# The lineage river, in order of time. "from" lists the entries this one descends from or draws on.
+- id: buddha
+  name: The Buddha
+  when: c. 5th century BCE
+  lane: india
+  kind: person
+  from: []
+  summary: Siddhartha Gautama sits down under a tree and does not get up until he understands suffering.
+  story: One day the Buddha stood before a crowd and, instead of speaking, held up a flower. Only Mahakashyapa smiled. The Buddha said that he had passed on the treasury of the true eye, outside words and scriptures. Zen counts this as its own beginning.
+  history: Historians accept a teacher who lived around the 5th century BCE, though the dates are argued over. The flower story has no known Indian source. It appears in Chinese Zen texts around a thousand years ago and expresses how Zen saw itself.
+  article: early
+- id: dao
+  name: Laozi and Zhuangzi
+  when: 4th–3rd century BCE
+  lane: china
+  kind: family
+  from: []
+  summary: China’s own philosophy of the unforced and the unnameable, in place long before Buddhism arrives.
+  story: Laozi, weary of the court, rode west on a water buffalo. A gatekeeper asked him to write down what he knew, and he left behind the short book we call the Daodejing.
+  history: Laozi may not have been one person, and the book was probably compiled over time. The Zhuangzi, with its jokes, butchers and useless trees, is the closer cousin to Zen in humour and style. When Buddhism came to China, this was the language educated readers already had.
+  article: taoism
+- id: theravada
+  name: Theravada and the Pali Canon
+  when: c. 1st century BCE
+  lane: india
+  kind: family
+  from:
+    - buddha
+  summary: The early teachings are written down in Sri Lanka after centuries of recitation.
+  story: Five hundred awakened disciples are said to have met after the Buddha’s death and recited everything he taught from memory.
+  history: Theravada is the living tradition of Sri Lanka, Thailand, Myanmar, Laos and Cambodia, and the source of modern insight meditation. Its canon preserves the four noble truths, non-self and mindfulness of breathing. Zen shares all of these, even where it speaks very differently.
+  article: early
+- id: prajna
+  name: Heart and Diamond Sutras
+  when: from c. 1st century BCE
+  lane: india
+  kind: text
+  from:
+    - buddha
+  summary: Form is emptiness, emptiness is form. The philosophical ground Zen stands on.
+  story: Huineng, a poor woodcutter, heard someone reciting the Diamond Sutra in the street. At the words about letting the mind arise without resting anywhere, he woke up.
+  history: Both belong to the Perfection of Wisdom literature of Mahayana Buddhism. The Heart Sutra, about a page long, is chanted daily in Zen temples around the world. Some scholars think its short form was put together in China. The Diamond Sutra’s method, stating something, denying it, then using the word anyway, is close to the logic of koans.
+  article: heart
+- id: vimala
+  name: Vimalakirti Sutra
+  when: c. 1st–2nd century
+  lane: india
+  kind: text
+  from:
+    - buddha
+  summary: A householder outshines the monks, and answers the deepest question with silence.
+  story: Asked to explain non-duality, thirty-two bodhisattvas each give a fine answer. Vimalakirti says nothing at all. Manjushri, the bodhisattva of wisdom, declares that this is the true way in.
+  history: A Mahayana sutra, especially loved in China in Kumarajiva’s translation of 406. Its hero has a family, a business and a sense of humour. It made it easier to imagine awakening in ordinary life.
+  article: vimalakirti
+- id: arrival
+  name: Buddhism reaches China
+  when: c. 1st century
+  lane: china
+  kind: family
+  from:
+    - theravada
+    - prajna
+    - dao
+  summary: Monks and merchants carry the teaching along the Silk Road into a Taoist and Confucian world.
+  story: Emperor Ming dreamed of a golden man flying over the palace. His advisers said it was the Buddha, and he sent envoys west who came back with scriptures on a white horse.
+  history: Buddhism came gradually, with traders and travelling monks, and a community is recorded by 65 CE. Early translators sometimes borrowed Taoist words, such as wuwei for nirvana. This is one real channel of Taoist influence, though how far it changed the ideas themselves is still debated.
+  article: taoism
+- id: nagarjuna
+  name: Nagarjuna
+  when: c. 2nd century
+  lane: india
+  kind: person
+  from:
+    - prajna
+  summary: Argues that nothing exists by itself, and that emptiness is empty too.
+  story: He is said to have dived to the palace of the serpent kings and brought back the wisdom sutras they had kept safe.
+  history: The founding thinker of the Middle Way school. For him, empty does not mean non-existent. It means dependent on everything else. Zen lists him among its Indian ancestors, although that list was assembled later in China.
+  article: emptiness
+- id: kumarajiva
+  name: Kumarajiva
+  when: "401"
+  lane: china
+  kind: person
+  from:
+    - arrival
+    - vimala
+    - nagarjuna
+  summary: Heads a great translation workshop at Chang’an. China still reads his versions.
+  story: He promised that if his translations were true, his tongue would not burn at his cremation. It was found whole in the ashes.
+  history: Working with a large team, he put the Diamond, Vimalakirti and Lotus sutras and Nagarjuna’s philosophy into clear, beautiful Chinese. Without him the raw material of Zen would not have been there.
+  article: reading
+- id: lanka
+  name: Lankavatara Sutra
+  when: "443"
+  lane: china
+  kind: text
+  from:
+    - arrival
+  summary: Everything you experience is shaped by mind. Turn around and see it.
+  story: Bodhidharma handed this sutra to Huike and told him it was all he would need in China.
+  history: First surviving Chinese translation 443. It combines the “mind only” teaching with buddha-nature. Some early Zen teachers were known as masters of the Lankavatara, before the Diamond Sutra took over as the favourite.
+  article: lankavatara
+- id: schools
+  name: Tiantai, Huayan and Pure Land
+  when: 6th–7th century
+  lane: china
+  kind: family
+  from:
+    - kumarajiva
+  summary: "Zen’s Chinese siblings: the great synthesis, the infinite net, and the saving name."
+  story: "Huayan teachers described the net of Indra: a jewel at every knot, each one reflecting all the others."
+  history: Zen did not grow up alone. It drew meditation methods from Tiantai and the vision of total interdependence from Huayan. Pure Land devotion to Amitabha is still the most widespread practice in East Asian Buddhism, and in China and Vietnam it is often combined with Zen.
+  article: lotus
+- id: bodhidharma
+  name: Bodhidharma
+  when: c. 5th–6th century
+  lane: china
+  kind: person
+  from:
+    - buddha
+    - lanka
+  summary: The scowling, bearded outsider who sat facing a wall.
+  story: Emperor Wu listed all the temples he had built and asked what merit he had earned. “None,” said Bodhidharma. “Then who are you?” “I don’t know.” He crossed the Yangzi on a reed and faced a cave wall for nine years, until Huike cut off his own arm to prove he was serious.
+  history: A foreign monk of this name probably existed. The earliest mention, from 547, describes an elderly visitor admiring a pagoda. The emperor, the reed and the nine years were added over the following centuries. A short text on “two entrances and four practices” may preserve something of his teaching.
+  article: story
+- id: huineng
+  name: Huineng and the Platform Sutra
+  when: 638–713
+  lane: china
+  kind: person
+  from:
+    - bodhidharma
+    - prajna
+  summary: An illiterate kitchen worker beats the head monk in a poetry contest.
+  story: "The head monk wrote that the mind is a mirror to be polished daily. Huineng had a reply written beside it: there is no mirror, so where could dust settle? He was given the robe in secret at midnight and fled south as the Sixth Ancestor."
+  history: Almost nothing certain is known of him. His fame owes much to Shenhui, who campaigned for him in the 730s against the so-called Northern School. The oldest surviving Platform Sutra dates from around the late 8th century. It is the one Chinese Zen text honoured with the title “sutra”, a word usually kept for the Buddha’s own teaching.
+  article: platform
+- id: mazu
+  name: Mazu
+  when: 709–788
+  lane: china
+  kind: person
+  from:
+    - huineng
+  summary: “Ordinary mind is the Way.” The shouting, nose-tweaking style begins.
+  story: Mazu was sitting hard in meditation. His teacher picked up a tile and began to polish it. “What are you doing?” “Making a mirror.” “You can’t make a mirror by polishing a tile.” “Then how will you make a buddha by sitting?”
+  history: Mazu’s Hongzhou school shaped what we now think of as Zen. “The Way” is dao, and here the Taoist flavour is strong. The liveliest encounter stories were polished in later collections, so they are better read as literature than as transcripts.
+  article: buddha-nature
+- id: tibet
+  name: Vajrayana and Tibet
+  when: 8th century
+  lane: india
+  kind: family
+  from:
+    - nagarjuna
+  summary: The tantric path crosses the Himalayas and meets Zen there.
+  story: "King Trisong Detsen called a debate at Samye monastery between the Indian scholar Kamalashila and the Chinese Zen monk Moheyan: is awakening gradual or sudden? In the Tibetan telling, India won."
+  history: Vajrayana uses ritual, visualisation and close work with a teacher. Whether a single formal debate took place around 792–794 is uncertain, but documents found at Dunhuang show that Zen was indeed taught in Tibet.
+- id: baizhang
+  name: Baizhang
+  when: 749–814
+  lane: china
+  kind: person
+  from:
+    - mazu
+  summary: “A day without work, a day without food.”
+  story: When he was very old his monks hid his tools so that he would rest. He stopped eating until they gave them back.
+  history: "He is credited with the first monastic code for Zen, although its surviving forms are later and close to general Buddhist rules. The ideal mattered: practice includes the garden, the kitchen and the broom."
+- id: linji
+  name: Linji (Rinzai)
+  when: d. 866
+  lane: china
+  kind: person
+  from:
+    - baizhang
+  summary: Founder of the line that bears his name. He teaches people to stop looking to others for what they already have.
+  story: Three times he asked Huangbo about the heart of the teaching, and three times he was hit. Sent to another teacher, he suddenly understood how kind Huangbo had been. “So there’s not much to Huangbo’s Buddhism after all!”
+  history: He lived through the great persecution of Buddhism in 845. The standard Record of Linji was edited around 1120, long after his death. Its message is that nothing is missing in you, so stop running around looking for it. “If you meet the Buddha, kill the Buddha” means that you should not depend on any authority, even an inner image of perfection. The shouts interrupt a student who is looking for the answer in somebody else’s words.
+  article: linji
+- id: zhaozhou
+  name: Zhaozhou (Jōshū)
+  when: 778–897
+  lane: china
+  kind: person
+  from:
+    - mazu
+  summary: Teaches with a few plain words, pointing back to what is happening now.
+  story: He set out on pilgrimage at sixty, saying he would learn from a child of seven if the child knew better, and teach a man of a hundred if he did not. He is said to have lived to 120.
+  history: More cases in the classic koan collections feature Zhaozhou than almost anyone else. His “Mu” became the most widely used first koan.
+  article: buddha-nature
+- id: dongshan
+  name: Dongshan (Tōzan)
+  when: 807–869
+  lane: china
+  kind: person
+  from:
+    - huineng
+  summary: Co-founder of the Caodong line, which becomes Sōtō in Japan.
+  story: "Crossing a stream, he saw his reflection in the water and understood: “It is now me. I am not it.”"
+  history: Caodong descends from Huineng by a different branch from Linji’s. It came to favour quiet, objectless sitting. The two lines criticised each other, borrowed from each other, and are the two that survived.
+  article: dogen
+- id: bluecliff
+  name: Blue Cliff Record and Gateless Gate
+  when: 1125–1229
+  lane: china
+  kind: text
+  from:
+    - linji
+    - zhaozhou
+  summary: Old encounters become koans, “public cases”, with commentary full of jokes and traps.
+  story: Dahui, seeing students memorise clever answers from his own teacher’s Blue Cliff Record, is said to have burned the printing blocks.
+  history: The Blue Cliff Record grew from Xuedou’s poems and Yuanwu’s lectures. The Gateless Gate, 48 cases by Wumen, followed in 1228–29 and is the easiest one to begin with. Both are sophisticated works of Song dynasty literature, written by a tradition that claims not to depend on words.
+  article: collections
+- id: dahui
+  name: Dahui
+  when: 1089–1163
+  lane: china
+  kind: person
+  from:
+    - linji
+  summary: Teaches people to hold on to one “critical phrase” in the middle of a busy life.
+  story: He told officials and widows alike that practice in the midst of activity is far stronger than practice in quiet.
+  history: His method of focusing on the key phrase of a koan, such as Mu, spread to Korea and Japan and still shapes Rinzai training. Many of his letters are to lay people with jobs and families. He criticised silent sitting that had gone dead, which sharpened the line between the Linji and Caodong schools.
+  article: koans
+- id: ox
+  name: Ten Ox-Herding Pictures
+  when: 12th century
+  lane: china
+  kind: text
+  from:
+    - linji
+  summary: A seeker looks for a lost ox, finds it, tames it, forgets it, and goes back to the market.
+  story: The eighth picture is an empty circle. The story does not stop there. In the tenth the seeker walks into town with open hands, mud on the feet and a smile.
+  history: "Kuoan’s ten-picture version is the best known, and earlier series ended at the empty circle. The two added pictures make a point: awakening is not finished until it returns to other people. This app is named for that seeker."
+  article: oxherding
+- id: seon
+  name: Jinul and Korean Seon
+  when: 1158–1210
+  lane: korea-vietnam
+  kind: person
+  from:
+    - dahui
+  summary: Sudden awakening, followed by gradual cultivation.
+  story: Jinul had his great openings while reading. One of them came from Dahui’s letters, at the line that Zen is not in quiet places or in noisy ones.
+  history: Zen reached Korea by the 8th–9th century. Jinul joined koan practice with study of the sutras, and his approach still marks the Jogye Order. The question “What is this?” is widely used in Korea today.
+  article: koans
+- id: eisai
+  name: Eisai
+  when: 1141–1215
+  lane: japan
+  kind: person
+  from:
+    - linji
+  summary: Brings the Rinzai line to Japan in 1191, along with a taste for tea.
+  story: He gave a hungover shogun a bowl of tea and a book on its benefits.
+  history: He went on practising esoteric Tendai ritual alongside Zen. A stricter Song-style Rinzai was established by later teachers, some of them Chinese immigrants, with samurai backing. Zen’s influence on tea, gardens, ink painting and Nō grew over the following centuries.
+- id: dogen
+  name: Dōgen
+  when: 1200–1253
+  lane: japan
+  kind: person
+  from:
+    - dongshan
+  summary: Founder of Japanese Sōtō. To study the self is to forget the self.
+  story: "As a boy he asked: if we already have buddha-nature, why practise? In China his teacher scolded a dozing monk with the words “drop off body and mind”, and the question fell away."
+  history: He brought back the Caodong line, called Sōtō in Japanese. His Shōbōgenzō was little read for centuries and is now seen as one of the great works of Japanese thought. He used koans constantly, so the common picture of Rinzai as koans and Sōtō as sitting is only half true.
+  article: dogen
+- id: truclam
+  name: Trần Nhân Tông and Vietnamese Thiền
+  when: "1299"
+  lane: korea-vietnam
+  kind: person
+  from:
+    - dahui
+  summary: An emperor who fought off the Mongols becomes a monk on a mountain.
+  story: After two victories he gave up the throne, became a monk and founded the Trúc Lâm, or Bamboo Forest, school on Mount Yên Tử.
+  history: Tradition traces Vietnamese Thiền to the Indian monk Vinitaruci in 580, a lineage probably put together later. Trúc Lâm was a real and distinctly Vietnamese school. Later lines, including the one Thích Nhất Hạnh belonged to, descend from Linji.
+- id: daito
+  name: Daitō Kokushi
+  when: 1282–1337
+  lane: japan
+  kind: person
+  from:
+    - linji
+  summary: Founder of Daitoku-ji in Kyoto, and source of the Rinzai line that lasted.
+  story: "After his awakening he is said to have lived for years among beggars under a bridge. The emperor went looking for him with a basket of melons: “Take this without using your hands.” “Give it to me without using yours.”"
+  history: His teacher Nanpo Jōmyō had trained in China. The line from Nanpo to Daitō to Kanzan is known as Ōtōkan. It depended less on the shogunate than the large official temples did, and today’s Rinzai descends from it.
+- id: ikkyu
+  name: Ikkyū
+  when: 1394–1481
+  lane: japan
+  kind: person
+  from:
+    - daito
+  summary: Poet, critic of religious hypocrisy, and late in life abbot of Daitoku-ji.
+  story: "He carried a wooden sword through the streets and said it was like the priests of the day: impressive in the scabbard, useless when drawn."
+  history: His poems about brothels, wine and his late-life love for the blind singer Mori attack religious hypocrisy. He helped rebuild Daitoku-ji after civil war destroyed it.
+- id: bankei
+  name: Bankei
+  when: 1622–1693
+  lane: japan
+  kind: person
+  from:
+    - daito
+  summary: Teaches that the mind you were born with is already clear, and that anger is a habit we add.
+  story: A monk asked for help with his short temper. “Show it to me.” “I can’t right now.” “Then it isn’t really yours, is it?”
+  history: A Rinzai teacher who drew huge crowds by speaking plain Japanese and hardly using koans. His line faded, but his sermons read as if they were given yesterday.
+- id: hakuin
+  name: Hakuin
+  when: 1686–1769
+  lane: japan
+  kind: person
+  from:
+    - daito
+  summary: Revives Rinzai, asks about the sound of one hand, and paints with great humour.
+  story: Accused of fathering a girl’s child, he said only, “Is that so?” and cared for the baby. When the truth came out a year later and the family wanted it back, he said, “Is that so?”
+  history: The baby story is a popular legend. What is certain is that all Rinzai lines in Japan today run through him, and that his students’ students arranged koans into a course of training. He insisted that seeing your nature is the start, and that caring for others must follow.
+  article: koans
+- id: suzuki
+  name: Shaku Sōen and D. T. Suzuki
+  when: 1893–1966
+  lane: west
+  kind: person
+  from:
+    - hakuin
+  summary: Zen enters English through a Rinzai abbot and his translator.
+  story: At the World’s Parliament of Religions in Chicago in 1893, Shaku Sōen spoke for Zen. His student D. T. Suzuki went on to teach the West what Zen was, and counted John Cage and Erich Fromm among his listeners.
+  history: Suzuki presented Zen as pure experience beyond religion and culture. That made it portable, and it played down ritual, ethics and monastic life. Scholars have also shown how far some Zen leaders, including Shaku Sōen, supported Japan’s wars. Insight did not guarantee good judgement.
+  article: beat
+- id: sf
+  name: Shunryū Suzuki
+  when: 1959–1971
+  lane: west
+  kind: person
+  from:
+    - dogen
+  summary: A quiet Sōtō priest in San Francisco opens the door every morning. People come and sit.
+  story: "Asked to put Buddhism in a nutshell, he is said to have answered: “Everything changes.”"
+  history: He founded San Francisco Zen Center and Tassajara, the first Zen monastery outside Asia. His talks became Zen Mind, Beginner’s Mind (1970). As Western centres grew, several went through serious scandals over teachers’ abuse of power, which led to ethics codes.
+- id: mbsr
+  name: Mindfulness in the clinic
+  when: "1979"
+  lane: west
+  kind: family
+  from:
+    - suzuki
+    - theravada
+  summary: Jon Kabat-Zinn takes meditation into a hospital and leaves the religion outside.
+  story: He has described the idea for the programme coming to him in a few seconds on a retreat.
+  history: Mindfulness-Based Stress Reduction draws on insight meditation, yoga and Zen. Studies support modest benefits for stress, anxiety and preventing relapse in depression. Critics ask what goes missing when attention is separated from ethics and wisdom.
+  article: modern
+- id: tnh
+  name: Thích Nhất Hạnh
+  when: 1926–2022
+  lane: west
+  kind: person
+  from:
+    - truclam
+  summary: "Engaged Buddhism: go and help, and breathe while you do it."
+  story: He would hold up a sheet of paper and ask people to see the cloud in it. Without a cloud there is no rain, without rain no trees, without trees no paper.
+  history: He was exiled from Vietnam for opposing the war, and Martin Luther King Jr. nominated him for the Nobel Peace Prize. He founded Plum Village in France in 1982. His word “interbeing” puts dependent arising into everyday language.
+  article: emptiness

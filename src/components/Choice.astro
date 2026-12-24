@@ -1,0 +1,8 @@
+---
+/* A row of buttons where one is pressed. Scripts wire it up with choice() from scripts/dom.ts. */
+interface Props { name: string; label: string; options: readonly (readonly [value: string | number, text: string | number])[]; look?: string }
+const { name, label, options, look = 'chips' } = Astro.props;
+---
+<div class={look} role="group" aria-label={label} data-choice={name}>
+  {options.map(([value, text]) => <button type="button" value={value} aria-pressed="false">{text}</button>)}
+</div>

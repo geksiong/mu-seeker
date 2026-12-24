@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import Choice from '../components/Choice.astro';
+import Influences from '../components/Influences.astro';
+import More from '../components/More.astro';
+import '../styles/compare.css';
+import { list } from '../lib/content';
+
+const questions = await list('questions'), traditions = await list('traditions');
+const pairs = questions.flatMap(question => traditions.map(tradition => {
+  const answer = question.data.answers[tradition.id];
+  if (!answer) throw new Error(`Question "${question.id}" has no answer for "${tradition.id}"`);
+  return { question, tradition, answer };
+}));
+---
+<Base title="Compare" tab="/compare/" interactive>
+  <header class="top"><h1>Compare</h1><p>Five questions people have always asked. Put Zen beside another tradition and look at both the overlap and the gap.</p></header>
+  <div class="field">
+    <Choice name="question" label="Question" options={questions.map(q => [q.id, q.data.name])} />
+    <Choice name="tradition" label="Beside Zen" options={traditions.map(t => [t.id, t.data.name])} look="chips scroll quiet" />
+  </div>
+  <div class="pairs" aria-live="polite">
+    {pairs.map(({ question, tradition, answer }, i) => (
+      <div data-pair={`${question.id} ${tradition.id}`} hidden={i > 0}>
+        <h2 class="big">{question.data.ask}</h2>
+        <div class="sides"><section><h3>Zen</h3><p>{question.data.zen}</p></section><section><h3>{tradition.data.name}</h3><p>{answer.view}</p></section></div>
+        <div class="sides thin"><section class="meets"><h3>Where they meet</h3><p>{answer.meets}</p></section><section class="parts"><h3>Where it breaks down</h3><p>{answer.parts}</p></section></div>
+        <More article={tradition.data.article} />
+      </div>
+    ))}
+  </div>
+  <p class="soft">Each of these is a large and argumentative family. A few sentences cannot be fair to all of it, so each has a full article.</p>
+  <Influences />
+  <script>import '../scripts/compare';</script>
+</Base>

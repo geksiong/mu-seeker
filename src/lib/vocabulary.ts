@@ -1,0 +1,35 @@
+/* Fixed sets of values that both the content and the pages rely on. */
+export const groups = [
+  { id: 'start', name: 'Start here' },
+  { id: 'texts', name: 'The core texts', about: 'What each one covers, why Zen cares about it, and how to approach it. The Heart Sutra is here in full, and the Platform Sutra in an abridged translation.' },
+  { id: 'ideas', name: 'The ideas', about: 'The three that everything else depends on.' },
+  { id: 'practice', name: 'Practice' },
+  { id: 'beside', name: 'Beside Zen', about: 'Other traditions that asked the same questions: where they agree with Zen, and where the likeness ends.' },
+  { id: 'history', name: 'Zen then and now', about: 'Its real history, and its life in the modern world.' }
+] as const;
+
+export const lanes = [
+  { id: 'india', name: 'India and beyond' },
+  { id: 'china', name: 'China' },
+  { id: 'korea-vietnam', name: 'Korea and Vietnam' },
+  { id: 'japan', name: 'Japan' },
+  { id: 'west', name: 'The West' }
+] as const;
+
+export const kinds = [
+  { id: 'person', name: 'People' },
+  { id: 'text', name: 'Texts' },
+  { id: 'family', name: 'Wider family' }
+] as const;
+
+export const origins = ['taoist', 'buddhist', 'both'] as const;
+
+/** The main areas of the site, in the order they are shown. `tab` puts one in the main navigation. */
+export const areas = [
+  { path: '/inquire/', mark: '問', name: 'Inquire', about: 'Experiments on the self', tab: true },
+  { path: '/sit/', mark: '坐', name: 'Sit', about: 'Guided meditation, text and bells', tab: true },
+  { path: '/trace/', mark: '流', name: 'Trace', about: 'From India to your screen', tab: true },
+  { path: '/compare/', mark: '比', name: 'Compare', about: 'Beside Taoism, the Stoics and others', tab: true },
+  { path: '/library/', mark: '經', name: 'Library', about: 'The core texts and ideas, explained in full', tab: true },
+  { path: '/zen/', mark: '地', name: 'What is Zen?', about: 'And why it is still Buddhism', tab: false }
+];

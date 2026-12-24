@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import '../styles/journal.css';
+import { href } from '../lib/site';
+---
+<Base title="Journal" interactive>
+  <header class="top"><h1>Journal</h1><p>Kept only in this browser. Clearing your browser data clears it too, so download anything you want to keep.</p></header>
+  <div data-empty hidden>
+    <p>Nothing here yet. Each experiment and sit ends with room for a few words, and they collect here.</p>
+    <p><a class="btn main" href={href('/inquire/')}>Try an experiment</a></p>
+  </div>
+  <div data-full hidden>
+    <ul class="entries"></ul>
+    <p><button type="button" class="btn" id="download">Download as text</button></p>
+  </div>
+  <script>import '../scripts/journal';</script>
+</Base>

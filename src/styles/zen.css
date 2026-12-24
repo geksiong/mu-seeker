@@ -1,0 +1,51 @@
+/* What is Zen? */
+.folds summary {
+  font: 700 20px/1.35 var(--title);
+}
+.folds {
+  border-top: 1.5px solid var(--ink);
+  margin-bottom: 20px;
+}
+.stones {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 18px 0 24px;
+}
+.stones button {
+  display: grid;
+  align-content: center;
+  gap: 4px;
+  min-height: 112px;
+  padding: 12px;
+  text-align: center;
+  border: 0;
+  border-radius: 46% 54% 50% 50%/56% 52% 48% 44%;
+  background: var(--indigo);
+  color: #fff;
+  transition: opacity .4s,transform .4s;
+  line-height: 1.3;
+}
+.stones strong {
+  font: 700 17px/1.2 var(--title);
+}
+.stones span {
+  font-size: 13px;
+}
+.stones button[aria-pressed=false] {
+  background: none;
+  color: var(--soft);
+  outline: 1.5px dashed var(--soft);
+  transform: scale(.94);
+}
+.remains {
+  min-height: 210px;
+}
+.remains .big {
+  margin-bottom: 12px;
+}
+@media (min-width: 720px) {
+  .stones {
+    grid-template-columns: repeat(3,1fr);
+  }
+}

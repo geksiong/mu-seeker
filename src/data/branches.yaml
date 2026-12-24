@@ -1,0 +1,21 @@
+# Branches of Buddhism.
+- id: theravada
+  name: Theravada
+  where: Sri Lanka and Southeast Asia
+  what: Closest to the early texts. Mindfulness, insight, the monk’s path to liberation.
+  zen: Zen shares its foundations and its attention to breath and body. Its ideal is the arahant, where Zen looks to the bodhisattva.
+- id: pure
+  name: Pure Land
+  where: East Asia
+  what: Entrust yourself to Amitabha Buddha by calling his name.
+  zen: It relies on “other-power” where Zen speaks of “self-power”. Many teachers have said that they meet at the bottom.
+- id: vajrayana
+  name: Vajrayana
+  where: Tibet, the Himalayas, Mongolia
+  what: Ritual, mantra, visualisation, and devotion to a teacher.
+  zen: Rich where Zen is bare. Its Dzogchen teaching of resting in the mind’s nature can sound strikingly like Zen.
+- id: zen
+  name: Zen, Chan, Seon, Thiền
+  where: China, Korea, Vietnam, Japan
+  what: Sitting, koans, work, and direct meeting with a teacher.
+  zen: "One word travelled: Sanskrit dhyana, meditation, became Chinese chan, then seon, thiền and zen."

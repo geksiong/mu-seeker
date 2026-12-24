@@ -1,0 +1,8 @@
+---
+/* "Read more" link to a library article. Renders nothing when there is no article. */
+import { entry } from '../lib/content';
+import { href } from '../lib/site';
+interface Props { article?: { collection: 'library'; id: string } }
+const article = Astro.props.article && await entry(Astro.props.article);
+---
+{article && <p class="more"><a href={href(`/library/${article.id}/`)}>Read more: {article.data.title}</a></p>}

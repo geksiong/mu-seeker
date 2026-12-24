@@ -1,0 +1,111 @@
+/* Choosing a sit, and the sitting screen, which is always night. */
+.nums {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(44px,1fr));
+  gap: 6px;
+}
+.nums button {
+  padding: 0;
+}
+.check {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  min-height: 48px;
+  font-weight: 400;
+  font-size: 16px;
+}
+.check input {
+  width: 24px;
+  height: 24px;
+  flex: none;
+  accent-color: var(--kaki);
+}
+#stage {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  overflow-y: auto;
+  color-scheme: dark;
+  background: #14213a;
+  color: #e9ecf3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: max(20px,env(safe-area-inset-top,0px)) 24px max(20px,env(safe-area-inset-bottom,0px));
+  gap: 12px;
+}
+body.sitting {
+  overflow: hidden;
+}
+.words {
+  min-height: 150px;
+  text-align: center;
+  width: 100%;
+}
+.prompt {
+  font: 500 22px/1.5 var(--title);
+  margin: 0 auto;
+  max-width: 26em;
+  opacity: 0;
+  transition: opacity 1.4s;
+  text-wrap: balance;
+}
+.prompt.on {
+  opacity: 1;
+}
+.time {
+  margin: 10px auto 0;
+  color: #b9c4da;
+}
+#stage .btn {
+  color: #e9ecf3;
+  border-color: #7e8eae;
+}
+#stage .btn.main {
+  color: #131314;
+  background: #f0713f;
+  border-color: #f0713f;
+}
+.after-sit {
+  width: 100%;
+  max-width: 520px;
+}
+.after-sit .disc {
+  width: 120px;
+}
+#stage:has(.after-sit) .disc {
+  width: min(40vw,26vh);
+}
+#stage journal-note {
+  background: #1d2e4f;
+}
+#stage textarea {
+  background: #14213a;
+}
+#stage .soft {
+  color: #b9c4da;
+}
+@media (max-height: 480px) and (orientation: landscape) {
+  #stage {
+    justify-content: flex-start;
+  }
+  .disc {
+    width: 44vh;
+  }
+  .words {
+    min-height: 90px;
+  }
+}
+@media (min-width: 720px) {
+  .nums {
+    display: flex;
+  }
+  .nums button {
+    width: 52px;
+  }
+  #stage {
+    padding-block: 28px;
+  }
+}

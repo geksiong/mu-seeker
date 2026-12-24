@@ -1,0 +1,33 @@
+# The "Taoist, Buddhist or both?" exercise.
+- id: i1
+  text: Act without forcing.
+  answer: taoist
+  why: Wuwei, from the Daodejing. Zen took it to heart. Linji’s ideal is a person with “nothing to do”.
+- id: i2
+  text: Nothing, including you, exists by itself.
+  answer: buddhist
+  why: Emptiness and non-self. This is Zen’s Buddhist spine, argued out in India centuries before Zen.
+- id: i3
+  text: Words cannot hold the truth.
+  answer: both
+  why: The Daodejing opens with it. Vimalakirti answers with silence. Zen got it from both sides.
+- id: i4
+  text: I vow to free all beings.
+  answer: buddhist
+  why: The bodhisattva vow, chanted daily in Zen temples. Classical Taoism has no equivalent, and is wary of do-gooders.
+- id: i5
+  text: Be natural. Let things be so of themselves.
+  answer: taoist
+  why: Ziran. You can hear it behind “ordinary mind is the Way”, and see it in the gardens.
+- id: i6
+  text: Stop dividing the world into this and that.
+  answer: both
+  why: Zhuangzi evens things out, and Mahayana sutras teach non-duality. Two rivers meet here, and it is hard to tell the waters apart.
+- id: i7
+  text: What you do has consequences beyond this life.
+  answer: buddhist
+  why: Karma and rebirth came with Buddhism. Later religious Taoism absorbed them in turn, so influence ran both ways.
+- id: i8
+  text: Gather your energy in the lower belly.
+  answer: taoist
+  why: The “cinnabar field”, or tanden in Japanese, comes from Chinese medicine and Taoist practice. Hakuin made it central to Rinzai training.

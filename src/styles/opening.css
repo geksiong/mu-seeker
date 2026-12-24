@@ -1,0 +1,30 @@
+/* The opening breath. */
+body.opening {
+  padding: 0;
+}
+.threshold {
+  min-height: 92svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 26px;
+  text-align: center;
+}
+.threshold .big {
+  min-height: 1.4em;
+}
+.threshold .row {
+  min-height: 50px;
+}
+.skip {
+  position: fixed;
+  top: max(10px,env(safe-area-inset-top,0px));
+  right: 14px;
+  min-height: 44px;
+  padding: 0 10px;
+  border: 0;
+  background: none;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

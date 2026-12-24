@@ -1,0 +1,22 @@
+# Traditions that can be set beside Zen.
+- id: tao
+  name: Taoism
+  article: taoism
+- id: advaita
+  name: Advaita Vedanta
+  article: advaita
+- id: stoic
+  name: Stoicism
+  article: stoicism
+- id: christ
+  name: Christian mysticism
+  article: christian
+- id: sufi
+  name: Sufism
+  article: sufism
+- id: exist
+  name: Existentialism
+  article: existentialism
+- id: psych
+  name: Psychology
+  article: modern

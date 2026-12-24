@@ -1,0 +1,30 @@
+---
+import { render, type CollectionEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import ArticleItem from '../../components/ArticleItem.astro';
+import ReadingLink from '../../components/ReadingLink.astro';
+import '../../styles/library.css';
+import { entry, list } from '../../lib/content';
+import { href, minutes } from '../../lib/site';
+
+export const getStaticPaths = async () => (await list('library')).map(article => ({ params: { id: article.id }, props: { article } }));
+interface Props { article: CollectionEntry<'library'> }
+const { article } = Astro.props, { title, summary, read } = article.data;
+const { Content, headings } = await render(article), sections = headings.filter(h => h.depth === 2);
+const next = await Promise.all(article.data.next.map(entry));
+---
+<Base title={title} description={summary} tab="/library/">
+  <a class="back" href={href('/library/')}>Library</a>
+  <article class="read">
+    <h1>{title}</h1>
+    <p class="lead">{summary}</p>
+    <p class="soft">{minutes(article.body)} min read</p>
+    {sections.length > 3 && <details class="inside"><summary>In this article</summary><ul>{sections.map(s => <li><a href={`#${s.slug}`}>{s.text}</a></li>)}</ul></details>}
+    <Content />
+    <section class="after"><h2>Go further</h2>
+      {read.some(r => r.url?.startsWith('http')) && <p class="soft">Links marked <i class="leaves" aria-hidden="true"></i><span class="sr">as opening in a new tab</span> leave this app and need a connection. Titles without a link are books to look for.</p>}
+      <ul class="books">{read.map(r => <li><ReadingLink title={r.title} url={r.url} /><span>{r.note}</span></li>)}</ul>
+    </section>
+    <section class="after"><h2>Read next</h2><ul class="list">{next.map(article => <ArticleItem article={article} />)}</ul></section>
+  </article>
+</Base>

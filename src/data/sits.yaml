@@ -1,0 +1,130 @@
+# Guided sits. {koan} in a line is replaced by the chosen phrase.
+- id: count
+  name: Counting the breath
+  native: susokukan
+  minutes: 5
+  summary: Count each out-breath from one to ten. The best place to begin.
+  about: Where most Rinzai students start. Counting gives a restless mind something small to hold. Losing count is not a mistake. Noticing that you lost it is the practice.
+  seated: true
+  breathe: true
+  koan: false
+  lines:
+    - On the next out-breath, count “one”, silently.
+    - Count each out-breath, up to ten. Then begin again at one.
+    - Feel the breath low in the belly, below the navel.
+    - If you have lost count, good. You noticed. Begin at one.
+    - Is the number louder than the breath? Let it get quieter.
+    - Past ten without noticing? Back to one.
+    - Nothing to achieve at ten. Nothing wrong with one.
+    - Thoughts can stay. You do not have to follow them out of the room.
+    - Who is counting?
+    - Just this breath. One.
+- id: who
+  name: Who is hearing?
+  native: Bassui’s question
+  minutes: 10
+  summary: Listen to whatever sounds arrive, and turn toward the listener.
+  about: Inquiry with sound, after the Rinzai teacher Bassui. You are not trying to work out an answer. You are following hearing back to where it comes from.
+  seated: true
+  breathe: false
+  koan: false
+  article: nonself
+  lines:
+    - Let sounds come. Near ones, far ones, your own breath.
+    - You are not reaching for them. They arrive already heard.
+    - "Ask, silently: who is hearing?"
+    - Do not answer. Look in the direction the question points.
+    - If you find someone, ask who found them.
+    - “Nobody” is a thought too. Keep listening.
+    - Let the question sink from the head to the belly.
+    - Sound. Hearing. Is there a line between them?
+    - If the question has gone flat, ask it once more, as if for the first time.
+    - Who?
+- id: koan
+  name: Sitting with a koan
+  native: kanna
+  minutes: 10
+  summary: Carry one phrase on the out-breath and stop trying to solve it.
+  about: The heart of Rinzai training. Traditionally you work on a koan with a teacher, meeting face to face, again and again. This sit is only a taste of keeping company with a question.
+  seated: true
+  breathe: false
+  koan: true
+  article: koans
+  lines:
+    - Here is your phrase.
+    - "{koan}"
+    - Let it ride on the out-breath, low and slow.
+    - Not its meaning. The phrase itself.
+    - Explanations will come. Let each one go by.
+    - "{koan}"
+    - Not knowing is not the obstacle. It is the ground you are standing on.
+    - Put your whole body into it, quietly.
+    - Bored? Annoyed? Give that to the phrase too.
+    - "{koan}"
+- id: butter
+  name: The soft butter method
+  native: nanso no hō
+  minutes: 10
+  summary: Hakuin’s remedy for strain and burnout. Gentle and restful.
+  about: As a young monk Hakuin practised so hard that he made himself ill. He said a mountain hermit taught him this visualisation, which draws on Taoist ideas of health. He passed it on to overworked students for the rest of his life.
+  seated: true
+  breathe: true
+  koan: false
+  article: koans
+  lines:
+    - Imagine a lump of soft, fragrant butter resting on top of your head, about the size of an egg.
+    - It is warm. It begins to melt.
+    - It runs down over your scalp, your forehead, behind your eyes.
+    - Your jaw softens as it passes.
+    - Down through the neck, the shoulders, both arms, out to the fingertips.
+    - Through the chest. The heart, the lungs, all loosening.
+    - Down the spine, one bone at a time.
+    - It gathers in the belly, warm and heavy.
+    - Down through the hips, the legs, to the soles of your feet.
+    - You are sitting in a warm bath that rises to the navel. Stay here.
+- id: just
+  name: Just sitting
+  native: shikantaza
+  minutes: 10
+  summary: No object, no question, no goal. Simple, and not easy.
+  about: The central practice of Zen’s other large school, Sōtō. Dōgen taught that sitting is not a way to become a buddha but already the activity of one.
+  seated: true
+  breathe: false
+  koan: false
+  article: dogen
+  lines:
+    - Nothing to count. Nothing to ask.
+    - Sit as if sitting were the whole of it.
+    - A thought comes. It is allowed. It goes.
+    - You do not need to be calm.
+    - If you are drifting, sit up. That is all the correction there is.
+    - Sounds, breath, floor, light. All of it is sitting.
+    - Waiting for something? Let the waiting sit too.
+    - Just this.
+- id: walk
+  name: Walking
+  native: kinhin
+  minutes: 5
+  summary: Meditation on your feet, for when sitting is not possible.
+  about: Done between periods of sitting. In Rinzai halls the pace is often brisk. Find a clear path of a few metres, or a loop around the room, and leave the phone where you can hear the bell.
+  seated: false
+  breathe: false
+  koan: false
+  lines:
+    - Stand. Feel both feet take your weight.
+    - Close one hand in a loose fist, cover it with the other, and rest them at your chest.
+    - Begin to walk. Eyes down, a few steps ahead.
+    - Feel the heel, the sole, the toes.
+    - Keep one steady pace. Going nowhere, wholeheartedly.
+    - When you turn, turn with your whole body.
+    - If your mind has gone ahead, come back to the foot on the floor.
+    - Is someone walking, or is there walking?
+- id: timer
+  name: Silent timer
+  minutes: 15
+  summary: Three bells to begin, one to end. Nothing in between.
+  about: For when you already know what you are doing, or are happy not to.
+  seated: false
+  breathe: false
+  koan: false
+  lines: []

@@ -1,0 +1,57 @@
+/* Zen beside another tradition. */
+.sides {
+  display: grid;
+  gap: 0;
+  margin-top: 18px;
+}
+.sides section {
+  padding: 18px 20px;
+  margin-inline: -20px;
+}
+.sides h3 {
+  margin-bottom: 8px;
+}
+.sides p {
+  margin: 0;
+}
+.sides section:first-child {
+  background: var(--indigo);
+  color: #fff;
+}
+.sides section+section {
+  background: var(--wash);
+}
+.sides.thin {
+  margin-top: 0;
+}
+.sides.thin section {
+  background: none!important;
+  color: inherit;
+  border-bottom: 1px solid var(--line);
+}
+.sides .parts h3 {
+  color: var(--kaki);
+}
+.sides .meets h3 {
+  color: var(--link);
+}
+.pairs {
+  margin-bottom: 20px;
+}
+@media (min-width: 720px) {
+  .pairs,
+  .pairs .sides {
+    max-width: none;
+  }
+  .sides {
+    grid-template-columns: 1fr 1fr;
+  }
+  .sides section {
+    margin: 0;
+    padding: 24px;
+  }
+  .sides.thin section {
+    border: 0;
+    padding-left: 24px;
+  }
+}

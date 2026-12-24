@@ -1,0 +1,41 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Choice from '../../components/Choice.astro';
+import HowToSit from '../../components/HowToSit.astro';
+import More from '../../components/More.astro';
+import PageData from '../../components/PageData.astro';
+import WhenToStop from '../../components/WhenToStop.astro';
+import '../../styles/disc.css';
+import '../../styles/sit.css';
+import { list } from '../../lib/content';
+import { href } from '../../lib/site';
+
+export const getStaticPaths = async () => (await list('sits')).map(sit => ({ params: { id: sit.id }, props: { sit } }));
+interface Props { sit: CollectionEntry<'sits'> }
+const { id, data } = Astro.props.sit;
+const { name, about, article, minutes, seated, breathe, lines } = data;
+const koans = data.koan ? (await list('koans')).map(k => ({ id: k.id, name: k.data.name, phrase: k.data.phrase })) : undefined;
+const lengths = [3, 5, 10, 15, 20, 30, 45].map(m => [m, m] as const);
+---
+<Base title={name} description={data.summary} tab="/sit/" interactive>
+  <a class="back" href={href('/sit/')}>All sits</a>
+  <h1>{name}</h1>
+  <p class="lead">{about}</p>
+  <More article={article} />
+  {koans && <div class="field"><h2>Your koan</h2><Choice name="koan" label="Koan" options={koans.map(k => [k.id, k.name])} /></div>}
+  <div class="field"><h2>Minutes</h2><Choice name="minutes" label="Minutes" options={lengths} look="chips nums" /></div>
+  {lines.length > 0 && (
+    <div class="field"><h2>Guidance</h2>
+      <Choice name="talk" label="Guidance" options={[['all', 'Guided'], ['few', 'Sparse'], ['none', 'Silent']]} />
+      <label class="check"><input type="checkbox" id="chime" checked />Soft chime when new words appear, so you can lower your eyes</label>
+    </div>
+  )}
+  <p><button type="button" class="btn main wide" id="begin">Begin</button></p>
+  <p class="soft">Three bells open the sit and one closes it. The circle is brushed slowly as you sit and closes at the end.{breathe && ' For the first two minutes it swells and settles at an easy pace. That is an example, not an instruction.'} On an iPhone, turn silent mode off to hear the bells.</p>
+  {seated && <HowToSit />}
+  <WhenToStop />
+  <PageData value={{ id, name, minutes, seated, breathe, lines, koans }} />
+  <div id="stage" slot="overlay" role="dialog" aria-modal="true" aria-label="Meditation" hidden></div>
+  <script>import '../../scripts/sit/setup';</script>
+</Base>

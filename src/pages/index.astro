@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import '../styles/home.css';
+import { areas } from '../lib/vocabulary';
+import { href } from '../lib/site';
+---
+<Base>
+  <script is:inline slot="head" define:vars={{ opening: href('/begin/') }}>
+    /* a first visit starts with the opening */
+    try { if (!localStorage.getItem('seeker.seen')) location.replace(opening); } catch {}
+  </script>
+  <div class="hero">
+    <div class="intro">
+      <h1>Who is looking?</h1>
+      <p>Zen begins with a question you can only answer by looking. This is a place to look, to sit, and to find out where the question came from.</p>
+      <p class="row"><a class="btn main" href={href('/inquire/self/')}>Look for the self</a><a class="btn" href={href('/sit/count/')}>Sit for five minutes</a></p>
+    </div>
+    <button type="button" class="brush" aria-label="Brush the circle again"><canvas aria-hidden="true"></canvas></button>
+  </div>
+  <ul class="areas">
+    {areas.map(a => <li><a href={href(a.path)}><b lang="zh" aria-hidden="true">{a.mark}</b><span><strong>{a.name}</strong><small>{a.about}</small></span></a></li>)}
+  </ul>
+  <p class="foot">No streaks, no points, nothing to complete. What you write stays on this device. <a href={href('/begin/')}>See the opening again</a></p>
+  <script>import '../scripts/home';</script>
+</Base>

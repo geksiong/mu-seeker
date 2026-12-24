@@ -1,0 +1,57 @@
+# Koans, paraphrased. "phrase" is what is carried in a sit; "article" links to the library.
+- id: mind
+  name: Bring me your mind
+  phrase: Bring me your mind.
+  text: Huike said, “My mind is not at peace. Please settle it for me.” Bodhidharma said, “Bring me your mind and I will settle it.” Huike said, “I have looked for it everywhere. I cannot find it.” Bodhidharma said, “There. I have settled it.”
+  ask: Bring me your mind. Where is it?
+  source: Gateless Gate, case 41
+  context: Huike is remembered as the second Chinese ancestor of Zen. Notice that Bodhidharma never argues with him. He asks him to look, and the looking does the work.
+  article: nonself
+- id: who
+  name: Who is hearing?
+  phrase: Who is hearing?
+  text: "A sound arrives. You hear it. Bassui asked his students, over and over: who is it that is hearing this sound?"
+  ask: Listen now. Who is hearing?
+  source: Bassui Tokushō, Japan, 14th century
+  context: Bassui was a Rinzai teacher who carried this question from childhood. He warned against settling for “nobody” as an answer, because that is one more thought. The aim is not a conclusion about the hearer. It is to notice that hearing is already happening before you add “I” to it.
+  article: nonself
+- id: mu
+  name: Mu
+  phrase: Mu.
+  text: A monk asked Zhaozhou, “Does a dog have buddha-nature?” Zhaozhou said, “Mu.” (No.)
+  ask: What is Mu?
+  source: Gateless Gate, case 1
+  context: Mahayana Buddhism teaches that all beings have buddha-nature, so a flat “no” makes no sense. In another telling Zhaozhou answers “yes”, so it is not a fact about dogs either. In Rinzai training this is often the first koan, held in the belly rather than the head, sometimes for years.
+  article: buddha-nature
+- id: face
+  name: Original face
+  phrase: Before good and bad, what is this?
+  text: Huineng said, “Without thinking of good, without thinking of evil, at this very moment, what is your original face?”
+  ask: What is your face before you decide who you are?
+  source: Gateless Gate, case 23
+  context: A later wording asks for the face you had “before your parents were born”. Either way it points to what is here before you start sorting experience into for me and against me.
+  article: platform
+- id: hand
+  name: One hand
+  phrase: What is the sound of one hand?
+  text: Two hands clap and there is a sound. What is the sound of one hand?
+  ask: What is the sound of one hand?
+  source: Hakuin Ekaku, Japan, 18th century
+  context: "Hakuin made this up himself because he found it raised doubt in people faster than Mu did. The first half is ordinary: two things meet and there is a sound. The second takes away the meeting of two things. If you answer “silence”, you are still describing a hand over there and a listener over here. The question asks what is left when that gap is not made."
+  article: koans
+- id: rank
+  name: No rank
+  phrase: "The true person of no rank: who?"
+  text: Linji told the assembly, “In this lump of red flesh there is a true person of no rank, always going in and out through the gates of your face. If you have not seen this yet, look, look!”
+  ask: Take away your job, your age, your record. Who is reading?
+  source: Record of Linji (Rinzai)
+  context: When a monk asked who this true person was, Linji grabbed him and said, “Speak!” The monk hesitated and Linji pushed him away. The question had turned the person into a topic, something to have the right view about. Linji wanted the monk himself, answering. Rank here means every scale by which you are measured, including spiritual ones.
+  article: linji
+- id: bowl
+  name: Wash your bowl
+  phrase: Just this.
+  text: A monk said, “I have just arrived. Please teach me.” Zhaozhou asked, “Have you eaten your rice?” “I have.” “Then wash your bowl.”
+  ask: What is left undone in front of you right now?
+  source: Gateless Gate, case 7
+  context: He came for wisdom and was handed the washing up. It is not a brush-off. The monk assumes that the teaching is something special, to be given to him later. Zhaozhou points out that he has just eaten, and that the next thing is already in front of him. Doing it fully, without waiting for something better, is the teaching.
+  article: collections
