@@ -63,4 +63,4 @@ npm run check      # types
 
 ## Credits
 
-Fonts: Shippori Mincho and Zen Kaku Gothic New, under the SIL Open Font License (`public/licenses/`). The first version, a single page without a build step, is in `archive/v1`.
+Fonts: Shippori Mincho and Zen Kaku Gothic New, under the SIL Open Font License (`public/licenses/`). Neither has letters such as ō and ū, so `tools/add-marks.py` builds them from the fonts' own shapes. The first version, a single page without a build step, is in `archive/v1`.

@@ -47,6 +47,31 @@
   font-display: swap;
   src: url(../assets/fonts/zen-kaku-gothic-new-latin-ext-700-normal.woff2);
 }
+/* letters the two fonts lack, such as ō and ū: see tools/add-marks.py. First in the lists below, or browsers piece some of them together badly */
+@font-face {
+  font-family: MinchoMarks;
+  font-weight: 500;
+  font-display: swap;
+  src: url(../assets/fonts/shippori-mincho-marks-500-normal.woff2);
+}
+@font-face {
+  font-family: MinchoMarks;
+  font-weight: 700;
+  font-display: swap;
+  src: url(../assets/fonts/shippori-mincho-marks-700-normal.woff2);
+}
+@font-face {
+  font-family: KakuMarks;
+  font-weight: 400;
+  font-display: swap;
+  src: url(../assets/fonts/zen-kaku-gothic-new-marks-400-normal.woff2);
+}
+@font-face {
+  font-family: KakuMarks;
+  font-weight: 700;
+  font-display: swap;
+  src: url(../assets/fonts/zen-kaku-gothic-new-marks-700-normal.woff2);
+}
 :root {
   color-scheme: light dark;
   --bg: light-dark(#fff,#131314);
@@ -58,8 +83,8 @@
   --link: light-dark(#223a63,#a9c0ec);
   --kaki: light-dark(#c8421a,#f0713f);
   --onkaki: light-dark(#fff,#131314);
-  --title: Mincho,MinchoX,"Hiragino Mincho ProN","Noto Serif CJK JP","Noto Serif JP",Georgia,serif;
-  --text: Kaku,KakuX,"Hiragino Sans",system-ui,sans-serif;
+  --title: MinchoMarks,Mincho,MinchoX,"Hiragino Mincho ProN","Noto Serif CJK JP","Noto Serif JP",Georgia,serif;
+  --text: KakuMarks,Kaku,KakuX,"Hiragino Sans",system-ui,sans-serif;
 }
 :root[data-theme=light] {
   color-scheme: light;
