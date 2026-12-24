@@ -2,7 +2,7 @@
 title: Beat Zen, square Zen, secular Zen
 summary: How Zen became a style, what Watts said about it, and how to tell a teaching from a pose.
 group: history
-order: 27
+order: 31
 next:
   - modern
   - story
@@ -51,7 +51,7 @@ A distinction may help. It is one thing to say "I cannot honestly believe in lit
 
 ## Zen as an aesthetic
 
-The word is now used to sell bath salts and routers. Even the respectable version, with its rock gardens and empty rooms, is a partial picture. Zen temples can also be crowded, noisy and gilded, and much of what they do is funerals. The link with archery and the martial arts was heavily promoted in the 20th century by books such as Eugen Herrigel's, whose account scholars have seriously questioned.
+The word is now used to sell bath salts and routers. Even the respectable version, with its rock gardens and empty rooms, is a partial picture. Zen temples can also be crowded, noisy and gilded, and much of what they do is funerals. The link with archery and the martial arts was heavily promoted in the 20th century by books such as Eugen Herrigel's, whose account scholars have seriously questioned. [Zen and the arts](/library/arts/) tells that story.
 
 Enjoying the style does no harm. It has led many people to the door. But the door is a sitting cushion, a question and other people. None of these is particularly stylish at six in the morning.
 

@@ -2,7 +2,7 @@
 title: Story and history
 summary: What we really know about the founders, and how to value a legend you no longer believe.
 group: history
-order: 25
+order: 28
 next:
   - platform
   - beat

@@ -2,7 +2,7 @@
 title: Zen and the modern mind
 summary: "Attention, anxiety, therapy and brain scans: where Zen helps, and where it is the wrong tool."
 group: history
-order: 28
+order: 32
 next:
   - beat
   - nonself

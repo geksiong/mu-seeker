@@ -2,7 +2,7 @@
 title: Hakuin, who rebuilt Rinzai Zen
 summary: Terror of hell, a breakdown, the sound of one hand, and why seeing your nature is only the start.
 group: practice
-order: 23
+order: 25
 next:
   - koans
   - linji

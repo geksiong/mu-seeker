@@ -2,7 +2,7 @@
 title: Zen and Taoism
 summary: What Zen owes to Laozi and Zhuangzi, what it does not, and why it is hard to say.
 group: beside
-order: 24
+order: 27
 next:
   - advaita
   - story
@@ -47,7 +47,7 @@ But educated Chinese Buddhists went on reading the *Daodejing* and the *Zhuangzi
 
 - **The problem.** Buddhism starts from suffering, craving and ignorance. For classical Taoism the trouble is mainly artificiality and interference.
 - **Non-self** as something to be investigated piece by piece.
-- **Rebirth and karma** as the frame of the path.
+- **[Rebirth and karma](/library/karma/)** as the frame of the path.
 - **Emptiness as dependence.** The Dao is spoken of as mother and source. Emptiness gives birth to nothing.
 - **The bodhisattva vow.** The Taoist sage benefits others, but does not take a vow to free every last being, and Zhuangzi would have teased anyone who did.
 - **Monastic life**: ordination, celibacy, precepts, a daily schedule. Taoist monasteries later took a good deal of this *from* Buddhism. Influence ran in both directions.

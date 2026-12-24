@@ -2,7 +2,7 @@
 title: Awakening
 summary: What kenshō and satori are said to be, what they are not, and why Zen teachers are wary of people who claim them.
 group: practice
-order: 22
+order: 24
 next:
   - hakuin
   - oxherding

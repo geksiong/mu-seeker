@@ -45,7 +45,7 @@ Paraphrased, it runs like this:
 
 **The boat.** Riding in a boat and looking at the shore, you think that the shore is moving. Look at the boat, and you see that it is you. In the same way we assume a fixed self and watch the world change around it.
 
-**Firewood and ash.** Firewood becomes ash and does not turn back. But do not think that ash is "after" and firewood "before", he says. Firewood is completely firewood, with its own before and after. Ash is completely ash. Life is like this, and so is death. Winter does not *become* spring. This is a way of taking each moment as whole, not as a stage on the way to a better one.
+**Firewood and ash.** Firewood becomes ash and does not turn back. But do not think that ash is "after" and firewood "before", he says. Firewood is completely firewood, with its own before and after. Ash is completely ash. Life is like this, and so is death. Winter does not *become* spring. This is a way of taking each moment as whole, not as a stage on the way to a better one. See [Death and impermanence](/library/death/).
 
 **The moon in a dewdrop.** Awakening is like the moon reflected in water. The moon does not get wet, and the water is not broken. The whole moon and the whole sky rest in a single drop on the grass. A small life is not too small.
 
