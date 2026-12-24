@@ -50,5 +50,8 @@ export function choice(group: Element, value: string, onpick: (value: string) =>
   const press = (v: string) => buttons.forEach(b => b.setAttribute('aria-pressed', String(b.value === v)));
   buttons.forEach(b => b.addEventListener('click', () => { press(b.value); onpick(b.value); }));
   press(value);
+  /* a row that scrolls sideways starts with the chosen button in view */
+  const chosen = buttons.find(b => b.value === value);
+  if (chosen) group.scrollLeft = chosen.offsetLeft - (group as HTMLElement).offsetLeft - (group.clientWidth - chosen.offsetWidth) / 2;
   return press;
 }

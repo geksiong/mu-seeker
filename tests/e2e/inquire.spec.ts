@@ -96,11 +96,12 @@ test('looking for anger', async ({ page }) => {
 
 test('the koan room carries its koan into the sit', async ({ page }) => {
   await page.goto('/inquire/koan/');
-  await page.locator('[data-choice=koan] button').nth(3).click();
+  await page.locator('[data-choice=koan] button').last().click();
   const id = await page.locator('[data-koan]:visible').first().getAttribute('data-koan');
   await page.getByLabel('Your response').fill('Mu');
   await page.getByRole('button', { name: 'Offer' }).click();
   await expect(page.getByText('The question is still here.')).toBeVisible();
   await page.getByRole('link', { name: 'Carry this into sitting' }).click();
   await expect(page.locator('[data-choice=koan] [aria-pressed=true]')).toHaveAttribute('value', id!);
+  await expect(page.locator('[data-choice=koan] [aria-pressed=true]')).toBeInViewport({ ratio: 1 });
 });

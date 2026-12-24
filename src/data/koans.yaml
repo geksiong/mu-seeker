@@ -55,3 +55,75 @@
   source: Gateless Gate, case 7
   context: He came for wisdom and was handed the washing up. It is not a brush-off. The monk assumes that the teaching is something special, to be given to him later. Zhaozhou points out that he has just eaten, and that the next thing is already in front of him. Doing it fully, without waiting for something better, is the teaching.
   article: work
+- id: flag
+  name: Wind and flag
+  phrase: What is moving?
+  text: A temple flag was flapping. One monk said, “The flag is moving.” Another said, “The wind is moving.” They went back and forth and got nowhere. Huineng said, “It is not the wind that moves, and not the flag. It is your mind that moves.”
+  ask: Find something that is moving. Where is the movement?
+  source: Gateless Gate, case 29
+  context: "It is easy to hear this as philosophy, as if nothing existed outside the mind. But look at the scene. Two monks are so busy with an argument that neither of them is watching the flag. And do not settle down with Huineng’s answer. Wumen, who collected these cases, adds that it is not the wind, not the flag, and not the mind either."
+  article: platform
+- id: cake
+  name: The rice-cake seller
+  phrase: Which mind?
+  text: Deshan was travelling with a load of commentaries on the Diamond Sutra, and stopped to buy a snack from an old woman by the road. She said, “The sutra says that past mind cannot be grasped, present mind cannot be grasped, and future mind cannot be grasped. Which mind are you going to refresh?” Deshan could not say a word.
+  ask: You are hungry. Which mind is it that wants to eat?
+  source: Wumen’s comment to Gateless Gate, case 28
+  context: Her question is a pun. The Chinese word for a snack is written “to touch up the mind”. Deshan knew the line, and had probably lectured on it. He had never been asked for it across a counter. She sent him to a teacher nearby, and soon afterwards he burned his commentaries. Nobody wrote down her name.
+  article: diamond
+- id: master
+  name: Calling the master
+  phrase: Are you awake?
+  text: "Every day Ruiyan called out to himself, “Master!” and answered, “Yes!” “Stay awake!” “Yes!” “And from now on, don’t be fooled by anyone.” “No, no!”"
+  ask: Call yourself by name, and answer. Which one are you?
+  source: Gateless Gate, case 12
+  context: "It is funny, and it is also a practice that you can do at the bus stop. Then the difficulty starts. There is one who calls and one who answers, one who is awake and one who might be fooled. Wumen warns against choosing any of them as the real one. The teacher seems to be playing all the parts, and enjoying it."
+  article: nonself
+- id: cypress
+  name: The cypress in the courtyard
+  phrase: The cypress in the courtyard.
+  text: A monk asked Zhaozhou, “Why did Bodhidharma come from the west?” Zhaozhou said, “The cypress tree in the courtyard.”
+  ask: What is in front of you, before it becomes an example of something?
+  source: Gateless Gate, case 37
+  context: The monk’s question was a standard one. It means “what is the whole point of Zen?” Zhaozhou does not say that the tree is a symbol of anything. In a longer version the monk objects that he should not teach by pointing at objects. Zhaozhou says that he is not doing so. The monk asks again, and gets the same tree.
+  article: koans
+- id: tree
+  name: Up a tree
+  phrase: Say something.
+  text: Xiangyan said, “It is like a man up a tree, hanging from a branch by his teeth. His hands hold nothing and his feet touch nothing. Someone below asks him why Bodhidharma came from the west. If he does not answer, he fails the one who asks. If he does, he falls and loses his life. What should he do?”
+  ask: Whatever you say is wrong, and so is saying nothing. Now what?
+  source: Gateless Gate, case 5
+  context: Most of us know this branch. A friend asks something that matters, no words will do, and silence would be a kind of desertion. It is a picture of teaching Zen, too, since every explanation falls short and somebody is really asking. Looking for a clever way out, such as signalling with the hands, only shows that you are standing safely on the ground.
+  article: collections
+- id: pitcher
+  name: Kicking the pitcher
+  phrase: What is it?
+  text: Baizhang put a water pitcher on the ground and asked, “If you may not call it a pitcher, what do you call it?” The head monk said, “It can’t be called a tree stump.” Then he asked Guishan, the cook. Guishan kicked it over and walked out. Baizhang laughed and gave him a monastery to run.
+  ask: Pick up the nearest thing. Without its name, what is it?
+  source: Gateless Gate, case 40
+  context: The head monk’s answer is careful and correct, and it stays inside the game of names. The cook handles pitchers all day long. It would be a mistake to conclude that kicking things is the answer. Once it has been done it is only an imitation. The question comes back to you with the thing still in your hand.
+  article: emptiness
+- id: buffalo
+  name: The buffalo’s tail
+  phrase: Why can’t the tail pass through?
+  text: Wuzu said, “It is like a water buffalo going past a window. Its head, its horns and its four legs have all gone by. Why can’t its tail pass through?”
+  ask: What is the small thing that has not gone through?
+  source: Gateless Gate, case 38
+  context: Nothing about this is reasonable, and Hakuin counted it among the koans that are hardest to pass through. It is often given late in training, when a person has seen a great deal and thinks that the work is more or less finished. It need not be read only as a reproach. Somebody might be glad of what is left over.
+  article: awakening
+- id: pole
+  name: The hundred-foot pole
+  phrase: One more step.
+  text: Shishuang said, “You are at the top of a hundred-foot pole. How do you take a step forward?” Another old teacher said, “Someone who sits at the top of the pole has got somewhere, but it is not yet the real thing. They must step forward from the top, and show their whole body in every direction.”
+  ask: What are you holding on to because it took so long to reach?
+  source: Gateless Gate, case 46
+  context: The pole is a picture of practice, and of any other long climb. The top is a real achievement, with a good view, and nobody up there can be reached. The step does not lead higher. It leads back among people. This is about letting go of a position, and never about taking risks with your body.
+  article: oxherding
+- id: day
+  name: A good day
+  phrase: Every day is a good day.
+  text: Yunmen said, “I don’t ask you about before the fifteenth of the month. Say something about after the fifteenth.” Nobody spoke, so he answered himself, “Every day is a good day.”
+  ask: What about today?
+  source: Blue Cliff Record, case 6
+  context: The fifteenth is the full moon, a usual image for awakening, so he may be asking what comes after it. The answer is printed on calendars now, where it sounds like cheerfulness. Try it on a day when you have a fever, or have had bad news. If it means “nice”, it is false. Then what does “good” mean here?
+  article: not-two

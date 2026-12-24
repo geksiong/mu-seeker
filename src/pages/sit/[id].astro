@@ -23,7 +23,7 @@ const lengths = [3, 5, 10, 15, 20, 30, 45].map(m => [m, m] as const);
   <h1>{name}</h1>
   <p class="lead">{about}</p>
   <More article={article} />
-  {koans && <div class="field"><h2>Your koan</h2><Choice name="koan" label="Koan" options={koans.map(k => [k.id, k.name])} /></div>}
+  {koans && <div class="field"><h2>Your koan</h2><Choice name="koan" label="Koan" options={koans.map(k => [k.id, k.name])} look="chips scroll" /></div>}
   <div class="field"><h2>Minutes</h2><Choice name="minutes" label="Minutes" options={lengths} look="chips nums" /></div>
   {lines.length > 0 && (
     <div class="field"><h2>Guidance</h2>
