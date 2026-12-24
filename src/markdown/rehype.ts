@@ -1,4 +1,6 @@
 /* Small transforms applied to every article. */
+import { vietnameseWord } from '../lib/vietnamese';
+
 interface Node { type: string; tagName?: string; value?: string; properties?: Record<string, unknown>; children?: Node[] }
 
 const element = (tagName: string, properties: Record<string, unknown>, children: Node[] = []): Node => ({ type: 'element', tagName, properties, children });
@@ -37,8 +39,6 @@ export function verses() {
     });
   });
 }
-
-const vietnameseWord = /([\p{L}\p{M}]*[ĂăĐđĨĩŨũƠơƯư\u1EA0-\u1EF9][\p{L}\p{M}]*)/u;
 
 /** Marks Vietnamese words as such. The site's fonts lack some of their letters, so each word is set whole in another font. */
 export function vietnamese() {

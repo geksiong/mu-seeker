@@ -1,0 +1,7 @@
+---
+/* Plain text from the data files, with Vietnamese words marked as such. Articles get the same from src/markdown/rehype.ts. */
+import { vietnameseWord } from '../lib/vietnamese';
+interface Props { text: string }
+const parts = Astro.props.text.split(vietnameseWord);
+---
+{parts.map((part, i) => i % 2 ? <span lang="vi">{part}</span> : part)}

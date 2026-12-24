@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Choice from '../components/Choice.astro';
 import More from '../components/More.astro';
+import Words from '../components/Words.astro';
 import '../styles/trace.css';
 import { entry, list } from '../lib/content';
 import { kinds, lanes } from '../lib/vocabulary';
@@ -25,11 +26,11 @@ const article = (id: string) => ({ collection: 'library' as const, id });
         <li id={id} data-kind={n.kind} data-from={n.from.map(f => f.id).join(' ')}>
           <i class={`dot ${n.kind}`} style={`--lane:${lane(n.lane)}`}></i>
           <div>
-            <button type="button" aria-expanded="false" aria-controls={`tale-${id}`}><small>{n.when} · {lanes[lane(n.lane)].name}</small><strong>{n.name}</strong><span>{n.summary}</span></button>
+            <button type="button" aria-expanded="false" aria-controls={`tale-${id}`}><small>{n.when} · {lanes[lane(n.lane)].name}</small><strong><Words text={n.name} /></strong><span><Words text={n.summary} /></span></button>
             <div class="tale" id={`tale-${id}`} hidden>
               <Choice name="telling" label="Which telling" options={[['story', 'The story told'], ['history', 'What historians say']]} look="chips small" />
-              <p data-tells="story">{n.story}</p>
-              <p data-tells="history">{n.history}</p>
+              <p data-tells="story"><Words text={n.story} /></p>
+              <p data-tells="history"><Words text={n.history} /></p>
               <More article={n.article} />
             </div>
           </div>

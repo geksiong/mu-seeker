@@ -107,6 +107,13 @@ h2 {
 h3 {
   font-size: 19px;
 }
+/* our fonts lack some Vietnamese letters */
+[lang=vi] {
+  font-family: system-ui,sans-serif;
+}
+:is(h1,h2,h3,.river strong) [lang=vi] {
+  font-family: Georgia,"Noto Serif",serif;
+}
 .big {
   font-size: clamp(24px,6.6vw,32px);
   line-height: 1.3;
