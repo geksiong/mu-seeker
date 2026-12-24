@@ -5,7 +5,7 @@ import { href } from '../../lib/site';
 const experiments = await list('experiments');
 ---
 <Base title="Inquire" tab="/inquire/">
-  <header class="top"><h1>Inquire</h1><p>Six small experiments on whoever is holding this device. Do first, read after.</p></header>
+  <header class="top"><h1>Inquire</h1><p>Seven small experiments on whoever is holding this device. Do first, read after.</p></header>
   <ul class="list">
     {experiments.map(({ id, data }) => <li><a href={href(`/inquire/${id}/`)}><strong>{data.name}</strong><span>{data.summary}</span><small>{data.time}</small></a></li>)}
   </ul>

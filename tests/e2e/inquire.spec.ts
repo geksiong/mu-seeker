@@ -78,6 +78,22 @@ test('picking and choosing', async ({ page }) => {
   await expect(page.locator(after)).toBeHidden();
 });
 
+test('looking for anger', async ({ page }) => {
+  await page.goto('/inquire/anger/');
+  const tap = (name: string) => page.getByRole('button', { name, exact: true }).click();
+  await tap('I can feel it');
+  for (const [place, strength] of [['Chest', 'Strong'], ['Chest', 'Clear'], ['Throat', 'Fierce']]) { await tap('I have looked'); await tap(place); await tap(strength); }
+  await expect(page.locator(after)).toBeHidden();
+  await tap('I have looked'); await tap('I can’t find it');
+  await expect(page.locator('.lab')).toContainText('It grew when you told the story again.');
+  await expect(page.locator('.lab')).toContainText('in 2 different places');
+  await expect(page.locator(after)).toBeVisible();
+  await tap('Start again');
+  await expect(page.locator(after)).toBeHidden();
+  await tap('Nothing comes');
+  await expect(page.locator(after)).toContainText('Bring it out');
+});
+
 test('the koan room carries its koan into the sit', async ({ page }) => {
   await page.goto('/inquire/koan/');
   await page.locator('[data-choice=koan] button').nth(3).click();

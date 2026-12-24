@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test';
 
 const library = readdirSync('src/content/library').map(f => `/library/${f.replace('.md', '')}/`);
 const pages = ['/', '/begin/', '/zen/', '/trace/', '/compare/', '/journal/', '/library/', '/inquire/', '/sit/', ...library,
-  ...['self', 'stream', 'arrow', 'tea', 'choose', 'koan'].map(i => `/inquire/${i}/`), ...['count', 'who', 'koan', 'butter', 'just', 'walk', 'timer'].map(i => `/sit/${i}/`)];
+  ...['self', 'stream', 'arrow', 'anger', 'tea', 'choose', 'koan'].map(i => `/inquire/${i}/`), ...['count', 'who', 'koan', 'butter', 'just', 'walk', 'timer'].map(i => `/sit/${i}/`)];
 
 test.beforeEach(({ context }) => context.addInitScript(() => localStorage.setItem('seeker.seen', 'true')));
 

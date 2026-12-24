@@ -39,6 +39,20 @@
     sit: butter
     invite: Rest with the soft butter method
     ask: What does the first arrow feel like by itself?
+- id: anger
+  name: Looking for anger
+  time: 4 min
+  summary: Bring back a small irritation and look straight at it. Does it hold still?
+  after:
+    text:
+      - "A monk told Bankei that he had been born with a short temper and could not get rid of it. “Interesting,” said Bankei. “Is it here now? Bring it out and I’ll cure it.” The monk said that he was not angry just then. It came when something set it off. “Then you weren’t born with it,” said Bankei. He went on to say that we make it ourselves, each time, by taking our own side."
+      - "This is impermanence, seen close up. “I am an angry person” sounds like one solid thing. Look, and there is some heat, some tightness and some sentences, all of them changing. What keeps an anger going for years is mostly that it is told again."
+      - It does not follow that anger is a mistake, or should be swallowed. It can be the first sign that something is wrong and that you need to say so. You will probably say it better when the heat has dropped. Research points the same way. Letting off steam does little to reduce anger, and calming the body does more.
+      - If your anger often frightens you or other people, or if somebody is hurting you, this is not something to solve by looking inward. Talk to a doctor, a counsellor or someone you trust.
+    article: death
+    sit: butter
+    invite: Rest with the soft butter method
+    ask: What was the anger made of, when you looked?
 - id: tea
   name: A cup of tea
   time: 4 min

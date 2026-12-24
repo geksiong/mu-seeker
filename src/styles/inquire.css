@@ -221,3 +221,24 @@
   font: 700 15px var(--text);
   fill: var(--ink);
 }
+.wave {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+}
+.wave line {
+  stroke: var(--line);
+  stroke-width: 1.5;
+}
+.wave polyline {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 3;
+  stroke-linejoin: round;
+}
+.wave circle {
+  fill: var(--ink);
+}
+.wave .told {
+  fill: var(--kaki);
+}
