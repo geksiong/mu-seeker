@@ -2,7 +2,7 @@
 title: Trust in Mind
 summary: Zen’s best-known poem, on what happens when you stop taking sides. Key passages with a guide.
 group: texts
-order: 10
+order: 11
 next:
   - not-two
   - no-mind

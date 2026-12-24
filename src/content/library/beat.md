@@ -2,7 +2,7 @@
 title: Beat Zen, square Zen, secular Zen
 summary: How Zen became a style, what Watts said about it, and how to tell a teaching from a pose.
 group: history
-order: 23
+order: 27
 next:
   - modern
   - story

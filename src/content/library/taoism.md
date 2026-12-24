@@ -2,7 +2,7 @@
 title: Zen and Taoism
 summary: What Zen owes to Laozi and Zhuangzi, what it does not, and why it is hard to say.
 group: beside
-order: 21
+order: 24
 next:
   - advaita
   - story

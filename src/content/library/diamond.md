@@ -2,7 +2,7 @@
 title: The Diamond Sutra
 summary: A conversation about how to help everyone without believing in anyone.
 group: texts
-order: 4
+order: 5
 next:
   - platform
   - emptiness

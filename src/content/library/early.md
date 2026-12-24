@@ -2,7 +2,7 @@
 title: The early discourses
 summary: "Five short talks that Zen takes for granted: suffering, non-self, the arrow, the middle and mindfulness."
 group: texts
-order: 2
+order: 3
 next:
   - heart
   - platform

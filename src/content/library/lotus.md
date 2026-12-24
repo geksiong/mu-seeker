@@ -2,7 +2,7 @@
 title: The Lotus and Flower Garland Sutras
 summary: "Two giants in the background: skilful means, and a universe in every speck of dust."
 group: texts
-order: 7
+order: 8
 next:
   - emptiness
   - platform

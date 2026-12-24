@@ -2,7 +2,7 @@
 title: No-mind
 summary: Not a blank mind but one that does not get stuck. From Huangbo to a famous letter to a swordsman, and how the idea was misused.
 group: ideas
-order: 19
+order: 20
 next:
   - platform
   - taoism

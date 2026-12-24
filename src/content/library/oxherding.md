@@ -2,7 +2,7 @@
 title: The Ten Ox-Herding Pictures
 summary: The whole path in ten images, with what each stage looks like in practice.
 group: texts
-order: 13
+order: 14
 next:
   - koans
   - linji
@@ -26,7 +26,7 @@ The ox is usually explained as your true nature, or the mind. Ask yourself from 
 
 **2. Seeing the tracks.** He finds hoofprints. In practice, this is the stage of teachings. You read or hear something and know that it concerns you. You understand it, but it is still someone else's description.
 
-**3. Seeing the ox.** He hears it and glimpses its back. This is a first direct experience, not an idea about it. In Rinzai terms it may be a first *kenshō*. It is real, and it is only a glimpse. People often mistake it for the end. It is the third picture out of ten.
+**3. Seeing the ox.** He hears it and glimpses its back. This is a first direct experience, not an idea about it. In Rinzai terms it may be a first [kenshō](/library/awakening/). It is real, and it is only a glimpse. People often mistake it for the end. It is the third picture out of ten.
 
 ## The training
 

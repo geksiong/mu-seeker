@@ -2,7 +2,7 @@
 title: Dōgen and the Genjōkōan
 summary: The other great voice of Japanese Zen, on self, practice and firewood.
 group: texts
-order: 14
+order: 15
 next:
   - koans
   - nonself

@@ -2,7 +2,7 @@
 title: Not two
 summary: What Zen means by duality, why it calls it a problem, and why the answer is not “everything is one”.
 group: ideas
-order: 18
+order: 19
 next:
   - trust-in-mind
   - no-mind

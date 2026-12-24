@@ -19,6 +19,17 @@
   story: Laozi, weary of the court, rode west on a water buffalo. A gatekeeper asked him to write down what he knew, and he left behind the short book we call the Daodejing.
   history: Laozi may not have been one person, and the book was probably compiled over time. The Zhuangzi, with its jokes, butchers and useless trees, is the closer cousin to Zen in humour and style. When Buddhism came to China, this was the language educated readers already had.
   article: taoism
+- id: first-nuns
+  name: The first nuns
+  when: c. 5th century BCE
+  lane: india
+  kind: person
+  from:
+    - buddha
+  summary: Women leave home too, and put their awakening into verse.
+  story: "The Buddha’s aunt Mahapajapati, who had brought him up, asked three times to be ordained and was refused. She cut her hair, walked barefoot after him with a crowd of women, and was finally admitted."
+  history: The details are debated, and so is the rule that ranked every nun below every monk. The Therigatha, the poems of the early nuns, is among the oldest literature by women anywhere.
+  article: women
 - id: theravada
   name: Theravada and the Pali Canon
   when: c. 1st century BCE
@@ -199,6 +210,17 @@
   story: "Crossing a stream, he saw his reflection in the water and understood: “It is now me. I am not it.”"
   history: Caodong descends from Huineng by a different branch from Linji’s. It came to favour quiet, objectless sitting. The two lines criticised each other, borrowed from each other, and are the two that survived.
   article: dogen
+- id: moshan
+  name: Moshan Liaoran
+  when: 9th century
+  lane: china
+  kind: person
+  from:
+    - mazu
+  summary: The first woman to appear in the Zen records as a teacher in her own right.
+  story: "A monk who had studied with Linji challenged her: “Why don’t you transform yourself?” “I am not a god and not a ghost,” she said. “What should I turn into?” He stayed for three years and looked after her garden."
+  history: A nun, and an heir of Dayu, the teacher who had set Linji right. The monk, Guanxi, said later that he had half a ladle from Father Linji and half from Mother Moshan, and was never thirsty again.
+  article: women
 - id: bluecliff
   name: Blue Cliff Record and Gateless Gate
   when: 1125–1229
@@ -222,6 +244,17 @@
   story: He told officials and widows alike that practice in the midst of activity is far stronger than practice in quiet.
   history: His method of focusing on the key phrase of a koan, such as Mu, spread to Korea and Japan and still shapes Rinzai training. Many of his letters are to lay people with jobs and families. He criticised silent sitting that had gone dead, which sharpened the line between the Linji and Caodong schools.
   article: koans
+- id: miaozong
+  name: Miaozong
+  when: 1095–1170
+  lane: china
+  kind: person
+  from:
+    - dahui
+  summary: A married laywoman out-argues monks and becomes an heir of Dahui.
+  story: "Among 1,700 monks at a summer retreat, she broke through at the age of 43. “Suddenly I came across my nose,” begins her poem about it."
+  history: The granddaughter of a chief minister. Her verses on 43 old koans were widely read for centuries. She became a nun late in life, and led a large convent in her sixties.
+  article: women
 - id: ox
   name: Ten Ox-Herding Pictures
   when: 12th century
@@ -265,6 +298,17 @@
   story: "As a boy he asked: if we already have buddha-nature, why practise? In China his teacher scolded a dozing monk with the words “drop off body and mind”, and the question fell away."
   history: He brought back the Caodong line, called Sōtō in Japanese. His Shōbōgenzō was little read for centuries and is now seen as one of the great works of Japanese thought. He used koans constantly, so the common picture of Rinzai as koans and Sōtō as sitting is only half true.
   article: dogen
+- id: mugai
+  name: Mugai Nyodai
+  when: 1223–1298
+  lane: japan
+  kind: person
+  from:
+    - linji
+  summary: One of the first women in Japan to be recognised as a Zen teacher.
+  story: "She was carrying water by moonlight when the bottom fell out of her old bucket. “No more water in the pail, no more moon in the water.”"
+  history: The bucket story was probably attached to her later. She studied with Wuxue Zuyuan, a Chinese Rinzai master in Japan, and founded a convent in Kyoto. A lifelike portrait statue of her in old age survives.
+  article: women
 - id: truclam
   name: Trần Nhân Tông and Vietnamese Thiền
   when: "1299"
@@ -305,6 +349,17 @@
   summary: Teaches that the mind you were born with is already clear, and that anger is a habit we add.
   story: A monk asked for help with his short temper. “Show it to me.” “I can’t right now.” “Then it isn’t really yours, is it?”
   history: A Rinzai teacher who drew huge crowds by speaking plain Japanese and hardly using koans. His line faded, but his sermons read as if they were given yesterday.
+- id: ryonen
+  name: Ryōnen Gensō
+  when: 1646–1711
+  lane: japan
+  kind: person
+  from:
+    - linji
+  summary: A court lady becomes a nun, a poet and the head of a temple.
+  story: "A teacher refused her because her beauty would distract the monks. She burned her face with a hot iron, wrote a poem about it, and went back. He let her in."
+  history: Her own account of it survives in her handwriting. She trained in the Ōbaku school, a later Chinese branch of the Linji line, and taught poor children at the temple she rebuilt. What the story says about the men who turned her away should not be passed over.
+  article: women
 - id: hakuin
   name: Hakuin
   when: 1686–1769
@@ -315,7 +370,7 @@
   summary: Revives Rinzai, asks about the sound of one hand, and paints with great humour.
   story: Accused of fathering a girl’s child, he said only, “Is that so?” and cared for the baby. When the truth came out a year later and the family wanted it back, he said, “Is that so?”
   history: The baby story is a popular legend. What is certain is that all Rinzai lines in Japan today run through him, and that his students’ students arranged koans into a course of training. He insisted that seeing your nature is the start, and that caring for others must follow.
-  article: koans
+  article: hakuin
 - id: suzuki
   name: Shaku Sōen and D. T. Suzuki
   when: 1893–1966

@@ -2,7 +2,7 @@
 title: Zen and existentialism
 summary: "Nothingness in Paris and nothingness in Kyoto: the same discovery, and two different reactions."
 group: beside
-order: 29
+order: 33
 next:
   - emptiness
   - modern

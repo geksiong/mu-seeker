@@ -2,7 +2,7 @@
 title: Working with a koan
 summary: What koans are for, how Rinzai training is organised, and what comes after insight.
 group: practice
-order: 20
+order: 21
 next:
   - collections
   - buddha-nature
@@ -60,9 +60,9 @@ After passing a koan, the student searches a traditional anthology for a *cappin
 
 ## Kenshō is a beginning
 
-*Kenshō*, "seeing one's nature", is a first opening. It may be shallow or deep. Descriptions agree that it is not a trance or a vision. It is ordinary life without the usual partition. It fades, or rather old habits return, and people have been known to become unbearable about it. Hakuin called this Zen sickness of another kind, and insisted on *post-awakening practice*: continued koan work, study, and helping others. He saw the vow to help all beings as the engine of the whole path.
+*Kenshō*, "seeing one's nature", is a first opening. It may be shallow or deep. Descriptions agree that it is not a trance or a vision. It is ordinary life without the usual partition. It fades, or rather old habits return, and people have been known to become unbearable about it. Hakuin called this Zen sickness of another kind, and insisted on *post-awakening practice*: continued koan work, study, and helping others. He saw the vow to help all beings as the engine of the whole path. See [Awakening](/library/awakening/).
 
-He also knew about overdoing it. In his twenties he trained so harshly that he collapsed, with ringing ears, cold legs and constant anxiety. The [soft butter method](/sit/butter/) and breathing into the lower belly were what restored him, and he taught them alongside koans ever after.
+He also knew about overdoing it. In his twenties he trained so harshly that he collapsed, with ringing ears, cold legs and constant anxiety. The [soft butter method](/sit/butter/) and breathing into the lower belly were what restored him, and he taught them alongside koans ever after. His life is told in [Hakuin](/library/hakuin/).
 
 ## What you can do alone
 
@@ -72,4 +72,4 @@ He also knew about overdoing it. In his twenties he trained so harshly that he c
 - Take it into activity: on the stairs, washing up.
 - If you become agitated, sleepless or frightened, stop koan work, and go back to counting the breath, exercise and company.
 
-This is a real practice and worth doing. But it is not koan training, because nobody is there to refuse your best idea. If you find that a koan has got hold of you, look for a teacher.
+This is a real practice and worth doing. But it is not koan training, because nobody is there to refuse your best idea. If you find that a koan has got hold of you, look for a teacher. [Starting to sit](/library/starting/) says how.

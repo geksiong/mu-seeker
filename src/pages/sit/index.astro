@@ -6,7 +6,7 @@ import { href } from '../../lib/site';
 const sits = await list('sits');
 ---
 <Base title="Sit" tab="/sit/">
-  <header class="top"><h1>Sit</h1><p>Text and bells, and plenty of silence. New to this? Start with counting the breath for five minutes.</p></header>
+  <header class="top"><h1>Sit</h1><p>Text and bells, and plenty of silence. New to this? Start with counting the breath for five minutes, or read <a href={href('/library/starting/')}>how to begin and keep going</a>.</p></header>
   <ul class="list">
     {sits.map(({ id, data }) => <li><a href={href(`/sit/${id}/`)}><strong>{data.name}</strong><span>{data.summary}</span>{data.native && <small>{data.native}</small>}</a></li>)}
   </ul>

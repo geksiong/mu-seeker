@@ -2,7 +2,7 @@
 title: Zen and Advaita Vedanta
 summary: Two traditions ask “Who am I?” in almost the same words, and give answers that look opposite.
 group: beside
-order: 25
+order: 29
 next:
   - nonself
   - buddha-nature

@@ -2,7 +2,7 @@
 title: The Heart Sutra
 summary: The complete text, with a passage-by-passage guide to what it is saying.
 group: texts
-order: 3
+order: 4
 next:
   - emptiness
   - diamond

@@ -2,7 +2,7 @@
 title: Zen and Christian mysticism
 summary: "Eckhart, the Cloud of Unknowing and Merton: how far does the silence have the same meaning?"
 group: beside
-order: 27
+order: 31
 next:
   - sufism
   - emptiness

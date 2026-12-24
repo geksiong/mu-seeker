@@ -2,7 +2,7 @@
 title: Zen and the modern mind
 summary: "Attention, anxiety, therapy and brain scans: where Zen helps, and where it is the wrong tool."
 group: history
-order: 24
+order: 28
 next:
   - beat
   - nonself
@@ -58,4 +58,4 @@ If you are in crisis, seriously depressed, or having experiences that others do 
 
 ## A reasonable beginning
 
-Ten minutes most days, in the same place. An occasional sitting with other people. One friend who is allowed to say that you have become self-important. If after a few months you are a little less quick to anger and slightly more useful to the people around you, it is working. If you are only calmer, look again.
+Ten minutes most days, in the same place. An occasional sitting with other people. One friend who is allowed to say that you have become self-important. If after a few months you are a little less quick to anger and slightly more useful to the people around you, it is working. If you are only calmer, look again. [Starting to sit](/library/starting/) goes into the practical side.

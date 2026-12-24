@@ -2,7 +2,7 @@
 title: Buddha-nature, and the dog
 summary: If awakening is already here, why don’t you notice? And why did Zhaozhou say no?
 group: ideas
-order: 17
+order: 18
 next:
   - koans
   - lankavatara
