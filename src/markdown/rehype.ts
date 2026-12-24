@@ -1,4 +1,4 @@
-/* Two small transforms applied to every article. */
+/* Small transforms applied to every article. */
 interface Node { type: string; tagName?: string; value?: string; properties?: Record<string, unknown>; children?: Node[] }
 
 const element = (tagName: string, properties: Record<string, unknown>, children: Node[] = []): Node => ({ type: 'element', tagName, properties, children });
@@ -35,5 +35,16 @@ export function verses() {
       p.properties = { ...p.properties, className: ['verse'] };
       p.children = lines.map(l => element('span', {}, [...l, text(' ')]));
     });
+  });
+}
+
+const vietnameseWord = /([\p{L}\p{M}]*[ĂăĐđĨĩŨũƠơƯư\u1EA0-\u1EF9][\p{L}\p{M}]*)/u;
+
+/** Marks Vietnamese words as such. The site's fonts lack some of their letters, so each word is set whole in another font. */
+export function vietnamese() {
+  return (tree: Node) => walk(tree, node => {
+    if (node.properties?.lang === 'vi' || !node.children?.some(c => c.type === 'text' && vietnameseWord.test(c.value!))) return;
+    node.children = node.children.flatMap(c => c.type !== 'text' ? [c] : c.value!.split(vietnameseWord)
+      .map((part, i) => i % 2 ? element('span', { lang: 'vi' }, [text(part)]) : text(part)).filter(n => n.value !== ''));
   });
 }

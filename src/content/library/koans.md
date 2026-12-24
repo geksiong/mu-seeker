@@ -28,7 +28,7 @@ Take Hakuin's question, the sound of one hand. If you answer "silence", you have
 
 ## The critical phrase
 
-In 12th-century China, Dahui recommended taking just the key word of a koan, *huatou* in Chinese, and keeping it with you through the day. He was teaching officials with demanding jobs. You raise the phrase, look into it, and when your mind wanders you raise it again. This is the origin of Mu practice as it is now done, and of "What is this?" in Korea.
+In 12th-century China, Dahui recommended taking just the key word of a koan, *huatou* in Chinese, and keeping it with you through the day. He was teaching officials with demanding jobs. You raise the phrase, look into it, and when your mind wanders you raise it again. This became the main method in [Korea](/library/korea-vietnam/), where one question may last a lifetime. This is the origin of Mu practice as it is now done, and of "What is this?" in Korea.
 
 ## The three essentials
 

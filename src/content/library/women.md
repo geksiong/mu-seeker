@@ -2,7 +2,7 @@
 title: Women in Zen
 summary: Teachers, nuns and laywomen from China to the present, and why you may not have heard of them.
 group: history
-order: 29
+order: 30
 next:
   - vimalakirti
   - story

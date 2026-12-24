@@ -59,7 +59,7 @@ The trigger is often trivial. Traditional stories mention a pebble striking bamb
 
 ## Sudden, then gradual
 
-An old argument in Zen asks whether awakening is sudden or gradual. The answer that most of the tradition came to is: both. The Korean master Jinul put it as *sudden awakening, gradual cultivation*. The sun comes up all at once, but the frost takes the morning to melt. A baby is completely human at birth, and still has to grow up.
+An old argument in Zen asks whether awakening is sudden or gradual. The answer that most of the tradition came to is: both. The [Korean](/library/korea-vietnam/) master Jinul put it as *sudden awakening, gradual cultivation*. The sun comes up all at once, but the frost takes the morning to melt. A baby is completely human at birth, and still has to grow up.
 
 So in Rinzai training kenshō is close to the beginning. After it come many years of koans, whose purpose is largely to find the places where the insight does not yet reach. In the [ox-herding pictures](/library/oxherding/) the ox is first seen in picture three, and there are ten. [Hakuin](/library/hakuin/) had his first opening at about 24, thought that nobody had seen so deeply in centuries, and then took nearly twenty more years to find out what was missing.
 

@@ -66,7 +66,7 @@ Not to begin. After six months or a year, if you are still sitting and it has st
 
 There are ordinary reasons for this. It is much easier to sit for half an hour in a room where others are doing it. You will also be corrected: on your posture, and on ideas about yourself that you could not have spotted alone. In Rinzai Zen it is essential, because [koan practice](/library/koans/) takes place between two people.
 
-Most groups offer an introductory session, free or for a small donation. You will be told when to bow and where to put your shoes, and nobody will mind if you get it wrong. You do not need to be a Buddhist or to join anything. Visit more than one if you can. Rinzai groups tend to be brisk and formal, Sōtō groups quieter, and Korean and Vietnamese ones have a style of their own. Online groups are a reasonable substitute if there is nothing near you.
+Most groups offer an introductory session, free or for a small donation. You will be told when to bow and where to put your shoes, and nobody will mind if you get it wrong. You do not need to be a Buddhist or to join anything. Visit more than one if you can. Rinzai groups tend to be brisk and formal, Sōtō groups quieter, and [Korean and Vietnamese](/library/korea-vietnam/) ones have a style of their own. Online groups are a reasonable substitute if there is nothing near you.
 
 ## How to recognise a good one
 

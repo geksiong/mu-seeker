@@ -2,7 +2,7 @@
 title: Zen and the arts
 summary: Ink, tea, gardens, haiku and archery. What Zen really gave them, and how much of “Zen art” is a modern idea.
 group: history
-order: 30
+order: 31
 next:
   - no-mind
   - beat

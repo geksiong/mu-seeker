@@ -17,6 +17,20 @@
   outline: none;
   scroll-margin-top: 70px;
 }
+.read>h3 {
+  margin: 32px 0 10px;
+  scroll-margin-top: 70px;
+}
+.read>h2+h3 {
+  margin-top: 0;
+}
+.read [lang=vi] {
+  font-family: system-ui,sans-serif;
+}
+.read>h2 [lang=vi],
+.read>h3 [lang=vi] {
+  font-family: Georgia,"Noto Serif",serif;
+}
 .read>ul {
   padding-left: 1.2em;
   margin: 0 0 1.2em;
