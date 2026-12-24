@@ -1,8 +1,8 @@
 ---
 title: Zen in Korea and Vietnam
 summary: Two living traditions that are often left out. A question carried for three months, and an emperor who went up a mountain.
-group: history
-order: 29
+group: schools
+order: 36
 next:
   - koans
   - women

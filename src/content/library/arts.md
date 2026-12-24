@@ -1,11 +1,11 @@
 ---
 title: Zen and the arts
 summary: Ink, tea, gardens, haiku and archery. What Zen really gave them, and how much of “Zen art” is a modern idea.
-group: history
-order: 31
+group: arts
+order: 37
 next:
-  - no-mind
-  - beat
+  - wabi-sabi
+  - tea
 read:
   - title: Japanese Aesthetics, Stanford Encyclopedia of Philosophy
     note: "Graham Parkes on impermanence, wabi, sabi and the dry garden. Free, and very readable."
@@ -43,9 +43,9 @@ The **circle**, *ensō*, is drawn with one or two strokes. It has been read as e
 
 Tea came with the monks, who drank it in order to stay awake. In the 15th and 16th centuries it became an art among merchants and warriors, many of whom had practised Zen at the temple of Daitoku-ji. The most famous was Sen no Rikyū (1522 to 1591). He reduced the setting to a tiny hut, with a door so low that a lord had to take off his sword and crawl in. He preferred a plain local bowl to an expensive Chinese one, and is reported to have said that tea is nothing but this: boil water, make the tea, and drink it.
 
-This taste is called *wabi*. The word used to mean something like wretchedness, being poor and out of luck. The tea masters turned it into a kind of beauty that needs very little and does not hide age or damage. *Sabi* is the quality that things acquire from time: moss, rust, a worn step. Both rest on the Buddhist sense that all things [pass](/library/death/), and find that this does not spoil them.
+This taste is called *wabi*, and has [an article of its own](/library/wabi-sabi/). The word used to mean something like wretchedness, being poor and out of luck. The tea masters turned it into a kind of beauty that needs very little and does not hide age or damage. *Sabi* is the quality that things acquire from time: moss, rust, a worn step. Both rest on the Buddhist sense that all things [pass](/library/death/), and find that this does not spoil them.
 
-It is good to know the other half as well. Rikyū's rustic simplicity was very expensive, was used by warlords for politics, and ended with his being ordered to kill himself by one of them. The reasons are still disputed.
+It is good to know the other half as well. Rikyū's rustic simplicity was very expensive, was used by warlords for politics, and ended with his being ordered to kill himself by one of them. The reasons are still disputed. [The way of tea](/library/tea/) describes what happens in the room, and why.
 
 ## Gardens
 
@@ -53,7 +53,7 @@ The most famous garden in the world may be the one at Ryōan-ji, a Rinzai temple
 
 What does it mean? Tiger cubs crossing a river, islands in the sea, mountains above cloud, the character for "mind"? Nobody knows. It is not even clear when it was made. Estimates range from the 15th to the 17th century, and the garden was rebuilt after a fire in the 18th. Its makers may have been professional gardeners from the lowest class of society, two of whose names are carved on the back of a stone. The idea that it expresses the essence of Zen became widespread only in the 20th century.
 
-This does not make sitting in front of it less worthwhile. You might even see more, once you stop looking for the answer.
+This does not make sitting in front of it less worthwhile. You might even see more, once you stop looking for the answer. There is more on how to look in [Zen gardens](/library/gardens/).
 
 ## Haiku
 

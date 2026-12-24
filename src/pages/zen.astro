@@ -25,6 +25,7 @@ const [verse, teachings, branches, modern] = await Promise.all([list('verse'), l
   </section>
   <section><h2>Its Buddhist family</h2>
     <div class="folds">{branches.map(({ data: b }) => <details><summary><Words text={b.name} /></summary><p class="soft">{b.where}</p><p><Words text={b.what} /></p><p><Words text={b.zen} /></p></details>)}</div>
+    <p>These are only sketches. <a href={href('/library/buddhist-schools/')}>The Buddhist schools side by side</a> leads to an article on each path and what its followers do, <a href={href('/library/one-buddhism/')}>How can it all be Buddhism?</a> asks what holds them together, and <a href={href('/library/zen-schools/')}>The schools of Zen</a> compares Rinzai, Sōtō and the rest.</p>
     <p><a href={href('/trace/')}>See how they are related</a></p>
   </section>
   <Remains />

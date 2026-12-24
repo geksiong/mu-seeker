@@ -4,6 +4,8 @@ export const groups = [
   { id: 'texts', name: 'The core texts', about: 'What each one covers, why Zen cares about it, and how to approach it. The Heart Sutra is here in full, and the Platform Sutra in an abridged translation.' },
   { id: 'ideas', name: 'The ideas', about: 'What the rest of Zen depends on, and what its best-known phrases mean.' },
   { id: 'practice', name: 'Practice' },
+  { id: 'schools', name: 'The schools', about: 'Zen’s relatives, its own branches, and whether you have to choose between them.' },
+  { id: 'arts', name: 'Zen and beauty', about: 'Tea, gardens, ink and worn-out bowls: what Zen gave them, and what was added later.' },
   { id: 'beside', name: 'Beside Zen', about: 'Other traditions that asked the same questions: where they agree with Zen, and where the likeness ends.' },
   { id: 'history', name: 'Zen then and now', about: 'Its real history, and its life in the modern world.' }
 ] as const;

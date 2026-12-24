@@ -6,7 +6,8 @@
   margin-top: 14px;
 }
 .read>p,
-.read>ul {
+.read>ul,
+.read>ol {
   max-width: 64ch;
 }
 .read>h1 {
@@ -24,11 +25,13 @@
 .read>h2+h3 {
   margin-top: 0;
 }
-.read>ul {
+.read>ul,
+.read>ol {
   padding-left: 1.2em;
   margin: 0 0 1.2em;
 }
-.read>ul li {
+.read>ul li,
+.read>ol li {
   margin-bottom: .6em;
 }
 .read blockquote {

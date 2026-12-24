@@ -2,7 +2,7 @@
 title: Zen and Sufism
 summary: "The path of love beside the path of doubt: teachers, repetition, poetry and the vanishing self."
 group: beside
-order: 37
+order: 45
 next:
   - christian
   - koans

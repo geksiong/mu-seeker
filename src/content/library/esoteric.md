@@ -1,0 +1,92 @@
+---
+title: "The esoteric path: Tibet and Shingon"
+summary: Mantras, mudras, mandalas and deities. What they are for, how the practice actually works, and why much of it is kept private.
+group: schools
+order: 30
+next:
+  - mantra
+  - lotus-and-net
+read:
+  - title: Kūkai, Stanford Encyclopedia of Philosophy
+    note: On the founder of Shingon, with clear sections on mantra, mandala and the three mysteries. Free.
+    url: https://plato.stanford.edu/entries/kukai/
+  - title: How to do Ajikan
+    note: A two-page illustrated guide to the meditation on the letter A, from a Shingon temple in Japan.
+    url: https://hirosaki-kanko.or.jp/individual/en_kudoji/ajikan_how.pdf
+  - title: "Lama Yeshe, Introduction to Tantra"
+    note: The least mystifying short book on what Tibetan tantra is trying to do.
+  - title: "Patrul Rinpoche, The Words of My Perfect Teacher"
+    note: The classic Tibetan guide to the preliminary practices, full of stories.
+  - title: "Pema Chödrön, When Things Fall Apart"
+    note: The compassion teachings in plain English, by an American nun.
+---
+
+A Tibetan monk sits with closed eyes. In his imagination everything has dissolved into empty space. Out of the space comes a syllable made of light, and out of the syllable a figure, sixteen years old, white as snow, with four arms. It is the bodhisattva of compassion. The monk is not looking at this figure. He *is* it. From its heart, light goes out to every suffering being, and he repeats: *om mani padme hum*. After an hour the palace, the figure and the light all melt back into space. He gets up and has breakfast.
+
+This is the Buddhism that looks least like Buddhism. It is called *Vajrayana*, the "diamond" or "thunderbolt" vehicle, and also tantra, or esoteric Buddhism. It arose in India from about the 7th century. It survives mainly in Tibet and the Himalayas, and in Japan in the Shingon school and parts of Tendai.
+
+## What they believe
+
+The basic teachings are those of the Mahayana: [emptiness](/library/emptiness/), [buddha-nature](/library/buddha-nature/), and the vow to free all beings. What is special is the method. Other schools plant causes now for a result that comes later. The esoteric path *takes the result as the path*. If you are a buddha underneath, begin by acting as one: move as a buddha, speak as a buddha, see as a buddha sees.
+
+It has another bold idea. Emotions are energy. Anger, desire and pride do not have to be thrown away. Seen in their true nature, they are forms of wisdom. This is why some of the deities are furious, and some are shown in sexual embrace, which stands for wisdom and compassion united.
+
+## What they hope for
+
+Full buddhahood, for the sake of everyone, and quickly. The ordinary Mahayana path is said to take three immeasurable aeons. This one may take a single lifetime. Kūkai (774 to 835), who founded Shingon, wrote a treatise on "becoming a buddha in this very body".
+
+## The tools
+
+Human beings act in three ways, with body, speech and mind. There is a tool for each. Shingon calls them the *three mysteries*.
+
+### Mudra: the body
+
+A *mudra* is a gesture, usually of the hands. You have seen them on statues: the hand raised to say "do not fear", the hand touching the earth. In ritual the practitioner makes them, sometimes dozens in a row. Zen has one too, the oval of the hands in meditation.
+
+### Mantra: speech
+
+A *mantra* is a set of syllables, mostly Sanskrit, which is repeated. It is regarded as the deity in the form of sound. The best known is *om mani padme hum*, the mantra of Avalokiteshvara. *Mani* is jewel and *padma* is lotus, and Tibetans are happy to explain each syllable in many ways. "Shingon" is simply the Japanese for mantra, "true word".
+
+Kūkai drew a large conclusion from this. The whole universe is the body of a cosmic buddha, Dainichi, who is teaching all the time. Every sound is his voice. A mantra is one place where we can hear it. There is more in [Mantras and dharanis](/library/mantra/).
+
+### Mandala: the mind
+
+A *mandala* is a map of awakening in the form of a palace seen from above. In the centre sits a buddha. Around him are four others, in the four directions, and around them their attendants, in order, out to a ring of fire. It shows the world, with everything in its place around a clear centre. It also shows you: the five buddhas are your own confusions transformed, for example anger into mirror-like wisdom.
+
+Shingon uses a pair. The *Womb* mandala shows the world as it is held in compassion, and the *Diamond* mandala shows indestructible wisdom. At initiation a blindfolded student throws a flower on to one of them, to find out with which figure they have a bond.
+
+Tibetan monks may spend a week making a mandala from coloured sand, grain by grain. Then they sweep it into a heap and pour it into a river. This is not an extra. It is the last step of the teaching.
+
+## The practice from the beginning
+
+A Tibetan student does not begin with exotic deities. The normal order is roughly this.
+
+1. **The ordinary foundations.** Reflect on how rare this life is, on death, on cause and effect, and on the failure of worldly success to satisfy.
+2. **Training in compassion.** This includes *tonglen*. As you breathe in, you take in somebody's pain. As you breathe out, you send them relief. It reverses the habit of a lifetime.
+3. **The preliminaries**, *ngöndro*. A hundred thousand full-length prostrations, a hundred thousand recitations of a purifying mantra, a hundred thousand offerings, a hundred thousand prayers to join one's mind with the teacher's. It usually takes years. By the end, your opinion of yourself has been given a good beating.
+4. **Empowerment.** A teacher introduces you to a particular deity and gives permission to practise.
+5. **Deity yoga.** First comes the *generation stage*. You dissolve your ordinary self-image in emptiness and appear as the deity, vivid but transparent, like a rainbow. Then comes the *completion stage*, which works with subtle energies in the body and ends in formless meditation.
+
+What is it for? You already spend all day visualising yourself. You have a detailed picture of who you are, with a history, and you believe it. Deity yoga shows that a self can be built out of nothing and taken apart again. After that it is hard to take the ordinary one quite so seriously.
+
+### The simplest and highest
+
+Some teachers point straight at the nature of mind, without any of this. The teachings are called *Mahamudra* and *Dzogchen*, "the great perfection". Awareness itself, open and clear, has been here all along. Recognise it, and rest in it. Nothing in the Buddhist world sounds more like Zen.
+
+### Shingon's letter A
+
+The most approachable Shingon practice is *ajikan*. You sit in front of a scroll with the Sanskrit letter A on a white moon above a lotus. A is the first sound, the sound of an opening mouth, and stands for "unborn". You breathe out with a long "aaa", then let it become silent. You draw the moon into your chest, let it grow as large as the universe, and bring it back again.
+
+## Why the secrecy?
+
+"Esoteric" means that you need a teacher and permission. The reasons given are sensible. Images of rage and sex are easy to misunderstand, and strong methods can hurt people who are not ready.
+
+It has a cost as well. Students take vows of loyalty to a teacher whom they are told to see as a buddha. Some well-known lamas have used this to abuse people sexually and financially, and secrecy protected them. The Dalai Lama has said that students should examine a teacher for years before accepting one, and that misconduct should be made public. If you feel drawn to this path, take him at his word.
+
+## Beside Zen
+
+Zen strips away and Vajrayana fills up, until in both cases there is no room left for the usual self. Zen, too, depends on a teacher who has authority to pass something on. And Zen has absorbed more from the esoteric side than it usually admits. Hakuin's disciple Tōrei opens his treatise on chanting with nothing other than Shingon's three mysteries.
+
+## Try it
+
+Mantra and deity practice needs instruction. Tonglen does not. Think of someone who is having a hard time. Breathe in, and let some of their heaviness come to you. Breathe out, and send them whatever would help: rest, courage, a good night's sleep. Ten breaths are enough. If you are in a very low state yourself, begin by doing it for yourself, or leave it for another day.

@@ -112,7 +112,9 @@ Here the sutra turns from negation to its result: a mind without hindrance and w
 
 ## The mantra
 
-The closing Sanskrit is usually left untranslated. Roughly, it means "gone, gone, gone beyond, gone completely beyond, awakening, hail". Traditionally a mantra is not a statement to be understood. Having taken every concept away, the text ends with something you can only voice. That is a fitting way to stop.
+The closing Sanskrit is usually left untranslated. Roughly, it means "gone, gone, gone across, gone completely across, awakening, hail". Having taken every concept away, the text ends with something you can only voice.
+
+This is not decoration. The sutra calls perfect wisdom a mantra four times over, and the text has for most of its history been chanted for its power as much as studied for its meaning. Zen temples chant it, and other dharanis too, every day. [Mantras and dharanis](/library/mantra/) looks at the grammar, at what such things are for, and at how Zen explains using them.
 
 ## Where it came from
 
