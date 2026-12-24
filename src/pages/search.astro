@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import SearchBox from '../components/SearchBox.astro';
+import '../styles/search.css';
+import { href } from '../lib/site';
+const examples = ['mantra', 'Hakuin', 'what happens after death', 'anger', 'Lao Tzu', 'tea'];
+---
+<Base title="Search" description="Search the articles, koans, sits, lineage and comparisons." interactive>
+  <header class="top"><h1>Search</h1></header>
+  <SearchBox label="Search everything here" />
+  <p class="soft" role="status" data-count></p>
+  <div data-start>
+    <p>Accents do not matter, and many names can be spelled the Japanese or the Chinese way. What you type stays on this device.</p>
+    <p class="tries">{examples.map(e => <a href={href(`/search/?q=${encodeURIComponent(e)}`)}>{e}</a>)}</p>
+  </div>
+  <ol class="results" data-index={href('/search.json')}></ol>
+  <p><button type="button" class="btn" data-all hidden></button></p>
+  <script>import '../scripts/search';</script>
+</Base>

@@ -1,0 +1,11 @@
+---
+/* Leads to the search page, which answers as you type. */
+import { href } from '../lib/site';
+interface Props { label?: string }
+const { label = 'Search' } = Astro.props;
+---
+<form class="row search" role="search" action={href('/search/')}>
+  <label for="q" class="sr">{label}</label>
+  <input id="q" name="q" type="search" placeholder={label} autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="100" />
+  <button class="btn">Search</button>
+</form>

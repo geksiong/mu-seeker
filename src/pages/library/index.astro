@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import ArticleItem from '../../components/ArticleItem.astro';
+import SearchBox from '../../components/SearchBox.astro';
 import '../../styles/library.css';
 import { list } from '../../lib/content';
 import { href } from '../../lib/site';
@@ -9,6 +10,7 @@ const articles = await list('library');
 ---
 <Base title="Library" tab="/library/">
   <header class="top"><h1>Library</h1><p>Longer articles for when a few lines are not enough. Each ends with books and free translations, so you can carry on without this app.</p></header>
+  <SearchBox />
   {groups.map(group => (
     <section class="shelf"><h2>{group.name}</h2>
       {'about' in group && <p>{group.about}</p>}

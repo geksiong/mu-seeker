@@ -6,7 +6,9 @@ import { store } from './store';
 const rooms = [...document.querySelectorAll<HTMLElement>('[data-koan]')];
 const enter = (id: string) => { rooms.forEach(r => { r.hidden = r.dataset.koan !== id; }); store.set('koan', id); find('journal-note').setAttribute('about', `Koan: ${rooms.find(r => !r.hidden)!.dataset.name}`); };
 
-const saved = store.get('koan', ''), first = rooms.some(r => r.dataset.koan === saved) ? saved : rooms[0].dataset.koan!;
+/* a link can ask for a koan; otherwise the last one is still open */
+const wanted = [new URLSearchParams(location.search).get('koan'), store.get('koan', '')];
+const first = wanted.find(id => rooms.some(r => r.dataset.koan === id)) ?? rooms[0].dataset.koan!;
 choice(find('[data-choice=koan]'), first, enter);
 enter(first);
 

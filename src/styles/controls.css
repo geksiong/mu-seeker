@@ -54,7 +54,11 @@ form.row {
 form.row input {
   flex: 1;
 }
+.search {
+  max-width: 680px;
+}
 input[type=text],
+input[type=search],
 textarea {
   width: 100%;
   min-height: 48px;

@@ -16,25 +16,30 @@ const [verse, teachings, branches, modern] = await Promise.all([list('verse'), l
   </header>
   <section><h2>In its own words</h2>
     <p>Four lines, credited to Bodhidharma but put together centuries after him, are Zen’s best-known description of itself. Open each one.</p>
-    <div class="folds">{verse.map(({ data: v }) => <details><summary>{v.line}</summary><p>{v.meaning}</p><More article={v.article} /></details>)}</div>
+    <div class="folds">{verse.map(({ id, data: v }) => <details id={`verse-${id}`}><summary>{v.line}</summary><p>{v.meaning}</p><More article={v.article} /></details>)}</div>
   </section>
   <section><h2>What it stands on</h2>
     <p>Zen can sound as if it had thrown Buddhism out. It is closer to the truth to say that it swallowed it. Almost everything a Zen teacher says assumes these eight teachings.</p>
-    <div class="folds">{teachings.map(({ data: t }) => <details><summary>{t.name}</summary><p><Words text={t.plain} /></p><p><strong>In Zen.</strong> <Words text={t.zen} /></p><p><strong>Today.</strong> <Words text={t.today} /></p><More article={t.article} /></details>)}</div>
+    <div class="folds">{teachings.map(({ id, data: t }) => <details id={`teaching-${id}`}><summary>{t.name}</summary><p><Words text={t.plain} /></p><p><strong>In Zen.</strong> <Words text={t.zen} /></p><p><strong>Today.</strong> <Words text={t.today} /></p><More article={t.article} /></details>)}</div>
     <p>Two more ideas follow from these and turn up everywhere in Zen: <a href={href('/library/not-two/')}>not two</a>, on why it distrusts opposites, and <a href={href('/library/no-mind/')}>no-mind</a>, on thinking without getting stuck. Newcomers also often ask about <a href={href('/library/karma/')}>karma and rebirth</a>.</p>
   </section>
   <section><h2>Its Buddhist family</h2>
-    <div class="folds">{branches.map(({ data: b }) => <details><summary><Words text={b.name} /></summary><p class="soft">{b.where}</p><p><Words text={b.what} /></p><p><Words text={b.zen} /></p></details>)}</div>
+    <div class="folds">{branches.map(({ id, data: b }) => <details id={`branch-${id}`}><summary><Words text={b.name} /></summary><p class="soft">{b.where}</p><p><Words text={b.what} /></p><p><Words text={b.zen} /></p></details>)}</div>
     <p>These are only sketches. <a href={href('/library/buddhist-schools/')}>The Buddhist schools side by side</a> leads to an article on each path and what its followers do, <a href={href('/library/one-buddhism/')}>How can it all be Buddhism?</a> asks what holds them together, and <a href={href('/library/zen-schools/')}>The schools of Zen</a> compares Rinzai, Sōtō and the rest.</p>
     <p><a href={href('/trace/')}>See how they are related</a></p>
   </section>
   <Remains />
   <section><h2>Zen and right now</h2>
     <p>Old teachings, present trouble. Each comes with something to try and a sit to go with it.</p>
-    <div class="folds">{modern.map(async ({ data: m }) => <details><summary>{m.name}</summary><p>{m.text}</p><p><strong>Try.</strong> {m.try}</p><p><a href={href(`/sit/${m.sit.id}/`)}>{(await entry(m.sit)).data.name}</a></p></details>)}</div>
+    <div class="folds">{modern.map(async ({ id, data: m }) => <details id={`modern-${id}`}><summary>{m.name}</summary><p>{m.text}</p><p><strong>Try.</strong> {m.try}</p><p><a href={href(`/sit/${m.sit.id}/`)}>{(await entry(m.sit)).data.name}</a></p></details>)}</div>
     <More article={{ collection: 'library', id: 'modern' }} />
   </section>
   <section><h2>About the words here</h2>
     <p>Sayings and koans are paraphrased, not quoted from published translations. Dates follow common scholarly usage, and many early ones are uncertain. To go further, look for Peter Harvey’s An Introduction to Buddhism, Heinrich Dumoulin’s Zen Buddhism: A History, and John McRae’s Seeing Through Zen, which is a good antidote to the second.</p>
   </section>
+  <script>
+    /* a link to one of the folded parts opens it */
+    const linked = document.getElementById(location.hash.slice(1));
+    if (linked instanceof HTMLDetailsElement) { linked.open = true; linked.scrollIntoView({ block: 'center' }); }
+  </script>
 </Base>

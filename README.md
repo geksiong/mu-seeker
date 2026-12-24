@@ -27,6 +27,7 @@ npm run preview    # look at the finished site
 | Bells, brushed circle, storage | `src/scripts/bells.ts`, `enso.ts`, `store.ts` |
 | An experiment | `src/scripts/experiments/<id>.ts`, its text in `src/data/experiments.yaml` |
 | The timing of a sit | `src/scripts/sit/schedule.ts` |
+| Search | `src/lib/search.ts` (how it matches, and other spellings of names), `src/pages/search.json.ts` (what is searched) |
 | Looks | `src/styles/`: `base`, `shell` and `controls` everywhere, the rest per page |
 | Offline support | `src/integrations/` |
 
@@ -38,7 +39,7 @@ Create a file in `src/content/library/`. Its name becomes its address.
 ---
 title: The Blue Cliff Record
 summary: One line for the shelf.
-group: texts        # start, texts, ideas, practice, beside or history
+group: texts        # start, texts, ideas, practice, schools, arts, beside or history
 order: 27           # place on the shelf
 next: [koans, linji]
 read:

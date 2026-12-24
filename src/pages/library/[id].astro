@@ -21,7 +21,7 @@ const next = await Promise.all(article.data.next.map(entry));
     <p class="soft">{minutes(article.body)} min read</p>
     {sections.length > 3 && <details class="inside"><summary>In this article</summary><ul>{sections.map(s => <li><a href={`#${s.slug}`}>{s.text}</a></li>)}</ul></details>}
     <Content />
-    <section class="after"><h2>Go further</h2>
+    <section class="after"><h2 id="go-further">Go further</h2>
       {read.some(r => r.url?.startsWith('http')) && <p class="soft">Links marked <i class="leaves" aria-hidden="true"></i><span class="sr">as opening in a new tab</span> leave this app and need a connection. Titles without a link are books to look for.</p>}
       <ul class="books">{read.map(r => <li><ReadingLink title={r.title} url={r.url} /><span>{r.note}</span></li>)}</ul>
     </section>
