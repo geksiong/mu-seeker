@@ -16,9 +16,9 @@ read:
     note: Includes the pictures and poems, along with 101 Zen stories.
 ---
 
-A boy has lost an ox and sets out to find it. In 12th-century China the Rinzai master Kuoan Shiyuan drew ten pictures of the search, with a poem and a short preface for each. Similar series already existed. In several of them the ox slowly turns from black to white as it is purified, and some end with the boy and the ox both gone. Kuoan dropped the whitening and carried on past the disappearance, and that changed the meaning.
+A boy has lost an ox and sets out to find it. In 12th-century China the Rinzai master Kuoan Shiyuan drew ten pictures of the search, with a poem for each. Each also has a short preface in prose, though it is not certain that he wrote those himself. Similar series already existed. In several of them the ox slowly turns from black to white as it is purified, and some end with the boy and the ox both gone. Kuoan dropped the whitening and carried on past the disappearance, and that changed the meaning.
 
-The ox is usually explained as your true nature, or the mind. Ask yourself from the start how anyone could lose such a thing. Kuoan's preface to the first picture says that it was never lost, so why look for it? The boy has simply turned his back on it.
+The ox is usually explained as your true nature, or the mind. Ask yourself from the start how anyone could lose such a thing. The preface to the first picture says that it was never lost, so why look for it? The boy has simply turned his back on it.
 
 ## The search
 

@@ -1,6 +1,6 @@
 ---
 title: The early discourses
-summary: "Five short talks that Zen takes for granted: suffering, non-self, the arrow, the middle and mindfulness."
+summary: "Six talks that Zen takes for granted: suffering, non-self, the arrow, the middle, mindfulness, and the questions the Buddha left alone."
 group: texts
 order: 3
 next:

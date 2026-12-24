@@ -8,7 +8,7 @@ next:
   - nonself
 read:
   - title: Robert Wright, Why Buddhism Is True
-    note: An evolutionary psychologist’s case for the diagnosis, if not the whole path.
+    note: A journalist who writes on evolutionary psychology makes the case for the diagnosis, if not the whole path.
   - title: Daniel Goleman and Richard Davidson, Altered Traits
     note: Two friendly insiders sort good studies from weak ones.
   - title: Barry Magid, Ordinary Mind

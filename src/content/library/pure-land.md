@@ -24,7 +24,9 @@ More people in East Asia practise Pure Land Buddhism than practise Zen. In Weste
 
 ## The story
 
-Long ago, says the sutra, a king heard a buddha teach, gave up his throne, and became a monk named Dharmakara. He made forty-eight vows. He would become a buddha only if he could create a land where nothing stood in the way of awakening, and only if anyone at all could get there. The eighteenth vow is the famous one: if people who sincerely entrust themselves to me, and wish to be born in my land, and call me to mind even ten times, are not born there, may I not become a buddha.
+Long ago, says the sutra, a king heard a buddha teach, gave up his throne, and became a monk named Dharmakara. He made forty-eight vows. He would become a buddha only if he could create a land where nothing stood in the way of awakening, and only if ordinary people could get there. The eighteenth vow is the famous one: if people who sincerely entrust themselves to me, and wish to be born in my land, and call me to mind even ten times, are not born there, may I not become a buddha.
+
+The vow has a last clause, which is often left out: it excepts those who commit the five gravest offences, such as killing a parent, and those who slander the Dharma. Later teachers worked hard on this sentence. Shandao read it as a warning, meant to stop people from doing such things, and not as a door closed on those who had. Shinran followed him.
 
 He did become a buddha. His name is Amitabha, "infinite light", or Amitayus, "infinite life". In Chinese he is *Amituofo* and in Japanese *Amida*. Therefore, the reasoning goes, the vow is working now.
 

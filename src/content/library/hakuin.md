@@ -63,7 +63,7 @@ In his sixties he began giving beginners a question of his own in place of Mu. C
 
 By "doubt" he did not mean disbelief. He meant the state in which a question takes over completely, so that you are no longer thinking about it but have become it. When this *great doubt* stands before you, he wrote, press forward and do not retreat, and it will be as though a sheet of ice cracked, or a tower of jade fell. With it he asked for great faith, that there is something to see, and great determination. He thought determination the most important. By this he meant above all the will to help others.
 
-His students' students arranged the koans into a graded course, which Rinzai monasteries still use. See [How koans work](/library/koans/).
+His students' students arranged the koans into a graded course, which Rinzai monasteries still use. See [Working with a koan](/library/koans/).
 
 ## Teaching the village
 

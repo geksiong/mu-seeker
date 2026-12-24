@@ -18,7 +18,7 @@ read:
     note: Uncomfortable, contested in places, and important.
 ---
 
-Zen tells its history as a chain: the Buddha held up a flower, Mahakashyapa smiled, and mind has been transmitted to mind through twenty-eight Indian ancestors, Bodhidharma and six Chinese ancestors, down to your teacher. It is a beautiful account. In the last hundred years, historians have shown that much of it was made up in China between the 7th and 12th centuries. This app shows you both, so it owes you an explanation of how they fit.
+Zen tells its history as a chain: the Buddha held up a flower, Mahakashyapa smiled, and mind has been transmitted to mind through twenty-eight Indian ancestors and six Chinese ones, down to your teacher. Bodhidharma, who is said to have carried it from India to China, is counted in both lists. It is a beautiful account. In the last hundred years, historians have shown that much of it was made up in China between the 7th and 12th centuries. This app shows you both, so it owes you an explanation of how they fit.
 
 ## How we know
 

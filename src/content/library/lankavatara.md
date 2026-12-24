@@ -40,7 +40,7 @@ The sutra's image is the ocean. The storehouse is the deep water, conditions are
 
 ## 3. The turning around
 
-Awakening is described as a "turning around at the basis": the whole structure, which had been producing the split between me and world, turns over. Nothing is added from outside. The same mind that projected now sees what it was doing. This is the source of the Zen expression "turn the light around", which you will find in Linji and later in Dōgen.
+Awakening is described as a "turning around at the basis": the whole structure, which had been producing the split between me and world, turns over. Nothing is added from outside. The same mind that projected now sees what it was doing. Zen has an expression that is close in spirit, "turn the light around", which you will find in Linji and later in Dōgen. Whether it owes anything to this sutra is not clear.
 
 ## 4. Known for oneself
 

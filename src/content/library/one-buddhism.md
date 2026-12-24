@@ -31,7 +31,7 @@ It is a real question, and Buddhists have argued about it for more than two thou
 
 **He adapted what he said.** He spoke differently to a king, a grieving mother and a philosopher. He compared his teaching to a raft, for crossing over and not for carrying about. If the founder says that the teaching is a tool, people will make other tools.
 
-**The splits were often not about belief.** The early communities divided largely over rules of discipline. Chinese pilgrims who visited India found monks of different doctrines living in the same monasteries. You could disagree about reality and still share the washing-up.
+**The splits were often not about belief.** Some of the early divisions seem to have been over rules of discipline, though the old accounts disagree and so do historians. Chinese pilgrims who visited India found monks of different doctrines living in the same monasteries. You could disagree about reality and still share the washing-up.
 
 **New scriptures kept appearing.** From about the 1st century BCE sutras came into circulation which claimed to be the Buddha's deeper teaching. Those who accepted them called their path the Mahayana, the "great vehicle". Others did not accept them, and still do not.
 
