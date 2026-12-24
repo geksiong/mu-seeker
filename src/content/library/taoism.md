@@ -2,7 +2,7 @@
 title: Zen and Taoism
 summary: What Zen owes to Laozi and Zhuangzi, what it does not, and why it is hard to say.
 group: beside
-order: 18
+order: 21
 next:
   - advaita
   - story
@@ -33,7 +33,7 @@ But educated Chinese Buddhists went on reading the *Daodejing* and the *Zhuangzi
 
 **Style.** Zhuangzi teaches through jokes, tall stories, craftsmen, cripples and talking skulls. Indian sutras do not sound like this. Zen dialogues do.
 
-**Skill without strain.** Cook Ding's knife has cut up oxen for nineteen years without being sharpened, because he follows the spaces between the joints. The connection between Zen and the arts owes much to this picture of mastery as getting out of the way.
+**Skill without strain.** Cook Ding's knife has cut up oxen for nineteen years without being sharpened, because he follows the spaces between the joints. The connection between Zen and the arts owes much to this picture of mastery as getting out of the way. See [No-mind](/library/no-mind/).
 
 **The lower belly.** Gathering breath and attention in the *dantian*, or *tanden* in Japanese, comes from Chinese medicine and Taoist cultivation. Hakuin made it central, and credited it to a mountain hermit.
 
@@ -41,7 +41,7 @@ But educated Chinese Buddhists went on reading the *Daodejing* and the *Zhuangzi
 
 **Distrust of words.** "The Dao that can be spoken is not the constant Dao." But Vimalakirti's silence and the Lankavatara's finger and moon are Indian. Here two traditions already agreed, which is why Chinese readers felt at home so quickly.
 
-**Going beyond opposites.** Zhuangzi evens out this and that by showing that each depends on where you stand. Mahayana Buddhism dissolves opposites by showing that neither side exists independently. The results look similar. The reasoning is not the same.
+**Going beyond opposites.** Zhuangzi evens out this and that by showing that each depends on where you stand. Mahayana Buddhism dissolves opposites by showing that neither side exists independently. The results look similar. The reasoning is not the same. The poem [Trust in Mind](/library/trust-in-mind/) shows the two blended, and [Not two](/library/not-two/) gives the Buddhist side.
 
 ## What is not Taoist at all
 

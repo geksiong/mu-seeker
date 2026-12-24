@@ -2,7 +2,7 @@
 title: Working with a koan
 summary: What koans are for, how Rinzai training is organised, and what comes after insight.
 group: practice
-order: 17
+order: 20
 next:
   - collections
   - buddha-nature

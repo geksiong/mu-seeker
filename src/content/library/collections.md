@@ -2,7 +2,7 @@
 title: The great koan collections
 summary: "The Gateless Gate, the Blue Cliff Record and others: what is in them and how they are built."
 group: texts
-order: 11
+order: 12
 next:
   - koans
   - oxherding

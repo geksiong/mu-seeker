@@ -2,7 +2,7 @@
 title: Story and history
 summary: What we really know about the founders, and how to value a legend you no longer believe.
 group: history
-order: 19
+order: 22
 next:
   - platform
   - beat
@@ -44,7 +44,7 @@ Most Tang dynasty encounters were written down generations later, in Song dynast
 
 ## Zen's darker history
 
-Honesty should extend to the modern period. During Japan's wars in the first half of the 20th century, many Zen leaders gave enthusiastic support, and used the language of non-self to encourage soldiers to die, and to kill, without hesitation. Brian Victoria's book *Zen at War* documented this, and led several Japanese Zen institutions to issue public apologies. Scholars still argue over individual cases, including D. T. Suzuki's. In the West, a number of prominent teachers exploited students sexually or financially, sometimes for decades, while their communities kept quiet.
+Honesty should extend to the modern period. During Japan's wars in the first half of the 20th century, many Zen leaders gave enthusiastic support, and used the language of non-self to encourage soldiers to die, and to kill, without hesitation. (How that could happen is discussed in [No-mind](/library/no-mind/).) Brian Victoria's book *Zen at War* documented this, and led several Japanese Zen institutions to issue public apologies. Scholars still argue over individual cases, including D. T. Suzuki's. In the West, a number of prominent teachers exploited students sexually or financially, sometimes for decades, while their communities kept quiet.
 
 The conclusion is not that awakening is a fraud. It is that insight does not automatically make someone good or wise about politics, and that the parts of the path often called old-fashioned, precepts and accountability, are there for a reason.
 

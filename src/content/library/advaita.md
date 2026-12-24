@@ -2,7 +2,7 @@
 title: Zen and Advaita Vedanta
 summary: Two traditions ask “Who am I?” in almost the same words, and give answers that look opposite.
 group: beside
-order: 22
+order: 25
 next:
   - nonself
   - buddha-nature
@@ -52,7 +52,7 @@ So the two make different moves at the final step:
 - Advaita: all this is passing, *therefore* I am what does not pass.
 - Buddhism: all this is passing, and there is no need for something that does not.
 
-The word "non-dual" also hides a difference. For Advaita, reality is one without a second. For Zen it is "not one, not two". The many things are not appearances of a One. They are themselves, and empty.
+The word "non-dual" also hides a difference. For Advaita, reality is one without a second. For Zen it is "[not one, not two](/library/not-two/)". The many things are not appearances of a One. They are themselves, and empty.
 
 ## Is it only a difference of words?
 
