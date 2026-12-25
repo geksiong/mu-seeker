@@ -30,7 +30,7 @@ Sit once a day for five minutes. Choose a time that already has an edge to it, s
 
 Sit upright on the front half of a chair, feet flat, or on a firm cushion with both knees on the floor. Rest your hands in your lap. Leave your eyes half open. Then [count your out-breaths](/sit/count/) from one to ten, and begin again. When you lose count, begin at one.
 
-That is the whole practice. It is not a preparation for something more advanced. People with decades of experience go back to it.
+That is the whole practice. It is not a preparation for something more advanced. People with decades of experience go back to it. When the counting has become steady, you can put the numbers down and try [following the breath](/sit/follow/).
 
 ## The first months
 
@@ -39,6 +39,8 @@ Lengthen it when five minutes feels short, not when you feel you ought to. Ten t
 Do not grade your sittings. It is natural to call the calm ones good and the restless ones bad, but the calm often comes from having slept well. A restless sitting in which you came back forty times is forty repetitions of the thing you are training.
 
 Look for results somewhere else. After a few months, are you slightly quicker to notice that you are irritated? Do you listen a little longer before answering? Changes tend to show there first, and other people may see them before you do.
+
+Sitting is also only a small part of the day. [Off the cushion](/sit/everyday/) has things to try during the rest of it.
 
 ## What usually goes wrong
 

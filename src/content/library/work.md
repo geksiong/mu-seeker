@@ -81,4 +81,4 @@ Some cautions, because this teaching is easily misused.
 
 Pick one job that you do every day and do not like. Washing up is traditional. For a week, do only that when you do it, with no podcast. Feel the water. When you notice that you are somewhere else, come back, exactly as you would to the breath. Then finish it properly: wipe the sink, and hang up the cloth.
 
-At the end of the week you may or may not have found the Way. The kitchen will be clean.
+At the end of the week you may or may not have found the Way. The kitchen will be clean. [Off the cushion](/sit/everyday/) has other small things to try.

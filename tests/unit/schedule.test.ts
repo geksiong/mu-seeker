@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { OPENING_BELLS, schedule } from '../../src/scripts/sit/schedule';
+import { CHANT_BELL, chantCues, chantLength } from '../../src/scripts/sit/chant';
+import { breathLeft } from '../../src/scripts/sit/words';
 
 const lines = Array.from({ length: 10 }, (_, i) => `line ${i}`), seated = { lines, seated: true };
 
@@ -20,4 +22,28 @@ describe('the timing of a sit', () => {
     expect(at.at(-1)).toBeLessThan(total - 25);
   });
   it('has nothing to say without lines', () => expect(schedule({ lines: [], seated: false }, 900, 'all')).toEqual([]));
+});
+
+describe('sparse guidance that leads somewhere', () => {
+  it('skips lines but still arrives', () => {
+    const few = schedule({ lines: lines.slice(0, 9), seated: false, journey: true }, 600, 'few').map(c => c.text);
+    expect(few).toEqual(['line 0', 'line 2', 'line 4', 'line 6', 'line 8']);
+  });
+});
+
+describe('the timing of a chant', () => {
+  const four = ['a', 'b', 'c', 'd'].map(text => ({ text })), cues = chantCues(four, 3, 9);
+  it('gives every line one breath, after the bell', () => {
+    expect(cues).toHaveLength(13);
+    expect(cues[0].at).toBeGreaterThan(CHANT_BELL[0]);
+    cues.slice(1).forEach((c, i) => expect(c.at + c.seconds).toBe(cues[i + 2]?.at ?? chantLength(4, 3, 9) - 3));
+  });
+  it('shows what comes next, and marks each new round', () => {
+    expect(cues.map(c => c.next ?? '-').join('')).toBe('abcdabcdabcd-');
+    expect(cues.filter(c => c.again).map(c => c.round)).toEqual([2, 3]);
+  });
+  it('does not chime between repeats of a single line', () => expect(chantCues([{ text: 'a' }], 21, 9).some(c => c.again || (c.round && c.next))).toBe(false));
+  it('empties with the voice and fills with the in-breath', () => {
+    expect([0, 7.02, 9].map(t => Math.round(breathLeft(t, 9)))).toEqual([1, 0, 1]);
+  });
 });

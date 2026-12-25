@@ -8,6 +8,10 @@ interface Saved {
   sit: Record<string, number>;
   talk: 'all' | 'few' | 'none';
   chime: boolean;
+  /** Chanting: which one, how many rounds of each, and the seconds for one line. */
+  chant: string;
+  rounds: Record<string, number>;
+  pace: number;
   telling: 'story' | 'history';
   other: string;
 }

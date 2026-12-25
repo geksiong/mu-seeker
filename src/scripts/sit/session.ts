@@ -4,36 +4,37 @@ import { Bells } from '../bells';
 import { button, calm, h } from '../dom';
 import { Enso } from '../enso';
 import { Clock } from './clock';
-import { OPENING_BELLS, schedule, type Guidance, type Talk } from './schedule';
+import type { Cue } from './schedule';
 import { WakeLock } from './wake-lock';
+import type { Words } from './words';
 
-export interface Settings extends Guidance { name: string; breathe: boolean; seconds: number; talk: Talk; chime: boolean }
+export interface Settings<C extends Cue> {
+  /** What the journal calls it. */ about: string;
+  seconds: number; breathe: boolean; opening: number[]; cues: C[]; words: Words<C>;
+  /** Whether a soft chime comes with these words. */ chime: (cue: C) => boolean;
+  /** Said at the end, and when it is ended early. */ done: string; early: string;
+}
 
-export function sit(stage: HTMLElement, { name, breathe, seconds, talk, chime, ...guidance }: Settings) {
-  const bells = new Bells(), clock = new Clock(), awake = new WakeLock(), cues = schedule(guidance, seconds, talk);
+export function sit<C extends Cue>(stage: HTMLElement, { about, breathe, seconds, opening, cues: all, words, chime, done, early }: Settings<C>) {
+  const bells = new Bells(), clock = new Clock(), awake = new WakeLock(), cues = [...all];
   const canvas = h('canvas', { 'aria-hidden': 'true' }), disc = h('div', { class: `disc${breathe && !calm() ? ' breathe' : ''}` }, canvas);
-  const words = h('p', { class: 'prompt', 'aria-live': 'polite' }), remaining = h('p', { class: 'time' });
+  const remaining = h('p', { class: 'time' });
   const others = [...document.body.children].filter((e): e is HTMLElement => e instanceof HTMLElement && e !== stage);
   const returnTo = document.activeElement as HTMLElement | null, listening = new AbortController();
-  let fade = 0, forget = 0, over = false;
+  let forget = 0, over = false;
 
   const queueBells = () => {
-    OPENING_BELLS.filter(at => at > clock.time).forEach(at => bells.strike(at - clock.time));
+    opening.filter(at => at > clock.time).forEach(at => bells.strike(at - clock.time));
     bells.strike(seconds - clock.time, { length: 26 });
-  };
-  const say = (line: string) => {
-    words.classList.remove('on');
-    setTimeout(() => { words.textContent = line; words.classList.add('on'); }, 700);
-    clearTimeout(fade);
-    fade = window.setTimeout(() => words.classList.remove('on'), 15000);
   };
   const tick = () => {
     if (over || clock.paused) return;
     if (clock.time >= seconds) return finish(true);
     enso.to(clock.time / seconds);
-    let due: string | undefined;
-    while (cues.length && cues[0].at <= clock.time) due = cues.shift()!.text;
-    if (due) { say(due); if (chime) bells.chime(); }
+    let due: C | undefined;
+    while (cues.length && cues[0].at <= clock.time) due = cues.shift();
+    if (due) { words.say(due); if (chime(due)) bells.chime(); }
+    words.tick?.(clock.time);
     if (clock.time > 120) disc.classList.remove('breathe');
   };
   const pause = () => {
@@ -52,15 +53,15 @@ export function sit(stage: HTMLElement, { name, breathe, seconds, talk, chime, .
     if (over) return;
     over = true;
     const sat = Math.round(Math.min(seconds, clock.time) / 60);
-    clearInterval(timer); clearTimeout(fade); clearTimeout(forget); listening.abort(); awake.release();
+    clearInterval(timer); words.stop?.(); clearTimeout(forget); listening.abort(); awake.release();
     if (whole) enso.to(1); else bells.hush();
     disc.classList.remove('breathe', 'held');
     const leave = button('Back to the world', close, 'btn main');
     stage.replaceChildren(disc, h('div', { class: 'after-sit' },
-      h('p', { class: 'big' }, whole ? 'Stay a moment before you move.' : 'That was sitting too.'),
-      h('p', {}, whole ? 'Rock gently from side to side. Stand up slowly. What you do next is also practice.' : 'There is nothing to make up for.'),
+      h('p', { class: 'big' }, whole ? 'Stay a moment before you move.' : early),
+      h('p', {}, whole ? done : 'There is nothing to make up for.'),
       document.createElement('journal-note'), leave));
-    stage.querySelector('journal-note')!.setAttribute('about', `Sit: ${name}${sat ? `, ${sat} min` : ''}`);
+    stage.querySelector('journal-note')!.setAttribute('about', `${about}${sat ? `, ${sat} min` : ''}`);
     leave.focus({ preventScroll: true });
   };
   const close = () => {
@@ -71,7 +72,7 @@ export function sit(stage: HTMLElement, { name, breathe, seconds, talk, chime, .
   };
 
   const pauseButton = button('Pause', pause);
-  stage.replaceChildren(disc, h('div', { class: 'words' }, words, remaining), h('div', { class: 'row' }, pauseButton, button('Time', showTime), button('End now', () => finish(false))));
+  stage.replaceChildren(disc, h('div', { class: 'words' }, words.el, remaining), h('div', { class: 'row' }, pauseButton, button('Time', showTime), button('End now', () => finish(false))));
   stage.hidden = false;
   document.body.classList.add('sitting');
   others.forEach(e => { e.inert = true; });

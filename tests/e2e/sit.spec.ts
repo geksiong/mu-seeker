@@ -53,3 +53,32 @@ test('Escape ends a sit early, and choices are remembered', async ({ page }) => 
   await expect(page.locator('[data-choice=minutes] [aria-pressed=true]')).toHaveText('20');
   await expect(page.locator('[data-choice=talk] [aria-pressed=true]')).toHaveText('Silent');
 });
+
+test('chanting the four vows, once through, with a pause', async ({ page }) => {
+  await page.goto('/sit/chant/?chant=vows');
+  await expect(page.locator('[data-chant=vows]')).toBeVisible();
+  await expect(page.locator('[data-chant=mantra]')).toBeHidden();
+  await page.locator('[data-choice=rounds] button[value="1"]').click();
+  await expect(page.locator('[data-length]')).toHaveText('About a minute.');
+  await page.getByRole('button', { name: 'Begin' }).click();
+  expect(await bells(page)).toEqual([2, 53]);
+  await page.clock.runFor(15_000);
+  await expect(page.locator('.prompt')).toContainText('Living beings');
+  await expect(page.locator('.next')).toContainText('Next: Afflictions');
+  await page.getByRole('button', { name: 'Pause' }).click();
+  await page.clock.runFor(60_000);
+  await expect(page.locator('.prompt')).toContainText('Living beings');
+  await page.getByRole('button', { name: 'Go on' }).click();
+  await page.clock.runFor(9_000);
+  await expect(page.locator('.prompt')).toContainText('Afflictions');
+  await page.clock.runFor(31_000);
+  await expect(page.locator('#stage')).toContainText('Listen to the room.');
+  await expect(page.locator('#stage journal-note')).toHaveAttribute('about', 'Chant: The four vows, 1 min');
+});
+
+test('one everyday practice is offered, then another', async ({ page }) => {
+  await page.goto('/sit/everyday/');
+  const first = await page.locator('[data-today] h3').innerText();
+  await page.getByRole('button', { name: 'Another one' }).click();
+  await expect(page.locator('[data-today] h3')).not.toHaveText(first);
+});

@@ -105,7 +105,7 @@ But it is fair to be clear about what you are doing. Practising within Zen while
 
 1. Choose one main practice, and keep to it for a year. If you are using this app, take one of the sits.
 2. Read as widely as you like.
-3. If something important is missing, add *one* thing for it, on purpose, and give it a clear place. For example, ten minutes of loving-kindness on Sundays, or a chant before bed.
+3. If something important is missing, add *one* thing for it, on purpose, and give it a clear place. For example, ten minutes of [loving-kindness](/sit/goodwill/) on Sundays, or a chant before bed.
 4. If you have a teacher, tell them.
 5. After a year, look back. Are you a little kinder, and a little less taken in by yourself? If so, stay. If not, you may need a different well, or you may need to dig.
 

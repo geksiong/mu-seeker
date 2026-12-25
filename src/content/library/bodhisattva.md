@@ -50,7 +50,7 @@ The version used in Zen was shaped by the Tiantai master Zhiyi in the 6th centur
 > Gates of the teaching are without number. I vow to learn them.\
 > The Buddha's way is unsurpassed. I vow to accomplish it.
 
-Each line promises something that cannot be done. There is no end to beings, so how could they all be freed?
+You can [chant them](/sit/chant/), in English or as they sound in Japan. Each line promises something that cannot be done. There is no end to beings, so how could they all be freed?
 
 One answer is about direction. A vow is not a forecast. A sailor steers by a star without expecting to arrive at it. Because it cannot be completed, the vow can never be ticked off, and you can never be the person who has done it.
 

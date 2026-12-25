@@ -3,7 +3,7 @@ import { defineCollection, reference } from 'astro:content';
 import { file, glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { parse } from 'yaml';
-import { groups, kinds, lanes, origins } from './lib/vocabulary';
+import { groups, kinds, lanes, moments, origins } from './lib/vocabulary';
 
 const article = reference('library').optional();
 /* Astro does not promise to keep entries in order, so each one is numbered by its place in the file. */
@@ -30,8 +30,13 @@ export const collections = {
   koans: data('koans', { name: z.string(), phrase: z.string(), text: z.string(), ask: z.string(), source: z.string(), context: z.string(), article }),
   sits: data('sits', {
     name: z.string(), native: z.string().optional(), minutes: z.number(), summary: z.string(), about: z.string(),
-    seated: z.boolean(), breathe: z.boolean(), koan: z.boolean(), lines: z.array(z.string()), article
+    seated: z.boolean(), breathe: z.boolean(), koan: z.boolean(), journey: z.boolean().optional(), lines: z.array(z.string()), article
   }),
+  chants: data('chants', {
+    name: z.string(), native: z.string(), rounds: z.number(), about: z.string(), article: reference('library'),
+    lines: z.array(z.object({ text: z.string(), say: z.string().optional(), meaning: z.string() })).min(1)
+  }),
+  everyday: data('everyday', { name: z.string(), kind: z.enum(moments.map(m => m.id)), text: z.string(), article: reference('library') }),
   lineage: data('lineage', {
     name: z.string(), when: z.string(), lane: z.enum(lanes.map(l => l.id)), kind: z.enum(kinds.map(k => k.id)),
     from: z.array(reference('lineage')), summary: z.string(), story: z.string(), history: z.string(), article

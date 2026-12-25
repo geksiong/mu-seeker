@@ -1,0 +1,76 @@
+# Practices for the rest of the day. `kind` is one of the moments in src/lib/vocabulary.ts.
+- id: door
+  name: One breath at the door
+  kind: breath
+  text: Before you open a door today, stop with your hand on it. Breathe out completely. Then go in. You will forget most of the doors. Do it at the next one you remember.
+  article: starting
+- id: sound
+  name: One whole sound
+  kind: breath
+  text: Choose one sound and hear it to its end, such as a bus going by, a bell or the fridge switching off. Notice the moment when it is no longer there, and what is there instead.
+  article: early
+- id: ending
+  name: The last moment of something
+  kind: breath
+  text: Once today, be there for an ending. The last of the light, the end of a phone call, the final mouthful. We have usually left for the next thing a little before.
+  article: death
+- id: checking
+  name: Who is checking?
+  kind: breath
+  text: Notice each time you look for somebody’s approval, for instance a glance to see how a remark went down, or a check for replies. You need not stop. Just notice who is checking.
+  article: linji
+- id: mouthfuls
+  name: Three mouthfuls
+  kind: hands
+  text: Eat the first three mouthfuls of a meal in silence, one at a time, with nothing in your other hand. In the Zen meal verse the first is to end all evil, the second to practise all good, and the third to free all beings. Then eat the rest however you like.
+  article: work
+- id: bowl
+  name: Wash one bowl
+  kind: hands
+  text: Wash one bowl as if it were the only thing you had to do today. Feel the heat of the water. When you find that you are somewhere else, come back to the bowl. Dry it, and put it where it belongs.
+  article: work
+- id: kettle
+  name: Wait for the kettle
+  kind: hands
+  text: Put the water on and stay with it. Listen to how the sound changes before it boils. Make the tea or coffee as well as you know how, and drink the first half while doing nothing else.
+  article: tea
+- id: circle
+  name: One circle
+  kind: hands
+  text: Take any pen or brush. Breathe out, and draw a circle in one movement, about as fast as a breath. Do not correct it. Notice whether you were trying to make a good one.
+  article: arts
+- id: listen
+  name: Listen to the end
+  kind: people
+  text: In one conversation today, let the other person finish. Wait one breath before you answer. Notice the reply that was ready before they had stopped speaking.
+  article: precepts
+- id: secret
+  name: A good turn that nobody sees
+  kind: people
+  text: Do one useful thing that nobody will find out about. Then tell nobody. How much you would like to mention it is the interesting part.
+  article: bodhisattva
+- id: irritation
+  name: Take an irritation apart
+  kind: people
+  text: Take one small annoyance and look for its parts. What touched you? How did it feel, before there was a story? What exactly did you want to be different?
+  article: path
+- id: chore
+  name: The job you do not like
+  kind: week
+  text: Choose one daily job that you dislike. For a week, do only that while you do it, with no podcast. Finish it properly, down to wiping the sink and hanging up the cloth.
+  article: work
+- id: faults
+  name: No talk of other people’s faults
+  kind: week
+  text: Keep this one precept for a week. You will not manage it perfectly. Each time it is about to happen, notice what you were hoping to get from it. If somebody is in danger or being harmed, speak up. That is not what the precept is about.
+  article: precepts
+- id: window
+  name: The same window
+  kind: week
+  text: Sit in front of one window for ten minutes, at the same time every day for a week. Do not look for anything beautiful. By the third day you will think you have seen it all. Keep going.
+  article: gardens
+- id: worn
+  name: Something worn
+  kind: week
+  text: Find a thing in your home that you have used for years, and look at where it is worn. Whose hand did that? Then pick one thing you meant to replace only because it looks old, and keep it.
+  article: wabi-sabi

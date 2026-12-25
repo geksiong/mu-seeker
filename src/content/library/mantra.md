@@ -107,4 +107,4 @@ You do not have to choose at once. But it is fair to be honest with yourself abo
 
 ## Try it
 
-Stand or sit upright. Say the mantra aloud, on one low note, once to a breath, for three minutes: *gate gate paragate parasamgate bodhi svaha*. (Say "gah-tay", "pah-rah" and "svah-hah".) At the beginning you will probably feel foolish. Notice who feels foolish. Then stop, and listen to the room.
+The [chanting page](/sit/chant/) will keep the pace for you, or you can do it without. Stand or sit upright. Say the mantra aloud, on one low note, once to a breath, for three minutes: *gate gate paragate parasamgate bodhi svaha*. (Say "gah-tay", "pah-rah" and "svah-hah".) At the beginning you will probably feel foolish. Notice who feels foolish. Then stop, and listen to the room.

@@ -1,4 +1,5 @@
 # Guided sits. {koan} in a line is replaced by the chosen phrase.
+# journey: each line leads to the next, so sparse guidance skips every other line instead of stopping halfway.
 - id: count
   name: Counting the breath
   native: susokukan
@@ -19,6 +20,28 @@
     - Thoughts can stay. You do not have to follow them out of the room.
     - Who is counting?
     - Just this breath. One.
+- id: follow
+  name: Following the breath
+  native: zuisokukan
+  minutes: 10
+  summary: Let the numbers go and stay with the breath itself. The step after counting.
+  about: When you can count to ten several times without getting lost, you can put the numbers down. Nothing replaces them. You go along with each breath from its beginning to its end, and with the small rest in between. If you find you are lost more often than not, go back to counting. People do that all their lives.
+  seated: true
+  breathe: false
+  koan: false
+  article: early
+  lines:
+    - Count one round of ten, to settle. Then let the numbers go.
+    - Follow this breath out, all the way to its end.
+    - Do not go looking for the next one. It comes.
+    - A long breath is long. A short breath is short. Leave them as they are.
+    - Feel where it moves you most. The belly, the ribs, the back.
+    - There is a gap after the out-breath. Be there for it.
+    - Are you steering? See if it can breathe without your help.
+    - Gone for a while? Come back in the middle of whichever breath this is.
+    - Not watching from above. Go down into it.
+    - Is there a breath, and someone following it? Or one thing?
+    - This one, to its end.
 - id: who
   name: Who is hearing?
   native: Bassui’s question
@@ -70,6 +93,7 @@
   seated: true
   breathe: true
   koan: false
+  journey: true
   article: koans
   lines:
     - Imagine a lump of soft, fragrant butter resting on top of your head, about the size of an egg.
@@ -82,6 +106,29 @@
     - It gathers in the belly, warm and heavy.
     - Down through the hips, the legs, to the soles of your feet.
     - You are sitting in a warm bath that rises to the navel. Stay here.
+- id: goodwill
+  name: Goodwill
+  native: metta
+  minutes: 10
+  summary: Wish people well, on purpose, one at a time. Yourself first, and then further out.
+  about: The wish comes from the early Buddhist texts, and the order of people from a Theravada manual of the 5th century. It is not a traditional Zen exercise, but it sits well beside one. You are not trying to produce a warm feeling. You repeat a wish, and mean it as far as you can today. For the difficult person choose a small annoyance, not somebody who has harmed you. If wishing yourself well is the hard part, which is common, begin with a friend or an animal you are fond of.
+  seated: true
+  breathe: false
+  koan: false
+  journey: true
+  article: early
+  lines:
+    - Begin with yourself, as you are today. May I be safe. May I be well.
+    - It may feel like nothing. Say it anyway, slowly.
+    - Bring to mind someone who has been kind to you. May you be safe. May you be well.
+    - See their face. They want to be happy, just as you do.
+    - Now someone you hardly know. A neighbour, a face from the shop. May you be safe. May you be well.
+    - Their day has been as long and as real as yours.
+    - Now someone who annoys you a little. You need not like them. May you be safe. May you be well.
+    - If it sticks, go back to someone easy. There is no hurry.
+    - Now everyone in this building, this street, this town. May you be safe. May you be well.
+    - All beings, seen and unseen, near and far, born and about to be born.
+    - May all beings be happy. And you are one of them.
 - id: just
   name: Just sitting
   native: shikantaza

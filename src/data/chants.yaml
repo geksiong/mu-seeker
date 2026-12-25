@@ -1,0 +1,45 @@
+# Chants for the paced chanting page. One line is one out-breath. `say` is how it sounds.
+- id: mantra
+  name: The Heart Sutra mantra
+  native: Sanskrit
+  rounds: 21
+  about: The last line of the Heart Sutra, and the usual first chant for anyone curious about Zen. It is one line, so there is nothing to follow and nothing to lose.
+  article: mantra
+  lines:
+    - text: Gate gate paragate parasamgate bodhi svaha
+      say: gah-tay gah-tay, pah-rah-gah-tay, pah-rah-sahm-gah-tay, boh-dee svah-hah
+      meaning: Gone, gone, gone across, gone completely across. Awakening. Hail!
+- id: vows
+  name: The four vows
+  native: English
+  rounds: 3
+  about: Chanted in Zen temples of every school. Each line promises something that cannot be finished, which is why it can be promised again every day. If you cannot mean a line, leave it out and listen to the gap.
+  article: bodhisattva
+  lines:
+    - text: Living beings are without limit. I vow to free them.
+      meaning: Nobody is outside the circle, and that includes you.
+    - text: Afflictions are without end. I vow to cut them off.
+      meaning: Greed, anger and confusion, one appearance at a time.
+    - text: Gates of the teaching are without number. I vow to learn them.
+      meaning: Anything can teach you, if you let it.
+    - text: The Buddha’s way is unsurpassed. I vow to accomplish it.
+      meaning: The direction to walk in, more than a place to arrive.
+- id: shigu
+  name: The four vows in Japanese
+  native: Shigu seigan
+  rounds: 3
+  about: The same four lines as they sound in a Japanese temple, which is the Chinese text read with Japanese sounds. Give each syllable about the same length, on one low note. The meaning can look after itself while you chant.
+  article: bodhisattva
+  lines:
+    - text: Shujō muhen seigan do
+      say: shoo-joh moo-hen say-gahn doh
+      meaning: Living beings are without limit. I vow to free them.
+    - text: Bonnō mujin seigan dan
+      say: bohn-noh moo-jeen say-gahn dahn
+      meaning: Afflictions are without end. I vow to cut them off.
+    - text: Hōmon muryō seigan gaku
+      say: hoh-mohn moo-ryoh say-gahn gah-koo
+      meaning: Gates of the teaching are without number. I vow to learn them.
+    - text: Butsudō mujō seigan jō
+      say: boo-tsoo-doh moo-joh say-gahn joh
+      meaning: The Buddha’s way is unsurpassed. I vow to accomplish it.

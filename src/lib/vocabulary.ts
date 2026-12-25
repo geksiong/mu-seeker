@@ -24,6 +24,14 @@ export const kinds = [
   { id: 'family', name: 'Wider family' }
 ] as const;
 
+/** When an everyday practice fits in. */
+export const moments = [
+  { id: 'breath', name: 'In a breath or two' },
+  { id: 'hands', name: 'With your hands' },
+  { id: 'people', name: 'With other people' },
+  { id: 'week', name: 'For a week' }
+] as const;
+
 export const origins = ['taoist', 'buddhist', 'both'] as const;
 
 /** The main areas of the site, in the order they are shown. `tab` puts one in the main navigation. */

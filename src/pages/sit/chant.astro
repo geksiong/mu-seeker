@@ -1,0 +1,31 @@
+---
+import Base from '../../layouts/Base.astro';
+import Choice from '../../components/Choice.astro';
+import More from '../../components/More.astro';
+import PageData from '../../components/PageData.astro';
+import '../../styles/disc.css';
+import '../../styles/sit.css';
+import { list } from '../../lib/content';
+import { href } from '../../lib/site';
+const chants = await list('chants');
+---
+<Base title="Chanting" description="Chant the Heart Sutra mantra or the four vows at a steady pace, one line to each breath." tab="/sit/" interactive>
+  <a class="back" href={href('/sit/')}>All sits</a>
+  <h1>Chanting</h1>
+  <p class="lead">Part of every day in a Zen temple. You give the whole of an out-breath to each line, on one low note, and leave the meaning alone until afterwards. There is no recording here. The voice is yours, and a mumble is enough.</p>
+  <Choice name="chant" label="Chant" options={chants.map(c => [c.id, c.data.name])} look="chips scroll" />
+  {chants.map(({ id, data }, i) => (
+    <section class="chant" data-chant={id} hidden={i > 0}>
+      <p>{data.about}</p>
+      <ol>{data.lines.map(l => <li><strong>{l.text}</strong>{l.say && <span class="say">{l.say}</span>}<span>{l.meaning}</span></li>)}</ol>
+      <More article={data.article} />
+    </section>
+  ))}
+  <div class="field"><h2>How many times</h2><Choice name="rounds" label="How many times" options={[[1, 1], [3, 3], [7, 7], [21, 21], [49, 49]]} look="chips nums" /></div>
+  <div class="field"><h2>Pace</h2><Choice name="pace" label="Pace" options={[[12, 'Slow'], [9, 'Steady'], [6, 'Brisk']]} /></div>
+  <p><button type="button" class="btn main wide" id="begin">Begin</button></p>
+  <p class="soft"><span data-length></span> One bell opens it and one closes it. A bar runs out as you chant and fills again while you breathe in. If it does not fit your breath, change the pace or ignore it. If you feel light-headed, stop and breathe normally. On an iPhone, turn silent mode off to hear the bells.</p>
+  <PageData value={chants.map(({ id, data: { name, rounds, lines } }) => ({ id, name, rounds, lines }))} />
+  <div id="stage" slot="overlay" role="dialog" aria-modal="true" aria-label="Chanting" hidden></div>
+  <script>import '../../scripts/sit/chant-setup';</script>
+</Base>

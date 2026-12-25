@@ -8,8 +8,8 @@ import { href } from '../lib/site';
 export async function GET() {
   const doc = (kind: string, title: string, path: string, summary: string, ...texts: string[]): Doc =>
     ({ kind, title, url: href(path), summary, passages: texts.map(text => ({ heading: '', url: href(path), text })) });
-  const [library, koans, sits, experiments, lineage, questions, traditions, verse, teachings, branches, modern] = await Promise.all([
-    list('library'), list('koans'), list('sits'), list('experiments'), list('lineage'), list('questions'), list('traditions'), list('verse'), list('teachings'), list('branches'), list('modern')]);
+  const [library, koans, sits, experiments, lineage, questions, traditions, verse, teachings, branches, modern, chants, everyday] = await Promise.all([
+    list('library'), list('koans'), list('sits'), list('experiments'), list('lineage'), list('questions'), list('traditions'), list('verse'), list('teachings'), list('branches'), list('modern'), list('chants'), list('everyday')]);
 
   const articles = await Promise.all(library.map(async (a): Promise<Doc> => {
     const url = href(`/library/${a.id}/`), { headings } = await render(a);
@@ -28,6 +28,8 @@ export async function GET() {
     ...koans.map(({ id, data: k }) => doc('Koan', k.name, `/inquire/koan/?koan=${id}`, k.ask, k.text, `${k.context} ${k.source}`)),
     ...experiments.map(({ id, data: e }) => doc('Experiment', e.name, `/inquire/${id}/`, e.summary)),
     ...sits.map(({ id, data: s }) => doc('Sit', s.name, `/sit/${id}/`, s.summary, [s.about, s.native].filter(Boolean).join(' '))),
+    ...chants.map(({ id, data: c }) => doc('Chant', c.name, `/sit/chant/?chant=${id}`, c.about, c.lines.map(l => `${l.text}. ${l.meaning}`).join(' '))),
+    ...everyday.map(({ id, data: e }) => doc('Off the cushion', e.name, `/sit/everyday/#${id}`, '', e.text)),
     ...lineage.map(({ id, data: n }) => doc('Lineage', n.name, `/trace/#${id}`, n.summary, `${n.story} ${n.history}`)),
     ...questions.flatMap(({ id, data: q }) => traditions.map(t => {
       const a = q.answers[t.id];

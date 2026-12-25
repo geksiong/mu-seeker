@@ -100,7 +100,7 @@ If someone told you that this came from a Tang dynasty Zen record, you would bel
 
 A practical manual. Attend to the body, feelings, mind states, and the patterns the teaching describes. When breathing in long, know "I breathe in long". When walking, know that you are walking. The instructions extend to eating, dressing and using the toilet. When Linji includes going to the toilet in his description of the Buddha's teaching, he is being less shocking than he sounds.
 
-A companion discourse is devoted to the breath alone. It gives sixteen steps. The first is only to notice whether a breath is long or short. The later ones go through the whole body, calm it, become aware of joy and of the mind itself, and end by contemplating impermanence and letting go. If you [count your breaths](/sit/count/), you are standing at the entrance to this one.
+A companion discourse is devoted to the breath alone. It gives sixteen steps. The first is only to notice whether a breath is long or short. The later ones go through the whole body, calm it, become aware of joy and of the mind itself, and end by contemplating impermanence and letting go. If you [count your breaths](/sit/count/), you are standing at the entrance to this one. [Following the breath](/sit/follow/) is one step inside.
 
 ## Not too tight, not too loose
 
@@ -111,6 +111,8 @@ It is the most useful single piece of advice about meditation ever given, and it
 ## As a mother protects her child
 
 The early texts are not only analysis. A short poem on goodwill, the *Metta Sutta*, is chanted throughout the Theravada world and in many Zen centres. May all beings be happy, it says: weak or strong, seen or unseen, near or far, born or about to be born. As a mother would risk her life to protect her only child, so you should open your heart without limit to every living thing.
+
+The sit called [Goodwill](/sit/goodwill/) is one way to practise it.
 
 Another discourse takes this as far as it will go. Even if bandits were sawing you limb from limb with a two-handled saw, anyone who let hatred fill their mind would not be following my teaching. It is meant to be too much. If this is the standard, says the Buddha, is there any rude remark that you could not put up with? He is not telling anyone to stay with a person who hurts them. He is talking about what we do to ourselves by hating.
 

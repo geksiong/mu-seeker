@@ -1,0 +1,28 @@
+---
+import Base from '../../layouts/Base.astro';
+import More from '../../components/More.astro';
+import '../../styles/sit.css';
+import { list } from '../../lib/content';
+import { href } from '../../lib/site';
+import { moments } from '../../lib/vocabulary';
+const practices = await list('everyday');
+---
+<Base title="Off the cushion" description="Small practices for an ordinary day: a breath at the door, one washed bowl, a good turn that nobody sees." tab="/sit/">
+  <a class="back" href={href('/sit/')}>All sits</a>
+  <h1>Off the cushion</h1>
+  <p class="lead">Sitting is a small part of the day. These are for the rest of it. Take one of these, not all of them. Nothing here is counted, and forgetting is expected.</p>
+  <section class="today" hidden>
+    <h2>One for today</h2>
+    <div data-today aria-live="polite"></div>
+    <button type="button" class="link" data-another>Another one</button>
+  </section>
+  {moments.map(m => (
+    <section class="moment">
+      <h2>{m.name}</h2>
+      {practices.filter(p => p.data.kind === m.id).map(({ id, data }) => (
+        <article class="everyday" id={id}><h3>{data.name}</h3><p>{data.text}</p><More article={data.article} /></article>
+      ))}
+    </section>
+  ))}
+  <script>import '../../scripts/everyday';</script>
+</Base>
