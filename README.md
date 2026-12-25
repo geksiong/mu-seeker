@@ -1,4 +1,4 @@
-# Seeker
+# mu-seeker
 
 A mobile-first web app for exploring Zen Buddhism by looking, sitting and asking. Built with [Astro](https://astro.build): every page is plain HTML, and loads only the scripts it needs.
 
@@ -13,7 +13,7 @@ npm run build      # make the finished site in dist/
 npm run preview    # look at the finished site
 ```
 
-`dist/` can go on any static host. For a subfolder, such as GitHub Pages: `BASE=/seeker npm run build`. Offline use and installing on a phone need HTTPS.
+`dist/` can go on any static host. For a subfolder, such as GitHub Pages: `BASE=/mu-seeker npm run build`. Offline use and installing on a phone need HTTPS.
 
 ## Where things are
 
