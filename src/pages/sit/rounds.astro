@@ -1,0 +1,30 @@
+---
+import Base from '../../layouts/Base.astro';
+import Choice from '../../components/Choice.astro';
+import HowToSit from '../../components/HowToSit.astro';
+import WhenToStop from '../../components/WhenToStop.astro';
+import '../../styles/disc.css';
+import '../../styles/sit.css';
+import { href } from '../../lib/site';
+const options = (numbers: number[]) => numbers.map(n => [n, n] as const);
+---
+<Base title="Rounds" description="Sit, walk and sit again, with bells between, as in a Zen hall." tab="/sit/" interactive>
+  <a class="back" href={href('/sit/')}>All sits</a>
+  <h1>Rounds</h1>
+  <p class="lead">In a Zen hall a long period is usually broken up. You sit, walk for a while to wake up the legs, and sit again. The walking is not a rest from practice. See whether you can carry the same attention from the seat to the feet and back.</p>
+  <div class="field"><h2>Minutes sitting</h2><Choice name="sitting" label="Minutes sitting" options={options([5, 10, 15, 20, 25, 30])} look="chips nums" /></div>
+  <div class="field"><h2>Minutes walking</h2><Choice name="walking" label="Minutes walking" options={options([3, 5, 10])} /></div>
+  <div class="field"><h2>How many times to sit</h2><Choice name="times" label="How many times to sit" options={options([2, 3, 4])} /></div>
+  <p data-length role="status"></p>
+  <p><button type="button" class="btn main wide" id="begin">Begin</button></p>
+  <ul class="bells">
+    <li><strong>Three bells</strong> <span>Sit.</span></li>
+    <li><strong>Two bells</strong> <span>Stand up and walk. See <a href={href('/sit/walk/')}>Walking</a> for how.</span></li>
+    <li><strong>One bell</strong> <span>Go back to your seat, or, after the last sitting, finish.</span></li>
+  </ul>
+  <p class="soft">The pattern of bells differs a little from hall to hall. If your legs have gone to sleep, wait until you can feel both feet before you stand. Leave the phone at your seat with the sound up, and on an iPhone turn silent mode off.</p>
+  <HowToSit />
+  <WhenToStop />
+  <div id="stage" slot="overlay" role="dialog" aria-modal="true" aria-label="Meditation" hidden></div>
+  <script>import '../../scripts/sit/rounds-setup';</script>
+</Base>

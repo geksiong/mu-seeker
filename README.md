@@ -20,13 +20,13 @@ npm run preview    # look at the finished site
 | To change | Look in |
 | --- | --- |
 | An article | `src/content/library/<name>.md` |
-| Koans, sits, chants, everyday practices, lineage, comparisons and other short text | `src/data/*.yaml` |
+| Koans, sits, chants, everyday practices, the first month, lineage, comparisons and other short text | `src/data/*.yaml` |
 | The shape that content must have | `src/content.config.ts` |
 | A page | `src/pages/` (the file path is the address) |
 | Parts shared by pages | `src/components/`, `src/layouts/Base.astro` |
 | Bells, brushed circle, storage | `src/scripts/bells.ts`, `enso.ts`, `store.ts` |
 | An experiment | `src/scripts/experiments/<id>.ts`, its text in `src/data/experiments.yaml` |
-| The timing of a sit or a chant | `src/scripts/sit/schedule.ts`, `chant.ts` |
+| The timing of a sit or a chant | `src/scripts/sit/schedule.ts`, `chant.ts`, `rounds.ts` |
 | Search | `src/lib/search.ts` (how it matches, and other spellings of names), `src/pages/search.json.ts` (what is searched) |
 | Looks | `src/styles/`: `base`, `shell` and `controls` everywhere, the rest per page |
 | Offline support | `src/integrations/` |

@@ -11,7 +11,7 @@ const articles = readdirSync(new URL('../../src/content/library', import.meta.ur
   const [, front, body] = read(`content/library/${file}`).split(/^---$/m);
   return { id: file.replace('.md', ''), body, ...parse(front) };
 });
-const pages = new Set(['/', '/zen/', '/trace/', '/compare/', '/journal/', '/library/', '/inquire/', '/sit/', '/sit/chant/', '/sit/everyday/',
+const pages = new Set(['/', '/zen/', '/trace/', '/compare/', '/journal/', '/library/', '/inquire/', '/sit/', '/sit/chant/', '/sit/everyday/', '/sit/rounds/', '/sit/month/',
   ...articles.map(a => `/library/${a.id}/`), ...ids('experiments').map(i => `/inquire/${i}/`), ...ids('sits').map(i => `/sit/${i}/`)]);
 /* Links may also point at a section of an article, by its heading. */
 for (const { id, body } of articles) for (const [, heading] of body.matchAll(/^##+ (.+)$/gm))
@@ -29,7 +29,7 @@ describe('articles', () => {
 });
 
 describe('data', () => {
-  it.each(['experiments', 'koans', 'sits', 'lineage', 'traditions', 'questions', 'influences', 'verse', 'teachings', 'branches', 'parts', 'modern', 'chants', 'everyday'])('%s has unique ids', name => {
+  it.each(['experiments', 'koans', 'sits', 'lineage', 'traditions', 'questions', 'influences', 'verse', 'teachings', 'branches', 'parts', 'modern', 'chants', 'everyday', 'month'])('%s has unique ids', name => {
     expect(new Set(ids(name)).size).toBe(data(name).length);
   });
   it('lists ancestors before their descendants', () => {
@@ -38,6 +38,9 @@ describe('data', () => {
   });
   it('answers every question for every tradition', () => data('questions').forEach(q => expect(Object.keys(q.answers).sort()).toEqual(ids('traditions').sort())));
   it('names the same removable parts as the code', () => expect(ids('parts')).toEqual(PARTS));
-  it('has no sit named after another page', () => ['chant', 'everyday'].forEach(i => expect(ids('sits')).not.toContain(i)));
+  it('has no sit named after another page', () => ['chant', 'everyday', 'rounds', 'month'].forEach(i => expect(ids('sits')).not.toContain(i)));
+  it('asks in the first month only for lengths that are offered', () => {
+    for (const m of data('month')) for (const s of m.sits) expect([3, 5, 10, 15, 20, 30, 45], `${m.id} ${s.sit}`).toContain(s.minutes);
+  });
   it('uses {koan} only in the koan sit', () => data('sits').forEach(s => expect(JSON.stringify(s.lines).includes('{koan}')).toBe(s.koan)));
 });

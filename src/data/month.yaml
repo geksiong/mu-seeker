@@ -1,0 +1,39 @@
+# A first month, week by week. The page is src/pages/sit/month.astro.
+- id: one
+  name: "Week one: counting"
+  days: Most days, at the same time
+  sits:
+    - { sit: count, minutes: 5 }
+  why: Five minutes, counting each out-breath from one to ten. You will lose count, probably before four. This week is for finding out how busy it is in there, and for making a place in the day where sitting happens.
+  everyday: door
+  read: starting
+  stuck: If five minutes is too much, sit for one. A minute that happens is worth more than ten that do not.
+- id: two
+  name: "Week two: counting and walking"
+  days: Sit most days, and walk after it when you can
+  sits:
+    - { sit: count, minutes: 10 }
+    - { sit: walk, minutes: 5 }
+  why: The same practice, for longer. The second five minutes are different from the first, because the novelty is gone. Walking shows you that it was never about sitting still.
+  everyday: bowl
+  read: work
+  stuck: Bored? That is what week two is usually like. Look at the boredom as closely as you look at the breath. Where is it?
+- id: three
+  name: "Week three: following the breath"
+  days: Most days
+  sits:
+    - { sit: follow, minutes: 10 }
+  why: Put the numbers down and go along with the breath itself. There is less to hold now, so you may be lost more often. That is not going backwards.
+  everyday: listen
+  read: early
+  stuck: If ten minutes go by in one long daydream, go back to counting for a few days. Nobody is keeping a record.
+- id: four
+  name: "Week four: who is hearing?"
+  days: Most days, with one sit in goodwill
+  sits:
+    - { sit: who, minutes: 10 }
+    - { sit: goodwill, minutes: 10 }
+  why: Until now you have paid attention to something. This week you turn round and look for whoever is paying it. This is where Zen’s own question begins. Goodwill, once this week, is there because looking inward should not make you colder.
+  everyday: secret
+  read: nonself
+  stuck: If the question makes you anxious or unreal, leave it and count the breath. It is not a test, and there is no prize for staying with it.

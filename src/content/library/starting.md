@@ -32,6 +32,8 @@ Sit upright on the front half of a chair, feet flat, or on a firm cushion with b
 
 That is the whole practice. It is not a preparation for something more advanced. People with decades of experience go back to it. When the counting has become steady, you can put the numbers down and try [following the breath](/sit/follow/).
 
+If you would like a plan, [a first month](/sit/month/) goes through four sits, one week at a time.
+
 ## The first months
 
 Lengthen it when five minutes feels short, not when you feel you ought to. Ten to twenty minutes on most days will do more for you than an hour on Sundays. If you miss a day, sit the next day. There is nothing to make up for.
@@ -48,7 +50,7 @@ Sitting is also only a small part of the day. [Off the cushion](/sit/everyday/) 
 
 **I fall asleep.** You may simply be tired, in which case go to bed. Otherwise open your eyes wider, straighten your back, or sit at another time of day. Standing up for a minute is fine.
 
-**It hurts.** Stiffness is normal and passes. Sharp pain, or numbness that lasts after you stand up, is a sign to change something. Raise your seat, or use a chair. Sitting through pain in the knees proves nothing and can injure you.
+**It hurts.** Stiffness is normal and passes. Sharp pain, or numbness that lasts after you stand up, is a sign to change something. Raise your seat, use a chair, or practise standing or lying down. Every seated sit here has a choice of posture. Sitting through pain in the knees proves nothing and can injure you.
 
 **I am bored.** Boredom is worth looking at closely. What is it, exactly? Where in the body? Often it is a small, steady demand that something else should be happening. That demand is at work in the rest of your life too, and here it has nowhere to hide.
 

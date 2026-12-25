@@ -8,8 +8,8 @@ import { href } from '../lib/site';
 export async function GET() {
   const doc = (kind: string, title: string, path: string, summary: string, ...texts: string[]): Doc =>
     ({ kind, title, url: href(path), summary, passages: texts.map(text => ({ heading: '', url: href(path), text })) });
-  const [library, koans, sits, experiments, lineage, questions, traditions, verse, teachings, branches, modern, chants, everyday] = await Promise.all([
-    list('library'), list('koans'), list('sits'), list('experiments'), list('lineage'), list('questions'), list('traditions'), list('verse'), list('teachings'), list('branches'), list('modern'), list('chants'), list('everyday')]);
+  const [library, koans, sits, experiments, lineage, questions, traditions, verse, teachings, branches, modern, chants, everyday, month] = await Promise.all([
+    list('library'), list('koans'), list('sits'), list('experiments'), list('lineage'), list('questions'), list('traditions'), list('verse'), list('teachings'), list('branches'), list('modern'), list('chants'), list('everyday'), list('month')]);
 
   const articles = await Promise.all(library.map(async (a): Promise<Doc> => {
     const url = href(`/library/${a.id}/`), { headings } = await render(a);
@@ -29,6 +29,8 @@ export async function GET() {
     ...experiments.map(({ id, data: e }) => doc('Experiment', e.name, `/inquire/${id}/`, e.summary)),
     ...sits.map(({ id, data: s }) => doc('Sit', s.name, `/sit/${id}/`, s.summary, [s.about, s.native].filter(Boolean).join(' '))),
     ...chants.map(({ id, data: c }) => doc('Chant', c.name, `/sit/chant/?chant=${id}`, c.about, c.lines.map(l => `${l.text}. ${l.meaning}`).join(' '))),
+    doc('Sit', 'Rounds', '/sit/rounds/', 'Sit, walk, and sit again, with bells between, as in a Zen hall.'),
+    doc('Sit', 'A first month', '/sit/month/', 'A gentle order for beginners, week by week.', ...month.map(({ data: m }) => `${m.name}. ${m.why} ${m.stuck}`)),
     ...everyday.map(({ id, data: e }) => doc('Off the cushion', e.name, `/sit/everyday/#${id}`, '', e.text)),
     ...lineage.map(({ id, data: n }) => doc('Lineage', n.name, `/trace/#${id}`, n.summary, `${n.story} ${n.history}`)),
     ...questions.flatMap(({ id, data: q }) => traditions.map(t => {

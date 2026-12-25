@@ -16,7 +16,7 @@ interface Props { sit: CollectionEntry<'sits'> }
 const { id, data } = Astro.props.sit;
 const { name, about, article, minutes, seated, breathe, journey, lines } = data;
 const koans = data.koan ? (await list('koans')).map(k => ({ id: k.id, name: k.data.name, phrase: k.data.phrase })) : undefined;
-const lengths = [3, 5, 10, 15, 20, 30, 45].map(m => [m, m] as const);
+const lengths = [...data.brief ? [1] : [], 3, 5, 10, 15, 20, 30, 45].map(m => [m, m] as const);
 ---
 <Base title={name} description={data.summary} tab="/sit/" interactive>
   <a class="back" href={href('/sit/')}>All sits</a>
@@ -25,14 +25,21 @@ const lengths = [3, 5, 10, 15, 20, 30, 45].map(m => [m, m] as const);
   <More article={article} />
   {koans && <div class="field"><h2>Your koan</h2><Choice name="koan" label="Koan" options={koans.map(k => [k.id, k.name])} look="chips scroll" /></div>}
   <div class="field"><h2>Minutes</h2><Choice name="minutes" label="Minutes" options={lengths} look="chips nums" /></div>
+  {seated && (
+    <div class="field"><h2>Posture</h2>
+      <Choice name="posture" label="Posture" options={[['sit', 'Sitting'], ['stand', 'Standing'], ['lie', 'Lying down']]} />
+      <label class="check" hidden><input type="checkbox" id="quietEnd" />End without a bell or chimes, in case I fall asleep</label>
+    </div>
+  )}
   {lines.length > 0 && (
     <div class="field"><h2>Guidance</h2>
       <Choice name="talk" label="Guidance" options={[['all', 'Guided'], ['few', 'Sparse'], ['none', 'Silent']]} />
       <label class="check"><input type="checkbox" id="chime" checked />Soft chime when new words appear, so you can lower your eyes</label>
     </div>
   )}
+  <label class="check" hidden><input type="checkbox" id="halfway" />A quieter bell halfway</label>
   <p><button type="button" class="btn main wide" id="begin">Begin</button></p>
-  <p class="soft">Three bells open the sit and one closes it. The circle is brushed slowly as you sit and closes at the end.{breathe && ' For the first two minutes it swells and settles at an easy pace. That is an example, not an instruction.'} On an iPhone, turn silent mode off to hear the bells.</p>
+  <p class="soft">Three bells open the sit and one closes it.{data.brief && ' A one-minute sit opens with a single bell.'} The circle is brushed slowly as you sit and closes at the end.{breathe && ' For the first two minutes it swells and settles at an easy pace. That is an example, not an instruction.'} On an iPhone, turn silent mode off to hear the bells.</p>
   {seated && <HowToSit />}
   <WhenToStop />
   <PageData value={{ id, name, minutes, seated, breathe, journey, lines, koans }} />

@@ -1,4 +1,5 @@
 # Guided sits. {koan} in a line is replaced by the chosen phrase.
+# brief: works as a one-minute sit, which uses the first three lines.
 # journey: each line leads to the next, so sparse guidance skips every other line instead of stopping halfway.
 - id: count
   name: Counting the breath
@@ -9,6 +10,7 @@
   seated: true
   breathe: true
   koan: false
+  brief: true
   lines:
     - On the next out-breath, count “one”, silently.
     - Count each out-breath, up to ten. Then begin again at one.
@@ -51,6 +53,7 @@
   seated: true
   breathe: false
   koan: false
+  brief: true
   article: nonself
   lines:
     - Let sounds come. Near ones, far ones, your own breath.
@@ -72,6 +75,7 @@
   seated: true
   breathe: false
   koan: true
+  brief: true
   article: koans
   lines:
     - Here is your phrase.
@@ -105,7 +109,7 @@
     - Down the spine, one bone at a time.
     - It gathers in the belly, warm and heavy.
     - Down through the hips, the legs, to the soles of your feet.
-    - You are sitting in a warm bath that rises to the navel. Stay here.
+    - You are in a warm bath that rises to the navel. Stay here.
 - id: goodwill
   name: Goodwill
   native: metta
@@ -138,13 +142,14 @@
   seated: true
   breathe: false
   koan: false
+  brief: true
   article: dogen
   lines:
     - Nothing to count. Nothing to ask.
     - Sit as if sitting were the whole of it.
     - A thought comes. It is allowed. It goes.
     - You do not need to be calm.
-    - If you are drifting, sit up. That is all the correction there is.
+    - If you are drifting, open your eyes wider. That is all the correction there is.
     - Sounds, breath, floor, light. All of it is sitting.
     - Waiting for something? Let the waiting sit too.
     - Just this.
@@ -174,4 +179,5 @@
   seated: false
   breathe: false
   koan: false
+  brief: true
   lines: []

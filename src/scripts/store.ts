@@ -8,6 +8,11 @@ interface Saved {
   sit: Record<string, number>;
   talk: 'all' | 'few' | 'none';
   chime: boolean;
+  halfway: boolean;
+  quietEnd: boolean;
+  posture: 'sit' | 'stand' | 'lie';
+  /** Rounds in the hall: minutes sitting, minutes walking, and how many times to sit. */
+  hall: { sitting: number; walking: number; times: number };
   /** Chanting: which one, how many rounds of each, and the seconds for one line. */
   chant: string;
   rounds: Record<string, number>;

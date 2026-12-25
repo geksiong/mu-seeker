@@ -1,6 +1,6 @@
 /* Bells made in the browser. A struck bowl: a few uneven overtones, each with a much quieter, slightly
    detuned twin. The twin must stay quiet: at equal volume the two cancel out and the ring stutters. */
-interface Strike { pitch?: number; gain?: number; length?: number }
+export interface Strike { pitch?: number; gain?: number; length?: number }
 /* [ratio to the pitch, loudness, share of the length, detuning of the twin in Hz] */
 const OVERTONES = [[1, 1, 1, 0.31], [2.71, 0.6, 0.7, 0.47], [5.15, 0.2, 0.4, 0.73], [8.3, 0.07, 0.18, 1.1]];
 

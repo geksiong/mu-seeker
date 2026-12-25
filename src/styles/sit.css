@@ -4,6 +4,10 @@
   grid-template-columns: repeat(auto-fit,minmax(44px,1fr));
   gap: 6px;
 }
+/* eight lengths make two even rows */
+.nums:has(:nth-child(8)) {
+  grid-template-columns: repeat(4,1fr);
+}
 .nums button {
   padding: 0;
 }
@@ -186,4 +190,21 @@ body.sitting {
 }
 :is(.today,.everyday) p {
   margin-bottom: 4px;
+}
+details h3 {
+  margin: 18px 0 4px;
+}
+.bells {
+  list-style: none;
+  margin: 24px 0;
+  padding: 0;
+}
+.bells li {
+  display: grid;
+  grid-template-columns: 7em 1fr;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+.moment .list {
+  margin-bottom: 18px;
 }

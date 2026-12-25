@@ -7,12 +7,13 @@ import { href } from '../../lib/site';
 const sits = await list('sits');
 ---
 <Base title="Sit" tab="/sit/">
-  <header class="top"><h1>Sit</h1><p>Text and bells, and plenty of silence. New to this? Start with counting the breath for five minutes, or read <a href={href('/library/starting/')}>how to begin and keep going</a>.</p></header>
+  <header class="top"><h1>Sit</h1><p>Text and bells, and plenty of silence. New to this? Count the breath for five minutes, follow <a href={href('/sit/month/')}>a first month</a>, or read <a href={href('/library/starting/')}>how to begin and keep going</a>.</p></header>
   <ul class="list">
     {sits.map(({ id, data }) => <li><a href={href(`/sit/${id}/`)}><strong>{data.name}</strong><span>{data.summary}</span>{data.native && <small>{data.native}</small>}</a></li>)}
   </ul>
   <h2 class="also">Besides sitting</h2>
   <ul class="list">
+    <li><a href={href('/sit/rounds/')}><strong>Rounds</strong><span>Sit, walk, and sit again, with bells between, as in a Zen hall.</span></a></li>
     <li><a href={href('/sit/chant/')}><strong>Chanting</strong><span>One line to each breath, at a steady pace. The Heart Sutra mantra or the four vows.</span></a></li>
     <li><a href={href('/sit/everyday/')}><strong>Off the cushion</strong><span>Small things to try during an ordinary day.</span></a></li>
   </ul>

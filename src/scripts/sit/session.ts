@@ -1,6 +1,6 @@
 /* One sitting, from the first bell to standing up. The circle is the clock: it closes when time is up. */
 import '../journal-note';
-import { Bells } from '../bells';
+import { Bells, type Strike } from '../bells';
 import { button, calm, h } from '../dom';
 import { Enso } from '../enso';
 import { Clock } from './clock';
@@ -8,14 +8,16 @@ import type { Cue } from './schedule';
 import { WakeLock } from './wake-lock';
 import type { Words } from './words';
 
+export interface Bell extends Strike { at: number }
 export interface Settings<C extends Cue> {
   /** What the journal calls it. */ about: string;
-  seconds: number; breathe: boolean; opening: number[]; cues: C[]; words: Words<C>;
+  seconds: number; breathe: boolean; bells: Bell[]; cues: C[]; words: Words<C>;
+  /** Leaves out the closing bell, for somebody who may have fallen asleep. */ quietEnd?: boolean;
   /** Whether a soft chime comes with these words. */ chime: (cue: C) => boolean;
   /** Said at the end, and when it is ended early. */ done: string; early: string;
 }
 
-export function sit<C extends Cue>(stage: HTMLElement, { about, breathe, seconds, opening, cues: all, words, chime, done, early }: Settings<C>) {
+export function sit<C extends Cue>(stage: HTMLElement, { about, breathe, seconds, bells: rung, quietEnd, cues: all, words, chime, done, early }: Settings<C>) {
   const bells = new Bells(), clock = new Clock(), awake = new WakeLock(), cues = [...all];
   const canvas = h('canvas', { 'aria-hidden': 'true' }), disc = h('div', { class: `disc${breathe && !calm() ? ' breathe' : ''}` }, canvas);
   const remaining = h('p', { class: 'time' });
@@ -24,8 +26,8 @@ export function sit<C extends Cue>(stage: HTMLElement, { about, breathe, seconds
   let forget = 0, over = false;
 
   const queueBells = () => {
-    opening.filter(at => at > clock.time).forEach(at => bells.strike(at - clock.time));
-    bells.strike(seconds - clock.time, { length: 26 });
+    rung.filter(b => b.at > clock.time).forEach(({ at, ...how }) => bells.strike(at - clock.time, how));
+    if (!quietEnd) bells.strike(seconds - clock.time, { length: 26 });
   };
   const tick = () => {
     if (over || clock.paused) return;

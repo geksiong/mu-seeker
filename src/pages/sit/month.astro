@@ -1,0 +1,37 @@
+---
+import Base from '../../layouts/Base.astro';
+import WhenToStop from '../../components/WhenToStop.astro';
+import '../../styles/sit.css';
+import { entry, list } from '../../lib/content';
+import { href } from '../../lib/site';
+const weeks = await Promise.all((await list('month')).map(async ({ data }) => ({
+  ...data, everyday: await entry(data.everyday), read: await entry(data.read),
+  sits: await Promise.all(data.sits.map(async s => ({ minutes: s.minutes, sit: await entry(s.sit) })))
+})));
+---
+<Base title="A first month" description="A gentle order for beginners: four weeks, a few minutes a day." tab="/sit/">
+  <a class="back" href={href('/sit/')}>All sits</a>
+  <h1>A first month</h1>
+  <p class="lead">One way through the sits, for people who would like to be told what to do next. A week may take you three. Nothing here is recorded, and a missed day needs no making up. Just sit the next one.</p>
+  {weeks.map(w => (
+    <section class="moment" id={w.id}>
+      <h2>{w.name}</h2>
+      <p>{w.why}</p>
+      <p class="soft">{w.days}</p>
+      <ul class="list">{w.sits.map(({ sit, minutes }) => <li><a href={href(`/sit/${sit.id}/?minutes=${minutes}`)}><strong>{sit.data.name}</strong><span>{minutes} minutes</span></a></li>)}</ul>
+      <p><b>In the day:</b> <a href={href(`/sit/everyday/#${w.everyday.id}`)}>{w.everyday.data.name}</a><br /><b>To read:</b> <a href={href(`/library/${w.read.id}/`)}>{w.read.data.title}</a></p>
+      <p><b>If it is not going well:</b> {w.stuck}</p>
+    </section>
+  ))}
+  <section class="moment">
+    <h2>After that</h2>
+    <p>Choose one sit and stay with it for some months. That matters more than which one you choose.</p>
+    <ul>
+      <li>If the question in week four caught you, take up <a href={href('/sit/koan/')}>a koan</a>. That is the Rinzai way, and it sooner or later needs a teacher.</li>
+      <li>If you liked having nothing to do, try <a href={href('/sit/just/')}>just sitting</a>.</li>
+      <li>If counting the breath was enough, it is enough.</li>
+    </ul>
+    <p>And look for some people to sit with. <a href={href('/library/starting/#do-you-need-a-teacher')}>Do you need a teacher?</a> says how, and what to be careful of.</p>
+  </section>
+  <WhenToStop />
+</Base>

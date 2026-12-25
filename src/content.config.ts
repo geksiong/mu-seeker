@@ -30,11 +30,15 @@ export const collections = {
   koans: data('koans', { name: z.string(), phrase: z.string(), text: z.string(), ask: z.string(), source: z.string(), context: z.string(), article }),
   sits: data('sits', {
     name: z.string(), native: z.string().optional(), minutes: z.number(), summary: z.string(), about: z.string(),
-    seated: z.boolean(), breathe: z.boolean(), koan: z.boolean(), journey: z.boolean().optional(), lines: z.array(z.string()), article
+    seated: z.boolean(), breathe: z.boolean(), koan: z.boolean(), journey: z.boolean().optional(), brief: z.boolean().optional(), lines: z.array(z.string()), article
   }),
   chants: data('chants', {
     name: z.string(), native: z.string(), rounds: z.number(), about: z.string(), article: reference('library'),
     lines: z.array(z.object({ text: z.string(), say: z.string().optional(), meaning: z.string() })).min(1)
+  }),
+  month: data('month', {
+    name: z.string(), why: z.string(), days: z.string(), sits: z.array(z.object({ sit: reference('sits'), minutes: z.number() })).min(1),
+    everyday: reference('everyday'), read: reference('library'), stuck: z.string()
   }),
   everyday: data('everyday', { name: z.string(), kind: z.enum(moments.map(m => m.id)), text: z.string(), article: reference('library') }),
   lineage: data('lineage', {

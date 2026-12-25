@@ -23,7 +23,7 @@ choice(find('[data-choice=pace]'), String(pace), v => { pace = Number(v); store.
 show();
 
 find('#begin').addEventListener('click', () => sit(find('#stage'), {
-  about: `Chant: ${chant.name}`, seconds: length(), breathe: false, opening: CHANT_BELL, words: chantWords(times),
+  about: `Chant: ${chant.name}`, seconds: length(), breathe: false, bells: [{ at: CHANT_BELL }], words: chantWords(times),
   cues: chantCues(chant.lines, times, pace), chime: cue => cue.again,
   done: 'Listen to the room. The sound has stopped. What has not?', early: 'That was chanting too.'
 }));

@@ -82,3 +82,48 @@ test('one everyday practice is offered, then another', async ({ page }) => {
   await page.getByRole('button', { name: 'Another one' }).click();
   await expect(page.locator('[data-today] h3')).not.toHaveText(first);
 });
+
+test('one minute, one bell; a long silent sit can have a bell halfway', async ({ page }) => {
+  await page.goto('/sit/timer/?minutes=1');
+  await expect(page.locator('#halfway')).toBeHidden();
+  await page.getByRole('button', { name: 'Begin' }).click();
+  expect(await bells(page)).toEqual([2, 60]);
+  await page.keyboard.press('Escape');
+  await page.getByRole('button', { name: 'Back to the world' }).click();
+  await page.locator('[data-choice=minutes] button[value="20"]').click();
+  await page.locator('#halfway').check();
+  await page.evaluate(() => { (window as any).strikes = []; });
+  await page.getByRole('button', { name: 'Begin' }).click();
+  const half = await page.evaluate(() => (window as any).strikes.filter((s: any) => s.pitch === 260).map((s: any) => Math.round(s.at)));
+  expect(half).toHaveLength(1);
+  expect(await bells(page)).toHaveLength(4);
+});
+
+test('lying down can end without a bell', async ({ page }) => {
+  await page.goto('/sit/count/');
+  await expect(page.locator('#quietEnd')).toBeHidden();
+  await page.getByRole('button', { name: 'Lying down' }).click();
+  await page.locator('#quietEnd').check();
+  await expect(page.locator('#chime')).toBeHidden();
+  await page.getByRole('button', { name: 'Begin' }).click();
+  expect(await bells(page)).toEqual([2, 18, 34]);
+  await page.clock.runFor(48_000);
+  await expect(page.locator('.prompt')).toHaveText('Let the bed or the floor carry all of your weight.');
+  await page.clock.runFor(254_000);
+  await expect(page.locator('#stage')).toContainText('good night');
+});
+
+test('rounds change from sitting to walking and back', async ({ page }) => {
+  await page.goto('/sit/rounds/');
+  await page.locator('[data-choice=sitting] button[value="5"]').click();
+  await page.locator('[data-choice=walking] button[value="3"]').click();
+  await expect(page.locator('[data-length]')).toHaveText('About 14 minutes in all.');
+  await page.getByRole('button', { name: 'Begin' }).click();
+  await page.clock.runFor(332_000);
+  await expect(page.locator('.prompt')).toContainText('Walk.');
+  await page.clock.runFor(152_000);
+  await expect(page.locator('.prompt')).toContainText('Walk back to your seat');
+  await page.clock.runFor(345_000);
+  await expect(page.locator('#stage')).toContainText('Stay a moment');
+  await expect(page.locator('#stage journal-note')).toHaveAttribute('about', 'Rounds, 14 min');
+});

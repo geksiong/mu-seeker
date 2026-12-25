@@ -4,7 +4,7 @@ import type { Cue } from './schedule';
 export interface Line { text: string; say?: string }
 export interface ChantCue extends Cue { say?: string; next?: string; /** Counted from one. Missing while getting ready. */ round?: number; /** The first line of a later round. */ again: boolean; seconds: number }
 
-export const CHANT_BELL = [2];
+export const CHANT_BELL = 2;
 const READY = 6, START = 14, REST = 3;
 
 export function chantCues(lines: Line[], rounds: number, seconds: number): ChantCue[] {
