@@ -1,6 +1,6 @@
 ---
 title: "The esoteric path: Tibet and Shingon"
-summary: Mantras, mudras, mandalas and deities. What they are for, how the practice actually works, and why much of it is kept private.
+summary: Mantras, mandalas and deities, the four Tibetan schools and reincarnated lamas. What it is all for, how the practice works, and why much of it is kept private.
 group: schools
 order: 35
 next:
@@ -15,6 +15,11 @@ read:
     url: https://hirosaki-kanko.or.jp/individual/en_kudoji/ajikan_how.pdf
   - title: "Lama Yeshe, Introduction to Tantra"
     note: The least mystifying short book on what Tibetan tantra is trying to do.
+  - title: "John Powers, Introduction to Tibetan Buddhism"
+    note: A thorough survey, with a chapter on each of the four schools.
+  - title: Tulku on Wikipedia
+    note: How reincarnated lamas are found and trained, the main lines, and the criticisms.
+    url: https://en.wikipedia.org/wiki/Tulku
   - title: "Patrul Rinpoche, The Words of My Perfect Teacher"
     note: The classic Tibetan guide to the preliminary practices, full of stories.
   - title: "Pema Chödrön, When Things Fall Apart"
@@ -23,7 +28,7 @@ read:
 
 A Tibetan monk sits with closed eyes. In his imagination everything has dissolved into empty space. Out of the space comes a syllable made of light, and out of the syllable a figure, sixteen years old, white as snow, with four arms. It is the bodhisattva of compassion. The monk is not looking at this figure. He *is* it. From its heart, light goes out to every suffering being, and he repeats: *om mani padme hum*. After an hour the palace, the figure and the light all melt back into space. He gets up and has breakfast.
 
-This is the Buddhism that looks least like Buddhism. It is called *Vajrayana*, the "diamond" or "thunderbolt" vehicle, and also tantra, or esoteric Buddhism. It arose in India from about the 7th century. It survives mainly in Tibet and the Himalayas, and in Japan in the Shingon school and parts of Tendai.
+This is the Buddhism that looks least like Buddhism. It is called *Vajrayana*, the "diamond" or "thunderbolt" vehicle, and also tantra, or esoteric Buddhism. It arose in India from about the 7th century. It reached China in the 8th century, and from there Kūkai took it to Japan. It survives mainly in Tibet, the Himalayas and Mongolia, and in Japan in the Shingon school and parts of Tendai.
 
 ## What they believe
 
@@ -76,6 +81,38 @@ Some teachers point straight at the nature of mind, without any of this. The tea
 ### Shingon's letter A
 
 The most approachable Shingon practice is *ajikan*. You sit in front of a scroll with the Sanskrit letter A on a white moon above a lotus. A is the first sound, the sound of an opening mouth, and stands for "unborn". You breathe out with a long "aaa", then let it become silent. You draw the moon into your chest, let it grow as large as the universe, and bring it back again.
+
+## The four Tibetan schools
+
+Tibetan Buddhism is often treated as one thing. It has four main schools. They share nearly everything above, including the monastic rules, the philosophy of emptiness and the tantras, and they differ in lineage and emphasis.
+
+**Nyingma**, "the old ones", goes back to the first arrival of Buddhism in Tibet in the 8th century, and to the Indian master Padmasambhava. In the stories he subdues the local demons and hires them as guardians. Its highest teaching is Dzogchen. It also has a tradition of *treasures*, texts said to have been hidden by Padmasambhava and discovered centuries later, when they were needed. Many of its teachers are married householders and not monks.
+
+**Kagyu**, "the oral lineage", began in the 11th century with Marpa, a farmer and translator who travelled to India for the teachings. His student Milarepa is the best-loved figure in Tibet. As a young man he had killed people by black magic, out of revenge. Marpa made him build a stone tower with his own hands and tear it down, again and again, before he would teach him anything. Afterwards he lived in caves, wore a cotton cloth in the snow, ate nettles and sang. The main teaching is Mahamudra, and long retreats are valued above books.
+
+**Sakya**, "grey earth", is named after the place where its first monastery was founded in 1073. Its leadership has passed down in one family, the Khön, ever since. It is known for learning, and for a system called *the path with its result*. In the 13th century its leaders governed Tibet on behalf of the Mongols.
+
+**Gelug**, "the virtuous ones", is the youngest and largest. It grew from the work of Tsongkhapa (1357 to 1419), who thought that monastic discipline and careful reasoning needed to be restored. Its monks study philosophy for as much as twenty years, and debate it in courtyards, standing up, with a loud clap of the hands at each point. The Dalai Lamas belong to this school.
+
+There was serious and sometimes armed rivalry between them. In the 19th century a movement called *Rimé*, "without sides", collected the teachings of all of them, and encouraged people to know their own tradition well and to respect the rest. Many teachers today follow it. Bon, which claims to be older than Buddhism in Tibet, is often counted as a fifth tradition.
+
+If you like Zen, you will probably feel most at home with the Dzogchen and Mahamudra of the first two. If you like to know exactly what is being claimed and why, try the Gelug.
+
+## Reincarnated lamas
+
+In most Buddhist countries a dead abbot is succeeded by a student. In Tibet he may be succeeded by himself. Such a person is a *tulku*. The word translates a Sanskrit term for the body in which a buddha appears to ordinary people.
+
+The reasoning follows from the [bodhisattva vow](/library/bodhisattva/). Ordinary beings are thrown into their next life by habit. Someone far along the path is supposed to be able to choose, and out of compassion chooses to come back and carry on the work.
+
+The custom began in the Kagyu school with the Karmapas. The second of them, in the 13th century, was recognised as the rebirth of the first. Others followed, and in time there were hundreds of such lines. When a lama dies, his colleagues look for signs: letters he may have left, dreams, the direction of the smoke at the cremation, an oracle's advice. Small children are visited and tested. A child may be shown several rosaries or bowls and asked which are "his". The one who is chosen is taken to a monastery and given a long and demanding education.
+
+**The Dalai Lama** is the most famous. A Mongol ruler gave the title to a Gelug teacher in 1578. *Dalai* is Mongolian for "ocean". It was applied backwards to his two predecessors, so the first to hold the name counts as the third. The fifth became ruler of Tibet in 1642. The present one, the fourteenth, was recognised as a small child in the 1930s and has lived in exile in India since 1959. He is considered an appearance of Avalokiteshvara. He is not a pope, and is not even formally the head of his own school.
+
+You need not believe in rebirth to see what the system did. It was a way to pass on authority and property without families, in a country where the great teachers were often celibate. It could pick a gifted child from a poor home. It could also be bent by powerful families, and it left gaps of twenty years while a child grew up, which regents enjoyed. Tibetans have criticised it themselves, the present Dalai Lama among them.
+
+It is a matter of state as well. In 1995 the Dalai Lama recognised a six-year-old boy as the Panchen Lama, the second figure of the Gelug school. The Chinese authorities took the child away and appointed another, and he [has not been seen in public since](https://en.wikipedia.org/wiki/11th_Panchen_Lama_controversy). Chinese officials [have said](https://en.wikipedia.org/wiki/Gedhun_Choekyi_Nyima) that he lives a normal life and does not wish to be disturbed. Who will choose the next Dalai Lama is openly disputed between Beijing and the Tibetans in exile.
+
+Zen has a transmission too, but it goes from one living person to another. As for the previous life, a Zen teacher is likely to ask about this one.
 
 ## Why the secrecy?
 
