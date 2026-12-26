@@ -19,7 +19,7 @@ read:
     note: A selection from the letters of the monk who designed some of the most admired gardens in Kyoto, on Zen in general.
 ---
 
-Most visitors to a Kyoto temple garden do the same three things. They photograph it, count the stones, and ask what it means. Then they leave, after about four minutes. This article is meant to help with the next ten.
+Many visitors to a Kyoto temple garden do the same three things. They photograph it, count the stones, and ask what it means. Then they leave, after a few minutes. This article is meant to help with the next ten.
 
 ## Older than Zen
 
@@ -43,7 +43,7 @@ And they were not, on the whole, built by monks in a state of enlightenment. The
 
 ## How they became "Zen gardens"
 
-No old text calls them that. The historian Wybe Kuitert has pointed out that garden books and early 20th-century writers did not explain dry gardens as expressions of Zen. The phrase "Zen garden" seems to have been used first in English in the 1930s, by the American writer Loraine Kuck, at a time when D. T. Suzuki was presenting Japanese culture in general as the fruit of Zen. After the war the idea travelled back to Japan. Ryōan-ji's rock garden, which guidebooks had once passed over, became the most famous of all.
+No old text is known to call them that. The historian Wybe Kuitert has pointed out that garden books and early 20th-century writers did not explain dry gardens as expressions of Zen. The phrase "Zen garden" seems to have been used first in English in the 1930s, by the American writer Loraine Kuck, at a time when D. T. Suzuki was presenting Japanese culture in general as the fruit of Zen. After the war the idea travelled back to Japan. Ryōan-ji's rock garden, which guidebooks had once passed over, became the most famous of all.
 
 Kuitert concludes that these gardens were cultivated works of art and not religious acts. Others think that he goes too far. They were made in Zen temples, for people who sat in meditation every day, and Buddhist teachers in China and Japan had long argued that even stones teach the Dharma. [Dōgen](/library/dogen/) wrote a whole essay on mountains and rivers as sutras.
 
@@ -53,7 +53,7 @@ We can say this much. "This garden was designed to express Zen" is mostly unprov
 
 The gravel does not stay raked. Leaves fall on it, cats cross it, and rain flattens the lines. So somebody goes out with a heavy wooden rake and does it again, walking backwards.
 
-It is a chore. It is also the most Zen thing about the garden, much more so than its symbolism. Nothing is achieved that will last until next week, and it is done properly all the same. See [Work and ordinary life](/library/work/).
+It is a chore. It is also, perhaps, the most Zen thing about the garden. Nothing is achieved that will last until next week, and it is done properly all the same. See [Work and ordinary life](/library/work/).
 
 ## How to look at one
 

@@ -19,7 +19,7 @@ read:
     url: https://plato.stanford.edu/entries/mysticism/
 ---
 
-In the 20th century Catholic monks and Zen monks began to visit one another's monasteries, and many were surprised at how much they recognised. The bell, the early rising, the silence and the manual work were almost the same. What the silence was *for* was harder to compare.
+In the 20th century Catholic monks and Zen monks began to visit one another's monasteries, and many were surprised at how much they recognised. The bell, the early rising, the silence and the manual work were very alike. What the silence was *for* was harder to compare.
 
 ## The tradition of unknowing
 
@@ -55,7 +55,7 @@ Christianity has always had two ways of speaking about God. One affirms: God is 
 
 Thomas Merton, a Trappist monk, corresponded with D. T. Suzuki and published a dialogue with him. He admired Zen deeply, and he did not think that it needed to be baptised or that Christianity needed to be diluted. His view was that Zen should not be compared with Christian *doctrine* at all, since it is not offering a rival doctrine. It is closer to a way of cleaning the window. Others think this makes Zen too neutral, because Zen too has beliefs, vows and a view of the world. Both points deserve thought.
 
-Several Christians since then have been authorised to teach Zen, among them the Jesuit Hugo Enomiya-Lassalle and Ruben Habito. They usually report that practice made them clearer about their own faith, and not that it dissolved the differences.
+Several Christians since then have been authorised to teach Zen, among them the Jesuit Hugo Enomiya-Lassalle and Ruben Habito. They often report that practice made them clearer about their own faith, and not that it dissolved the differences.
 
 ## A question to keep
 

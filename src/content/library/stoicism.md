@@ -20,7 +20,7 @@ read:
     note: Shows ancient philosophy as a set of spiritual exercises. The best bridge to Zen.
 ---
 
-Stoicism and Zen are the two old traditions most often recommended for modern stress. They share a tone: sober, practical, impatient with complaint. The differences lie deeper, and they affect what each can do for you.
+Stoicism and Zen are two old traditions that are often recommended for modern stress. They share a tone: sober, practical, impatient with complaint. The differences lie deeper, and they affect what each can do for you.
 
 ## What the Stoics taught
 

@@ -41,7 +41,7 @@ It is a loose family, and several of its members refused the name.
 
 ## Where they part
 
-**What the emptiness feels like.** In Sartre's novel *Nausea*, a man looks at the root of a chestnut tree, and its names and uses fall away. What is left is bare existence, swollen and obscene, and he is sickened. Zen literature is full of people who see a flower, a stone or a broom in just that way, stripped of names, and laugh aloud.
+**What the emptiness feels like.** In Sartre's novel *Nausea*, a man looks at the root of a chestnut tree, and its names and uses fall away. What is left is bare existence, swollen and obscene, and he is sickened. Zen literature has many people who meet a flower, a stone or a sound in something like that way, stripped of names, and are overjoyed.
 
 Why such different reactions? One suggestion is that Sartre's hero has lost the meaning of things but not himself. He is still there, a separate consciousness facing a world that has nothing to do with him. In Zen, that observer falls away with the rest, and there is nobody left for the tree to be alien to.
 

@@ -68,7 +68,7 @@ You will also see four words on scrolls: *harmony, respect, purity, stillness*. 
 
 Tea is not a form of seated meditation, and most people who study it are not trying to wake up. It is a social art, with its own schools, certificates, fees and rivalries. It can become a cult of etiquette and expensive objects. Rikyū himself lived at the centre of power. He was tea master to the two warlords who unified Japan, and he helped to turn tea bowls into political currency. The second of them, Hideyoshi, had a tea room covered in gold, and in 1591 ordered Rikyū to take his own life. Nobody knows exactly why.
 
-For most of its early history the known tea masters were men. Since the late 19th century, when tea was taught in girls' schools, the great majority of students and many of the teachers have been women. The art survives because of them.
+For most of its early history the known tea masters were men. Since the late 19th century, when tea was taught in girls' schools, the great majority of students and many of the teachers have been women. The art survives largely because of them.
 
 One could put the relation like this. Zen asks you to be completely present. Tea gives you something to be present to, and somebody to do it for.
 
@@ -83,4 +83,4 @@ You need a kettle, a cup and somebody else, though you can also be the somebody 
 5. Drink it while it is hot. Do not talk about anything important until the cup is half empty.
 6. Wash up.
 
-If you do this once a week for a year, with the same person, you will have done something not very different from what Rikyū taught. The experiment [A cup of tea](/inquire/tea/) looks at the same cup from another side.
+If you do this once a week for a year, with the same person, you will have a tea practice. The experiment [A cup of tea](/inquire/tea/) looks at the same cup from another side.

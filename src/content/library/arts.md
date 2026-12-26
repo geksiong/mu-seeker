@@ -21,7 +21,7 @@ read:
     note: Painting and calligraphy by Japanese monks from 1600 to 1925, with good explanations.
 ---
 
-An ink circle, a raked garden, a cracked tea bowl. For many people these *are* Zen, more than any teaching. The connection is real. It is also much younger and more complicated than it looks, and knowing both of these things makes the works more interesting, not less.
+An ink circle, a raked garden, a cracked tea bowl. For many people these *are* Zen, more than any teaching. The connection is real. It is also much younger and more complicated than it looks, and knowing both of these things makes the works more interesting.
 
 ## How monks came to paint
 
@@ -33,7 +33,7 @@ So part of the reason that Zen is linked with so many arts is simply that Zen mo
 
 You cannot correct ink on absorbent paper. Each stroke shows how fast the brush was moving, how much ink it held and whether the hand hesitated. Teachers valued this because it leaves so little room for pretending. The writing of a master was hung up and looked at as a sort of portrait of their mind.
 
-Subjects were often comic: Bodhidharma glaring, a fat laughing monk with a sack, a monkey reaching for the moon in the water. [Hakuin](/library/hakuin/) painted for villagers. Sengai, a Rinzai monk of the next generation, painted frogs in meditation posture, with the remark that if sitting makes you a buddha, they must be buddhas already.
+Subjects were often comic: Bodhidharma glaring, a fat laughing monk with a sack, a monkey reaching for the moon in the water. [Hakuin](/library/hakuin/) painted for villagers. Sengai, a later Rinzai monk, painted frogs in meditation posture, with the remark that if sitting makes you a buddha, they must be buddhas already.
 
 One of the most loved paintings is attributed to the 13th-century Chinese monk Muqi: six persimmons in a row, and nothing else. There is no lesson. Each fruit is exactly itself, and the space around them seems to be part of what is painted.
 
@@ -71,13 +71,13 @@ This does not make sitting in front of it less worthwhile. You might even see mo
 > A frog jumps in:\
 > the sound of water.
 
-Bashō (1644 to 1694) had practised with a Zen teacher, Butchō, and this is probably the best-known short poem in the world. Nothing in it is compared to anything. The poet does not say what he felt. There is stillness, then something, and then stillness which is different because you are now listening.
+Bashō (1644 to 1694) had practised with a Zen teacher, Butchō, and this is probably the best-known haiku of all. Nothing in it is compared to anything. The poet does not say what he felt. There is stillness, then something, and then stillness which is different because you are now listening.
 
 Still, haiku are not a branch of Zen. Most of their poets, Issa for example, belonged to other schools or to none in particular, and the form came out of a witty party game. The view that all haiku are little enlightenments owes much to the 20th-century writers R. H. Blyth and D. T. Suzuki, and through them to the [Beat](/library/beat/) poets.
 
 ## The archer who had not studied Zen
 
-In 1948 the German philosopher Eugen Herrigel published *Zen in the Art of Archery*, about his lessons in Japan in the 1920s with a master called Awa Kenzō. It taught millions of readers that one must become egoless until "it" shoots. A whole shelf of "Zen and the art of" books followed.
+In 1948 the German philosopher Eugen Herrigel published *Zen in the Art of Archery*, about his lessons in Japan in the 1920s with a master called Awa Kenzō. It taught a great many readers that one must become egoless until "it" shoots. A whole shelf of "Zen and the art of" books followed.
 
 The Japanese scholar Shōji Yamada looked into it. Awa, it turned out, had never trained in Zen, and did not wholly approve of it. He had a spiritual teaching of his own. Herrigel came looking for Zen, spoke little Japanese and depended on an interpreter, who later said that he had sometimes softened or adapted the master's obscure remarks. The most mystical scene in the book, in which Awa shoots in the dark and his second arrow splits the first, took place when the interpreter was not there. Awa later told another student that it was just a coincidence. And the famous "*it* shoots" may have been a mistranslation of what a teacher says when a pupil gets something right: "That's it."
 

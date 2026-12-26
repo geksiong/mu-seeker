@@ -25,13 +25,13 @@ read:
 
 When Buddhist texts arrived in China in the first centuries CE, translators had to find words. Some were borrowed from Taoist classics: *dao* for the path or for awakening, *wuwei* for the unconditioned. Older histories describe a formal method called "matching concepts" by which Buddhism was systematically explained in Taoist terms. More recent research suggests that this was limited and short-lived. Kumarajiva's translations, from 401, made more precise vocabulary available.
 
-But educated Chinese Buddhists went on reading the *Daodejing* and the *Zhuangzi*, as every literate person did. Sengzhao, Kumarajiva's brilliant student, wrote about emptiness in language soaked in both. By the time Zen took shape, these ways of speaking were simply part of good Chinese.
+But educated Chinese Buddhists went on reading the *Daodejing* and the *Zhuangzi*, as most educated people did. Sengzhao, Kumarajiva's brilliant student, wrote about emptiness in language soaked in both. By the time Zen took shape, these ways of speaking were simply part of good Chinese.
 
 ## What sounds Taoist, and probably is
 
 **Naturalness.** *Ziran* means "so of itself". The Taoist sage does not force things. When Mazu says "ordinary mind is the Way", and Linji says "just be ordinary, with nothing to do", you can hear Zhuangzi behind them. *Wushi*, "nothing to do", is itself a phrase with a Taoist past.
 
-**Style.** Zhuangzi teaches through jokes, tall stories, craftsmen, cripples and talking skulls. Indian sutras do not sound like this. Zen dialogues do.
+**Style.** Zhuangzi teaches through jokes, tall stories, craftsmen, people with twisted bodies and talking skulls. Indian sutras do not sound like this. Zen dialogues do.
 
 **Skill without strain.** Cook Ding's knife has cut up oxen for nineteen years without being sharpened, because he follows the spaces between the joints. The connection between Zen and the arts owes much to this picture of mastery as getting out of the way. See [No-mind](/library/no-mind/).
 
@@ -49,7 +49,7 @@ But educated Chinese Buddhists went on reading the *Daodejing* and the *Zhuangzi
 - **Non-self** as something to be investigated piece by piece.
 - **[Rebirth and karma](/library/karma/)** as the frame of the path.
 - **Emptiness as dependence.** The Dao is spoken of as mother and source. Emptiness gives birth to nothing.
-- **The bodhisattva vow.** The Taoist sage benefits others, but does not take a vow to free every last being, and Zhuangzi would have teased anyone who did.
+- **The bodhisattva vow.** The Taoist sage benefits others, but does not take a vow to free every last being, and it is easy to imagine Zhuangzi teasing anyone who did.
 - **Monastic life**: ordination, celibacy, precepts, a daily schedule. Taoist monasteries later took a good deal of this *from* Buddhism. Influence ran in both directions.
 
 ## Test case: "nothing to do"

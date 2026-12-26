@@ -56,7 +56,7 @@ The word "non-dual" also hides a difference. For Advaita, reality is one without
 
 ## Is it only a difference of words?
 
-Some people who have practised in both traditions think so. Descriptions of awakening do overlap, and Zen has phrases such as "true self" and "original face" that an Advaitin would welcome. Zen teachers have often warned students about precisely this, and the debate over [buddha-nature](/library/buddha-nature/) is the same argument inside Buddhism.
+Some people who have practised in both traditions think so. Descriptions of awakening do overlap, and Zen has phrases such as "true self" and "original face" that an Advaitin would welcome. Zen teachers have often warned students about precisely this, and the debate over [buddha-nature](/library/buddha-nature/) is a similar argument inside Buddhism.
 
 Others think that the difference matters in practice. If you believe there is a changeless witness, you will tend to rest *as* it, a step back from events. If you do not, you will be pushed forward into the event itself: the sound, the cup, the person speaking. Neither side can settle this for you by argument.
 

@@ -57,7 +57,7 @@ One of the founding documents is a letter that the tea man Murata Jukō wrote in
 
 The worst fault in this path, he wrote, is pride and attachment to self. And he finished with an old saying: become the master of your heart, and do not let your heart be your master.
 
-So the complaint that wabi-sabi has turned into a shopping category is as old as wabi-sabi.
+So the complaint that wabi-sabi has turned into a shopping category is nearly as old as the taste itself.
 
 ## What does it have to do with Zen?
 
@@ -79,7 +79,7 @@ There is also a real tension. Zen warns against [picking and choosing](/library/
 
 ## Poverty by choice
 
-There is an awkward fact here. The tea hut that imitated a poor man's cottage was built by rich merchants and warlords, and a plain bowl could cost as much as a castle. People who were really poor did not find it wabi. They found it cold.
+There is an awkward fact here. The tea hut that imitated a poor man's cottage was built by rich merchants and warlords, and a plain bowl could cost a fortune. People who were really poor probably just found such a cottage cold.
 
 This does not make the taste false. It does set a limit to it. Simplicity is a pleasure for those who could have had more. If wabi-sabi has something to say to the rest of life, it is probably less about objects than about not needing so many of them.
 
