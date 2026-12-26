@@ -41,6 +41,18 @@ The best-known verse in his book is a wish that the present Dalai Lama has often
 
 The wish does something practical at once. It changes what your practice is for. If you sit in order to feel better, then a bad sitting is a failure. If you sit in order to be of some use, a bad sitting is information about what other people are going through.
 
+## Why everyone?
+
+It sounds like a job for a saviour, and that is not what is meant. To be *free*, here, is to be free from the suffering that we make by clinging. Nobody can do that for another person. You cannot wake somebody up by force, and the vow is not a plan to convert or repair them. What you can do is stop adding to their trouble, help where help is wanted, and be someone near whom it is a little easier to wake up.
+
+But why should it be everyone? Why not get free yourself, and wish the others luck?
+
+Because of what you would be getting free from. If the hard line between me and the rest is part of the mistake, as the teaching of [non-self](/library/nonself/) says, then a private awakening keeps the mistake going. It would still have an owner. Seen in this way the vow is not a noble extra, added on top of insight. It is what insight looks like from outside.
+
+Shantideva has a homely argument for this. The pain in the foot is not the hand's pain. Why then does the hand look after the foot? It does not stop to ask whose pain it is, or whether the foot deserves it.
+
+You do not have to feel this in order to begin. Many people say the vow for years before it means much to them.
+
 ## The four great vows
 
 The version used in Zen was shaped by the Tiantai master Zhiyi in the 6th century. It has been translated here from the Chinese.
