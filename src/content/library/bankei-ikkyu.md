@@ -21,7 +21,7 @@ read:
     url: https://en.wikipedia.org/wiki/Ikky%C5%AB
 ---
 
-Rinzai Zen today is largely the school that [Hakuin](/library/hakuin/) built: koans in sequence, great doubt, hard effort. It is easy to think that it was always so. These two show what else has lived under the same roof. Both were trained in the ordinary, severe way. Both came out of it saying things that embarrassed their colleagues. And each raises a question that is still open.
+Rinzai Zen today is largely the school that [Hakuin](/library/hakuin/) built: koans in sequence, great doubt, hard effort. It is easy to think that it was always so. These two show what else has lived under the same roof. Both were trained in the ordinary, severe way. Both came out of it saying things that embarrassed their colleagues.
 
 ## Bankei: the boy who would not let a word go
 
@@ -75,7 +75,7 @@ The big Zen monasteries were rich and well connected at that time, and full of a
 
 One night in 1420 he was meditating in a boat on the lake. He was 26. A crow called in the dark, and everything opened. He told his teacher. "That is the awakening of an arhat," said Kasō. "You are no master yet." "Then I am happy to be an arhat," said Ikkyū, "and I detest masters." "*Now* you are a master," said Kasō.
 
-Kasō wrote him a certificate. Ikkyū threw it on the ground and walked out. For the rest of his life he refused to certify any student of his own. He had seen what certificates were being used for.
+Kasō wrote him a certificate. Ikkyū threw it on the ground and walked out. For the rest of his life he refused to certify any student of his own.
 
 (Two crows, then, and two rejected certificates. Zen storytellers like such things. Both stories were written down by admirers.)
 
@@ -93,13 +93,13 @@ Today Japanese children know him as Ikkyū-san, the clever little monk of a tele
 
 ## Freedom, or an excuse?
 
-It is tempting to enjoy Ikkyū and leave it at that. Some modern teachers have quoted him to explain their own behaviour, so it is worth being careful.
+It is tempting to enjoy Ikkyū and leave it at that. But a teacher could easily quote him to excuse his own behaviour, so it is worth being careful.
 
-Several things set him apart from them. He hid nothing, and signed his name to it. He did not claim that his conduct was a higher teaching for the benefit of his students. He lived poor. And he did not spare himself: his poems are full of shame, doubt and loneliness, side by side with the boasting.
+Several things set him apart from such a person. He hid nothing, and signed his name to it. He did not claim that his conduct was a higher teaching for the benefit of his students. He lived poor. And he did not spare himself: his poems are full of shame, doubt and loneliness, side by side with the boasting.
 
 Not everything can be cleared up, though. We have his poems and not what the women in the brothels thought. Many of them had been sold there. A poet who found freedom in that place was a customer in it.
 
-So you can take from him a hatred of hypocrisy, and a refusal to divide life into the holy part and the rest. You need not take him as a rule of conduct. He would have laughed at anyone who did.
+So you can take from him a hatred of hypocrisy, and a refusal to divide life into the holy part and the rest. You need not take him as a rule of conduct.
 
 ## What they show
 

@@ -113,6 +113,6 @@ There is also a more inward reason. Each precept is a place where the self shows
 
 ## Try one
 
-Take one precept for a week. Number six is a good choice: not talking about the faults of others. Do not try to be perfect. Just notice each time it is about to happen, what you were hoping to get from it, and what the conversation is like without it.
+Take one precept for a week. Number six is a good choice: not talking about the faults of others. (This is about gossip. It is no reason to keep quiet when someone is [being harmed](/library/starting/#how-to-recognise-a-bad-one).) Do not try to be perfect. Just notice each time it is about to happen, what you were hoping to get from it, and what the conversation is like without it.
 
 On Sunday evening look back at the week, as the Buddha advised his son to do. If something did harm, say so to someone. Then start again.

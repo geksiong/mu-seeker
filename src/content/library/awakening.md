@@ -36,7 +36,7 @@ Accounts differ in intensity, but they agree on the main point. For a moment, or
 
 This is why it is called seeing one's nature. In Buddhist terms it is to see directly what the teachings on [non-self](/library/nonself/) and [emptiness](/library/emptiness/) say in words. Reading that a fire is hot and touching it are different kinds of knowing, although they do not contradict each other.
 
-Many accounts mention laughter, tears or enormous relief. Others are quite plain. The feelings are considered the wrapping, not the gift.
+Many accounts mention laughter, tears or enormous relief. Others are quite plain.
 
 ## How it is said to come about
 
@@ -106,8 +106,8 @@ Rinzai teachers reply that this is true, and that without a breakthrough it easi
 
 Wanting it is probably what brought you, and there is nothing wrong with that. The question "who am I?" is worth caring about. Rinzai training deliberately makes use of that energy.
 
-But notice what the wanting assumes: that this moment is not it. Linji spent his career attacking that assumption. "What is it that you lack?" he asked. A workable attitude is to practise with full effort, as if it mattered completely, and to leave the results alone. The effort is your business.
+But notice what the wanting assumes: that this moment is not it. Linji spent his career attacking that assumption. "What is it that you lack?" he asked. A workable attitude is to practise with full effort, as if it mattered completely, and to leave the results alone.
 
 If something does happen, tell a teacher and nobody else, and do the washing-up. If nothing happens, the same advice applies.
 
-And remember the measure that the tradition itself finally uses. It does not ask what you experienced. It asks how you treat the person in front of you.
+And remember the measure that the tradition itself finally uses, which is how you treat the person in front of you.

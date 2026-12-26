@@ -38,13 +38,13 @@ Rinzai teachers, following Gaofeng and Hakuin, speak of three requirements.
 - **Great doubt**: not scepticism, but the question becoming so real that you cannot put it down. Hakuin said that at the bottom of great doubt lies great awakening.
 - **Great determination**: carrying on when it is dry, dull or humiliating.
 
-Doubt here is something you feel in the body. You cannot fake it. If a koan leaves you cold, try another.
+Doubt here is something you feel in the body. If a koan leaves you cold, try another.
 
 ## Meeting the teacher
 
 In a monastery, and on intensive retreats called *sesshin*, students go one at a time to the teacher's room for *sanzen*. You bow, state your koan, and present your response. It may last thirty seconds. Then a bell rings, and it is the next person's turn. It can happen several times a day. The meeting is private, and by custom students do not discuss their responses.
 
-Its value is that it is hard to deceive someone who has been through the same thing. It also puts great power in one person's hands, and a trustworthy teacher and community will be open about ethics, money and boundaries.
+Its value is that it is hard to deceive someone who has been through the same thing. It also puts great power in one person's hands, and a trustworthy teacher and community will be open about ethics, money and boundaries. See [How to recognise a good one](/library/starting/#how-to-recognise-a-good-one).
 
 ## The order of training
 

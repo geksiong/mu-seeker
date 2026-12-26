@@ -73,7 +73,7 @@ Some cautions, because this teaching is easily misused.
 
 **Look at who is doing the washing-up.** Housework is praised as spiritual most warmly by people who do not have to do it. In many temples there were servants. In many homes it is still mostly done by women. If cleaning is such good practice, it can be shared.
 
-**Slow is not the point.** Monastery work is often fast. Doing one thing completely has nothing to do with doing it in slow motion, and your colleagues will thank you for knowing the difference.
+**Slow is not the point.** Monastery work is often fast. Doing one thing completely has nothing to do with doing it in slow motion.
 
 **It does not replace sitting.** "My work is my practice" is true for some people who also sit. For most others it means that they have stopped.
 
