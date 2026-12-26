@@ -16,6 +16,7 @@ const articles = await list('library');
       {'about' in group && <p>{group.about}</p>}
       <ul class="list">
         {group.id === 'start' && <li><a href={href('/zen/')}><strong>What is Zen?</strong><span>A short overview: what it is, what it stands on, and why it is still Buddhism.</span></a></li>}
+        {group.id === 'start' && <li><a href={href('/library/short-path/')}><strong>A short path</strong><span>Not sure where to begin? Five articles, and something to do after each.</span></a></li>}
         {articles.filter(a => a.data.group === group.id).map(article => <ArticleItem article={article} />)}
       </ul>
     </section>

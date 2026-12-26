@@ -40,6 +40,9 @@ export const collections = {
     name: z.string(), why: z.string(), days: z.string(), sits: z.array(z.object({ sit: reference('sits'), minutes: z.number() })).min(1),
     everyday: reference('everyday'), read: reference('library'), stuck: z.string()
   }),
+  shelfpath: data('shelfpath', {
+    name: z.string(), read: reference('library'), why: z.string(), sit: reference('sits').optional(), experiment: reference('experiments').optional()
+  }),
   everyday: data('everyday', { name: z.string(), kind: z.enum(moments.map(m => m.id)), text: z.string(), article: reference('library') }),
   lineage: data('lineage', {
     name: z.string(), when: z.string(), lane: z.enum(lanes.map(l => l.id)), kind: z.enum(kinds.map(k => k.id)),

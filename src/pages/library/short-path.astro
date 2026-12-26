@@ -1,0 +1,30 @@
+---
+import Base from '../../layouts/Base.astro';
+import ArticleItem from '../../components/ArticleItem.astro';
+import '../../styles/library.css';
+import '../../styles/sit.css';
+import { entry, list } from '../../lib/content';
+import { href } from '../../lib/site';
+const stops = await Promise.all((await list('shelfpath')).map(async ({ id, data }) => {
+  const sit = data.sit && await entry(data.sit), experiment = data.experiment && await entry(data.experiment);
+  return { ...data, id, read: await entry(data.read), then: sit ? { path: `/sit/${sit.id}/`, name: sit.data.name } : { path: `/inquire/${experiment!.id}/`, name: experiment!.data.name } };
+}));
+---
+<Base title="A short path" description="Five articles, and something to do after each." tab="/library/">
+  <a class="back" href={href('/library/')}>Library</a>
+  <h1>A short path</h1>
+  <p class="lead">There is far more in this library than anyone needs. If you would like to read only a little, read these five, one at a time. Each comes with something to do. That is the more important half.</p>
+  {stops.map(s => (
+    <section class="moment" id={s.id}>
+      <h2>{s.name}</h2>
+      <p>{s.why}</p>
+      <ul class="list"><ArticleItem article={s.read} /></ul>
+      <p><b>Then:</b> <a href={href(s.then.path)}>{s.then.name}</a></p>
+    </section>
+  ))}
+  <section class="moment">
+    <h2>After that</h2>
+    <p>You can stop reading. <a href={href('/sit/month/')}>A first month</a> gives you a gentle order for sitting, and <a href={href('/library/starting/')}>Starting to sit</a> helps when it is not going well.</p>
+    <p>If you find that you would still like to read more, <a href={href('/library/words/')}>Words about no words</a> is about exactly that. The rest of the library will wait. None of it is required.</p>
+  </section>
+</Base>

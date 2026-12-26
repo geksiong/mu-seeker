@@ -8,8 +8,8 @@ import { href } from '../lib/site';
 export async function GET() {
   const doc = (kind: string, title: string, path: string, summary: string, ...texts: string[]): Doc =>
     ({ kind, title, url: href(path), summary, passages: texts.map(text => ({ heading: '', url: href(path), text })) });
-  const [library, koans, sits, experiments, lineage, questions, traditions, verse, teachings, branches, modern, chants, everyday, month] = await Promise.all([
-    list('library'), list('koans'), list('sits'), list('experiments'), list('lineage'), list('questions'), list('traditions'), list('verse'), list('teachings'), list('branches'), list('modern'), list('chants'), list('everyday'), list('month')]);
+  const [library, koans, sits, experiments, lineage, questions, traditions, verse, teachings, branches, modern, chants, everyday, month, shelfpath] = await Promise.all([
+    list('library'), list('koans'), list('sits'), list('experiments'), list('lineage'), list('questions'), list('traditions'), list('verse'), list('teachings'), list('branches'), list('modern'), list('chants'), list('everyday'), list('month'), list('shelfpath')]);
 
   const articles = await Promise.all(library.map(async (a): Promise<Doc> => {
     const url = href(`/library/${a.id}/`), { headings } = await render(a);
@@ -21,6 +21,7 @@ export async function GET() {
   const docs: Doc[] = [
     ...articles,
     doc('Overview', 'What is Zen?', '/zen/', 'A short overview: what it is, what it stands on, and why it is still Buddhism.'),
+    doc('Library', 'A short path', '/library/short-path/', 'Five articles, and something to do after each.', ...shelfpath.map(({ data: s }) => `${s.name}. ${s.why}`)),
     ...verse.map(({ id, data: v }) => doc('What is Zen?', v.line, `/zen/#verse-${id}`, '', v.meaning)),
     ...teachings.map(({ id, data: t }) => doc('What is Zen?', t.name, `/zen/#teaching-${id}`, t.plain, `${t.zen} ${t.today}`)),
     ...branches.map(({ id, data: b }) => doc('What is Zen?', b.name, `/zen/#branch-${id}`, b.what, b.zen)),

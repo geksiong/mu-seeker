@@ -1,0 +1,26 @@
+# A short path through the library. Each stop is one article and one thing to do: a sit or an experiment. The page is src/pages/library/short-path.astro.
+- id: wanting
+  name: What brought you
+  read: looking-for
+  why: Start with your own reason, before anybody else’s ideas about it.
+  sit: count
+- id: hurting
+  name: Why it hurts
+  read: path
+  why: The Buddha’s first teaching, which the rest of Zen assumes that you know. How suffering is put together, and that it can come apart.
+  experiment: arrow
+- id: self
+  name: Who it happens to
+  read: nonself
+  why: The strangest claim in Buddhism, and the one that is easiest to test for yourself. Look first, if you like, and read afterwards.
+  experiment: self
+- id: empty
+  name: Taking it all away
+  read: heart
+  why: One page, chanted every day in Zen temples. It takes the last two stops and lets go of those as well.
+  sit: who
+- id: back
+  name: And back again
+  read: oxherding
+  why: The whole journey in ten pictures. Notice where it ends.
+  sit: walk

@@ -20,7 +20,7 @@ npm run preview    # look at the finished site
 | To change | Look in |
 | --- | --- |
 | An article | `src/content/library/<name>.md` |
-| Koans, sits, chants, everyday practices, the first month, lineage, comparisons and other short text | `src/data/*.yaml` |
+| Koans, sits, chants, everyday practices, the first month, the short path through the library, lineage, comparisons and other short text | `src/data/*.yaml` |
 | The shape that content must have | `src/content.config.ts` |
 | A page | `src/pages/` (the file path is the address) |
 | Parts shared by pages | `src/components/`, `src/layouts/Base.astro` |

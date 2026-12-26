@@ -2,7 +2,7 @@ import { readdirSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
 
 const library = readdirSync('src/content/library').map(f => `/library/${f.replace('.md', '')}/`);
-const pages = ['/', '/begin/', '/zen/', '/trace/', '/compare/', '/journal/', '/search/', '/library/', '/inquire/', '/sit/', ...library,
+const pages = ['/', '/begin/', '/zen/', '/trace/', '/compare/', '/journal/', '/search/', '/library/', '/library/short-path/', '/inquire/', '/sit/', ...library,
   ...['self', 'stream', 'arrow', 'anger', 'tea', 'choose', 'koan'].map(i => `/inquire/${i}/`), ...['count', 'follow', 'who', 'koan', 'butter', 'goodwill', 'just', 'walk', 'timer', 'chant', 'everyday', 'rounds', 'month'].map(i => `/sit/${i}/`)];
 
 test.beforeEach(({ context }) => context.addInitScript(() => localStorage.setItem('seeker.seen', 'true')));
