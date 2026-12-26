@@ -21,6 +21,7 @@ export async function GET() {
   const docs: Doc[] = [
     ...articles,
     doc('Overview', 'What is Zen?', '/zen/', 'A short overview: what it is, what it stands on, and why it is still Buddhism.'),
+    doc('Overview', 'About Seeker', '/about/', 'What Seeker is, how it was written, and what it cannot do.', 'Drafted by Claude, an AI model. The journal stays on this device.'),
     doc('Library', 'A short path', '/library/short-path/', 'Five articles, and something to do after each.', ...shelfpath.map(({ data: s }) => `${s.name}. ${s.why}`)),
     ...verse.map(({ id, data: v }) => doc('What is Zen?', v.line, `/zen/#verse-${id}`, '', v.meaning)),
     ...teachings.map(({ id, data: t }) => doc('What is Zen?', t.name, `/zen/#teaching-${id}`, t.plain, `${t.zen} ${t.today}`)),

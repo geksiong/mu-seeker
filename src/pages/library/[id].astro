@@ -26,5 +26,6 @@ const next = await Promise.all(article.data.next.map(entry));
       <ul class="books">{read.map(r => <li><ReadingLink title={r.title} url={r.url} /><span>{r.note}</span></li>)}</ul>
     </section>
     <section class="after"><h2>Read next</h2><ul class="list">{next.map(article => <ArticleItem article={article} />)}</ul></section>
+    <p class="soft">Drafted by an AI model, and not an authoritative account. <a href={href('/about/')}>How this was written</a></p>
   </article>
 </Base>

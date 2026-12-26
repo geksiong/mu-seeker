@@ -11,7 +11,7 @@ const articles = readdirSync(new URL('../../src/content/library', import.meta.ur
   const [, front, body] = read(`content/library/${file}`).split(/^---$/m);
   return { id: file.replace('.md', ''), body, ...parse(front) };
 });
-const pages = new Set(['/', '/zen/', '/trace/', '/compare/', '/journal/', '/library/', '/library/short-path/', '/inquire/', '/sit/', '/sit/chant/', '/sit/everyday/', '/sit/rounds/', '/sit/month/',
+const pages = new Set(['/', '/about/', '/zen/', '/trace/', '/compare/', '/journal/', '/library/', '/library/short-path/', '/inquire/', '/sit/', '/sit/chant/', '/sit/everyday/', '/sit/rounds/', '/sit/month/',
   ...articles.map(a => `/library/${a.id}/`), ...ids('experiments').map(i => `/inquire/${i}/`), ...ids('sits').map(i => `/sit/${i}/`)]);
 /* Links may also point at a section of an article, by its heading. */
 for (const { id, body } of articles) for (const [, heading] of body.matchAll(/^##+ (.+)$/gm))

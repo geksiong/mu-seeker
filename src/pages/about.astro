@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro';
+import '../styles/sit.css';
+import { list } from '../lib/content';
+import { href } from '../lib/site';
+const articles = (await list('library')).length;
+---
+<Base title="About" description="What Seeker is, how it was written, and what it cannot do.">
+  <a class="back" href={href('/')}>Home</a>
+  <h1>About Seeker</h1>
+  <p class="lead">Seeker is a place to explore Zen by looking, sitting and asking. It has experiments to try, sits with a timer and bells, and a library of {articles} articles.</p>
+  <section class="moment">
+    <h2>Why I made this</h2>
+    <p>I came to Buddhism as a way of understanding my relationship with the world, with this existence. What drew me to Zen was a verse by Huineng, the one that begins <a href={href('/library/platform-text/#3-the-two-verses')}>“Bodhi has no tree”</a>. It spoke to what I was seeking, which was a true understanding of the world.</p>
+    <p>I have read quite a lot since then, and I sit sometimes. I am exploring more than practising. I think I have an intellectual understanding, and I am fairly sure that it is wrong. There is still something I am not seeing, and I am curious about what is at the end of Zen.</p>
+    <p>This app came out of that. Making it helps me to sort out what I have read, to learn new things, and to look again at why I was interested in the first place. I am sharing it in the hope that it is useful to others too. It is a finger pointing at the moon, and not the moon.</p>
+    <p>I am still seeking.</p>
+    <p>G.S. Low</p>
+  </section>
+  <section class="moment">
+    <h2>Who it is for</h2>
+    <p>Anyone who is curious. You do not need to be a Buddhist, or to know anything about Zen. It leans towards the Rinzai school, which works with questions, and tries to be fair to the others.</p>
+    <p>If you are not sure where to begin, take <a href={href('/library/short-path/')}>the short path</a>.</p>
+  </section>
+  <section class="moment">
+    <h2>How it was written</h2>
+    <p>The articles, and most of the other texts here, were drafted by Claude, an AI model made by Anthropic, at my direction. So were the short translations and retellings, wherever a page says that they were made for this app.</p>
+    <p>Claude also did most of the editing, for fairness and to take out claims that went too far. Not every fact has been checked against a source, and the translations have not been checked by a scholar. There will be mistakes, so please do not take anything here as an authoritative account of Zen, or of the other traditions it describes. Every article ends with books or links to go further. If something matters to you, go to them.</p>
+  </section>
+  <section class="moment">
+    <h2>What it is not</h2>
+    <p>It is not a teacher, and it cannot tell you whether you have understood anything. <a href={href('/library/starting/')}>Starting to sit</a> has advice on finding people to practise with.</p>
+    <p>It is not medical or psychological care either. If sitting makes you feel worse, stop, and talk to someone. If a teacher or a group has hurt you, <a href={href('/library/starting/#how-to-recognise-a-bad-one')}>there are people who can help</a>.</p>
+  </section>
+  <section class="moment">
+    <h2>What it keeps</h2>
+    <p>There is no account. What you write in the <a href={href('/journal/')}>journal</a> is stored in this browser, on this device, along with a few settings. None of it is sent anywhere. If you clear the browser’s data, it is gone, so download anything you want to keep.</p>
+  </section>
+</Base>

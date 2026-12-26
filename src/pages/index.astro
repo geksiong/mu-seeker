@@ -21,6 +21,6 @@ import { href } from '../lib/site';
   <ul class="areas">
     {areas.map(a => <li><a href={href(a.path)}><b lang="zh" aria-hidden="true">{a.mark}</b><span><strong>{a.name}</strong><small>{a.about}</small></span></a></li>)}
   </ul>
-  <p class="foot">No streaks, no points, nothing to complete. What you write stays on this device. <a href={href('/begin/')}>See the opening again</a></p>
+  <p class="foot">No streaks, no points, nothing to complete. What you write stays on this device. <a href={href('/begin/')}>See the opening again</a> · <a href={href('/about/')}>About Seeker</a></p>
   <script>import '../scripts/home';</script>
 </Base>
