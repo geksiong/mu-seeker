@@ -63,7 +63,7 @@ It is a lovely story, and it should be handled with care. The verse seems to hav
 
 It is easy to make a garden gnome of him. The poems will not have it. They speak of hunger, of cold, of long nights in the rain with nobody to talk to. He misses dead friends. He is angry with monks who live on gifts and do not practise. Sometimes, hearing of floods and sickness in the villages, he cries, and has nothing to offer.
 
-He did not think that this was a failure of his Zen. He does not explain it at all. When he is lonely he says so, and says what the rain is doing.
+He does not explain it. When he is lonely he says so, and says what the rain is doing.
 
 At about sixty he was too weak for the hut on the mountain and moved lower down, and later he went to live with a family who looked after him. There, when he was nearly seventy, he met Teishin, a nun forty years younger, who loved poetry. They wrote to each other for the rest of his life. When she stays away he complains. When she comes, he asks what more he could want. Whether it was friendship or love, or whether they saw any need to decide, has been discussed ever since.
 
@@ -106,7 +106,7 @@ In the 1950s the American poet Gary Snyder translated some of these poems, and J
 > and still going in deeper:\
 > green mountains.
 
-He was often ashamed of himself, and wrote that down as well. He belongs here because he shows that the road does not mend everybody. He walked it honestly, all the same.
+He was often ashamed of himself, and wrote that down as well. He belongs here because he shows that the road does not mend everybody.
 
 ## Is it Zen, to walk away?
 
@@ -128,4 +128,4 @@ Another answer is that institutions need somebody who has left. A [monastery](/l
 
 Tonight, before you turn on a light, stand at a window. If there is a moon, look at it. If there is not, look at what there is. Then write down one plain sentence about it. Leave out what it means and how it made you feel.
 
-You need not show it to anyone. The best people in this article mostly didn't.
+You need not show it to anyone.

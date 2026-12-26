@@ -29,7 +29,7 @@ It is a ritual by now, and both sides know how it ends. It still asks a real que
 
 ## One mat
 
-In the traditional hall each monk has a single straw mat, about one metre by two, on a raised platform beside all the others. He sits on it, sleeps on it, and in some monasteries eats there too. His belongings go in a small space at the end. That is his home.
+In the traditional hall each monk has a single straw mat, about one metre by two, on a raised platform beside all the others. He sits on it, sleeps on it, and in some monasteries eats there too. His belongings go in a small space at the end.
 
 ## The day
 
@@ -75,7 +75,7 @@ During long sittings a monk walks the hall with a flat stick, and strikes the sh
 
 ## The easy days
 
-It is not all like this. On days of the month with a four or a nine in them, the monks shave each other's heads, clean, and have a bath. Twice a month they are allowed to sleep late. There are festivals, and jokes, and a good deal of feeling for whoever is on the next mat. By custom nobody talks in the bathhouse. After five days of cold water, nobody needs to.
+It is not all like this. On days of the month with a four or a nine in them, the monks shave each other's heads, clean, and have a bath. Twice a month they are allowed to sleep late. There are festivals, and jokes, and a good deal of feeling for whoever is on the next mat. By custom nobody talks in the bathhouse.
 
 ## What is it for?
 
