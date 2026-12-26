@@ -55,7 +55,7 @@ Buddhist readers have long distinguished between two levels of truth. *Conventio
 
 **Taking emptiness as gloom.** If a text seems to be saying that nothing matters, read on. That misreading was known from the start, and the texts argue against it.
 
-**Assuming that Zen does without all this.** Zen describes itself as "not depending on words and letters". Yet the people who said so had usually read a great deal, and Zen monks still study and chant sutras. Not depending on a text is different from not knowing it.
+**Assuming that Zen does without all this.** Zen describes itself as "not depending on words and letters". Yet the people who said so had usually read a great deal, and Zen monks still study and chant sutras. Not depending on a text is different from not knowing it. [Words about no words](/library/words/) looks at the paradox.
 
 ## An order to read in
 
