@@ -32,7 +32,7 @@ In 1900 a sealed cave was opened at Dunhuang, on the old Silk Road. It contained
 
 **The Sixth Ancestor.** Huineng's rise owes much to Shenhui's public campaign against teachers who were, at the time, more famous than Huineng. The poetry contest cannot have happened as described. By most accounts, Shenxiu had left the community years before it would have taken place. See the [Platform Sutra](/library/platform/).
 
-John McRae, a historian who loved the tradition, put it in a law of Zen studies: "It's not true, and therefore it's more important." A story that people had to invent tells you what they needed.
+The historian John McRae put it in a law of Zen studies: "It's not true, and therefore it's more important." A story that people had to invent tells you what they needed.
 
 ## Why a lineage?
 
@@ -44,9 +44,9 @@ Most Tang dynasty encounters were written down generations later, in Song dynast
 
 ## Zen's darker history
 
-Honesty should extend to the modern period. During Japan's wars in the first half of the 20th century, many Zen leaders gave enthusiastic support, and used the language of non-self to encourage soldiers to die, and to kill, without hesitation. (How that could happen is discussed in [No-mind](/library/no-mind/).) Brian Victoria's book *Zen at War* documented this, and led several Japanese Zen institutions to issue public apologies. Scholars still argue over individual cases, including D. T. Suzuki's. In the West, a number of prominent teachers exploited students sexually or financially, sometimes for decades, while their communities kept quiet. The history is also mostly told without its women, who have [an article of their own](/library/women/).
+Honesty should extend to the modern period. During Japan's wars in the first half of the 20th century, many Zen leaders gave enthusiastic support, and used the language of non-self to encourage soldiers to die, and to kill, without hesitation. (How that could happen is discussed in [No-mind](/library/no-mind/).) Brian Victoria's book *Zen at War* documented this, and helped to bring about public apologies from several Japanese Zen institutions. Scholars still argue over individual cases, including D. T. Suzuki's. In the West, a number of prominent teachers exploited students sexually or financially, sometimes for decades, while their communities kept quiet. The history is also mostly told without its women, who have [an article of their own](/library/women/).
 
-The conclusion is not that awakening is a fraud. It is that insight does not automatically make someone good or wise about politics, and that the parts of the path often called old-fashioned, [precepts](/library/precepts/) and accountability, are there for a reason.
+This does not show that awakening is a fraud. It does show that insight does not automatically make someone good or wise about politics, and that the parts of the path often called old-fashioned, [precepts](/library/precepts/) and accountability, are there for a reason.
 
 ## How to hold it
 

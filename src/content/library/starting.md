@@ -46,7 +46,7 @@ Sitting is also only a small part of the day. [Off the cushion](/sit/everyday/) 
 
 ## What usually goes wrong
 
-**My mind will not stop.** It is not supposed to. Most people discover in the first week that their head is much noisier than they believed. The noise was there already. You have begun to hear it, which is progress, although it does not feel like it.
+**My mind will not stop.** It is not supposed to. Many people discover in the first week that their head is much noisier than they believed. The noise was there already. You have begun to hear it, which is progress, although it does not feel like it.
 
 **I fall asleep.** You may simply be tired, in which case go to bed. Otherwise open your eyes wider, straighten your back, or sit at another time of day. Standing up for a minute is fine.
 
@@ -54,9 +54,9 @@ Sitting is also only a small part of the day. [Off the cushion](/sit/everyday/) 
 
 **I am bored.** Boredom is worth looking at closely. What is it, exactly? Where in the body? Often it is a small, steady demand that something else should be happening. That demand is at work in the rest of your life too, and here it has nowhere to hide.
 
-**I feel worse.** When you stop being busy, things that busyness was covering may come up: sadness, anger, an old worry. A little of this is common, and it usually moves if you let it. If it is strong, or it follows you through the day, shorten your sits or stop, and talk to someone. "Pushing through" is bad advice here.
+**I feel worse.** When you stop being busy, things that busyness was covering may come up: sadness, anger, an old worry. A little of this is common, and it often passes if you let it. If it is strong, or it follows you through the day, shorten your sits or stop, and talk to someone. "Pushing through" is bad advice here.
 
-**Something strange happened.** Lights, colours, a feeling of floating or of being very large, faces in the pattern of the floor. The Japanese word is *makyō*, and the tradition is unanimous: they are not signs of progress, and usually not signs of trouble. Do not chase them, and do not fight them. Go back to the breath. If they frighten you, or go on when you are not sitting, stop and get advice.
+**Something strange happened.** Lights, colours, a feeling of floating or of being very large, faces in the pattern of the floor. The Japanese word is *makyō*, and the usual advice is clear: they are not signs of progress, and usually not signs of trouble. Do not chase them, and do not fight them. Go back to the breath. If they frighten you, or go on when you are not sitting, stop and get advice.
 
 **Nothing is happening.** Good. Go on. The wish for something to happen is the next thing to notice.
 

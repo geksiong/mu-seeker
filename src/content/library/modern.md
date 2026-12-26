@@ -48,13 +48,13 @@ None of this can prove or disprove what Zen claims to be about. A scan of someon
 
 **Self-presentation.** We are all asked to maintain a public version of ourselves. Linji's "person of no rank" names what is left when nobody is grading. A profile cannot contain it.
 
-**Loneliness.** The idea that everything arises together is not just philosophy. A separate self is lonely by definition, and it was never as separate as it felt. But do not try to cure loneliness by sitting alone in a room and thinking about interconnection. Go and sit with others.
+**Loneliness.** The idea that everything arises together is not just philosophy. A self that feels cut off easily feels lonely, and it was never as separate as it felt. But do not try to cure loneliness by sitting alone in a room and thinking about interconnection. Go and sit with others.
 
 **The state of the world.** Zen offers no programme. Engaged Buddhists such as Thích Nhất Hạnh have insisted that if practice does not lead to action, it is incomplete. Calm can be a way of not caring. It can also be what allows you to stay involved for forty years.
 
 ## When not to use Zen
 
-If you are in crisis, seriously depressed, or having experiences that others do not share, see a doctor or therapist first. If you are in an abusive situation, the priority is safety, not equanimity. If you are exhausted, sleep. A traditional Zen teacher would say the same, and Hakuin, who ruined his health by ignoring this advice, certainly would.
+If you are in crisis, seriously depressed, or having experiences that others do not share, see a doctor or therapist first. If you are in an abusive situation, the priority is safety, not equanimity. If you are exhausted, sleep. A good Zen teacher should say the same. Hakuin ruined his health by training without such care, and spent years warning others.
 
 ## A reasonable beginning
 

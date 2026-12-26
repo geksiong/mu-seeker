@@ -39,7 +39,7 @@ He belonged to a people called the Sakyas. They seem to have been governed by a 
 
 In one discourse he describes his youth: three houses, for the cold, hot and rainy seasons, fine cloth from Varanasi, a sunshade held over his head, and female musicians for the whole of the rains. Then he says what began to trouble him. People who are certain to grow old are disgusted when they see somebody old. They feel the same about the sick and the dead. *But I am going to be all three*, he thought. When he saw this, he says, the intoxication of being young, healthy and alive left him.
 
-The well-known version turns this into a scene. A prince is kept in a palace by a father who does not want him to see anything sad. He rides out four times, and meets an old man, a sick man, a corpse and a wandering holy man. In the early texts that story is told of a different buddha, from a distant age. It was transferred to this one later. As an account of what happened it is unlikely. As an account of what it is like when you first really notice that people die, it is exact.
+The well-known version turns this into a scene. A prince is kept in a palace by a father who does not want him to see anything sad. He rides out four times, and meets an old man, a sick man, a corpse and a wandering holy man. In the early texts that story is told of a different buddha, from a distant age. It was transferred to this one later. As an account of what happened it is unlikely. As an account of what it is like when you first really notice that people die, it rings true.
 
 ## Leaving home
 
@@ -95,7 +95,7 @@ There were failures as well. Monks quarrelled and ignored him. His cousin Devada
 
 ## The end
 
-The account of his last months is the most moving of the early texts. He is eighty, and compares his body to an old cart held together with straps. Ananda, his attendant, hopes for some final instructions. There is nothing more, says the Buddha. I have not kept anything back in a closed fist. *Be islands to yourselves, be your own refuge, with the teaching as your island and your refuge.*
+The account of his last months is among the most moving of the early texts. He is eighty, and compares his body to an old cart held together with straps. Ananda, his attendant, hopes for some final instructions. There is nothing more, says the Buddha. I have not kept anything back in a closed fist. *Be islands to yourselves, be your own refuge, with the teaching as your island and your refuge.*
 
 He falls violently ill after eating a meal given by a smith named Cunda. In the middle of this he takes care to send word that nobody is to blame Cunda for it, and that the gift was a good one.
 
@@ -105,9 +105,9 @@ Ananda goes off and weeps, leaning on a doorpost. The Buddha sends for him, than
 
 Zen tells the story in its own way. It adds a scene in which he holds up a flower, says nothing, and one disciple smiles. This is a Chinese addition of about the 11th century. See [Story and history](/library/story/).
 
-It also refuses to be overawed. According to legend the newborn Buddha pointed up and down and declared that in heaven and on earth he alone was to be honoured. The Chinese master Yunmen said that if he had been there, he would have beaten the baby to death and fed him to the dogs, for the sake of peace in the world. That is shocking, and meant to be. It is said by a man who bowed to a statue of the Buddha every day. His target is the habit of admiring awakening in someone else, long ago.
+It also refuses to be overawed. According to legend the newborn Buddha pointed up and down and declared that in heaven and on earth he alone was to be honoured. The Chinese master Yunmen said that if he had been there, he would have beaten the baby to death and fed him to the dogs, for the sake of peace in the world. That is shocking, and meant to be. It is said by the abbot of a Buddhist monastery. His target is the habit of admiring awakening in someone else, long ago.
 
-And yet the outline of the life is still the outline of Zen practice. Many Zen monasteries mark the awakening each December with a week of almost continuous sitting, which ends on the morning of the 8th. They are not commemorating an event. They are doing what he did, to see whether it is true.
+And yet the outline of the life is still the outline of Zen practice. Many Zen monasteries mark the awakening each December with a week of almost continuous sitting, which ends on the morning of the 8th. They are commemorating what he did, and also doing it, to see whether it is true.
 
 ## Something to take from it
 

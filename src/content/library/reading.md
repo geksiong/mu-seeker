@@ -20,13 +20,13 @@ read:
     note: A reliable one-volume overview if you want the background first.
 ---
 
-Most people who open a sutra for the first time close it again within ten pages. The openings are long, the audience includes gods and dragons, everything is said three times, and at the crucial moment the text seems to contradict itself. None of this means that you are a poor reader. Sutras were made for a different use from the books we are used to, and it helps to know what that use was.
+Many people who open a sutra for the first time soon close it again. The openings are long, the audience includes gods and dragons, everything is said three times, and at the crucial moment the text seems to contradict itself. None of this means that you are a poor reader. Sutras were made for a different use from the books we are used to, and it helps to know what that use was.
 
 ## What a sutra is
 
 A sutra is a text presented as the teaching of the Buddha, or as approved by him. Nearly all begin with the words "Thus have I heard", which tradition assigns to Ananda, the attendant who remembered everything.
 
-The early discourses were passed on by group recitation for several centuries before being written down. The Mahayana sutras, which Zen draws on most, began to appear around the first century BCE, some four hundred years after the Buddha. Historians do not regard them as records of his actual words. Mahayana Buddhists have answered this in various ways: that the teachings were kept hidden until people were ready, that they were received in meditation, or simply that whatever leads to awakening is the Buddha's word. You can read them well without settling the question.
+The early discourses were passed on by group recitation for several centuries before being written down. The Mahayana sutras, which Zen draws on most, began to appear around the first century BCE, some three or four hundred years after the Buddha. Historians do not regard them as records of his actual words. Mahayana Buddhists have answered this in various ways: that the teachings were kept hidden until people were ready, that they were received in meditation, or simply that whatever leads to awakening is the Buddha's word. You can read them well without settling the question.
 
 ## Why they are written like that
 

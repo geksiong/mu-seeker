@@ -20,7 +20,7 @@ read:
     url: https://en.wikipedia.org/wiki/Zen_in_the_United_States
 ---
 
-In 1893 a Rinzai abbot named Soyen Shaku sat on a platform in Chicago, at a World's Parliament of Religions, while an American read out his speech on cause and effect. His friends had advised him against going to such a barbarous country. The English version had been prepared with the help of a young student, D. T. Suzuki. Between them, these two started most of what follows.
+In 1893 a Rinzai abbot named Soyen Shaku sat on a platform in Chicago, at a World's Parliament of Religions, while an American read out his speech on cause and effect. His friends had advised him against going to such a barbarous country. The English version had been prepared with the help of a young student, D. T. Suzuki. Between them, these two started much of what follows.
 
 ## Books before cushions
 
@@ -62,7 +62,7 @@ Why did it go on for so long? These are some of the reasons that people have sug
 
 - **Imported authority without its limits.** In Japan a teacher has colleagues, a head temple and neighbours. Here he was the only person who knew what Zen was.
 - **A misunderstanding of awakening.** People assumed that an enlightened person cannot do wrong, so if it looked wrong, the fault must be in how they saw it.
-- **The private room.** In [koan training](/library/koans/) you meet the teacher alone and do not discuss it. This has good reasons, and it also gives perfect cover.
+- **The private room.** In [koan training](/library/koans/) you meet the teacher alone and do not discuss it. This has good reasons, and it can also give cover.
 - **Loyalty and hope.** People had given years of their lives.
 - **Neglected precepts.** Newcomers were given meditation at once and [ethics](/library/precepts/) later, or never.
 
@@ -104,6 +104,6 @@ You will probably do several things wrong. So did everybody else. Go at least th
 
 ## What kind of Zen is it?
 
-Some people look for "real" Zen in Japan and are disappointed by the Western kind. Others think that the West has finally freed Zen from its costumes. Both are looking somewhere else again.
+Some people look for "real" Zen in Japan and are disappointed by the Western kind. Others think that the West has finally freed Zen from its costumes.
 
 What came west was not a finished thing. It was a way of sitting, some stories, some promises and a question. It will become whatever is done with them by the people who turn up.

@@ -52,7 +52,7 @@ In 1137, at 43, she joined a summer retreat led by Dahui, the most influential t
 
 She was still a laywoman then, and became a nun only much later. In her late sixties a magistrate ordered her out of retirement to lead an important convent.
 
-Dahui had several women among his students, and seems to have learned from teaching them. Another, the nun Miaodao, was among the first to awaken by the method of the *critical phrase* for which he became famous. See [Working with a koan](/library/koans/).
+Dahui had several women among his students, and seems to have learned from teaching them. Another, the nun Miaodao, is said to have been among the first to awaken by the method of the *critical phrase* for which he became famous. See [Working with a koan](/library/koans/).
 
 ## The old women
 
@@ -70,7 +70,7 @@ Her act is sometimes told as an inspiring example of determination. It should tr
 
 ## Dōgen's sermon
 
-In 1240 [Dōgen](/library/dogen/) gave one of the strongest statements on the subject in any medieval religion. Anyone who has the teaching should be honoured as a teacher, he said, even a girl of seven. He praised Guanxi for bowing to Moshan. He ridiculed the Japanese custom of closing holy places to women: what fault is there in being female, and what merit in being male?
+In 1240 [Dōgen](/library/dogen/) made a statement on the subject that is remarkably strong for its time. Anyone who has the teaching should be honoured as a teacher, he said, even a girl of seven. He praised Guanxi for bowing to Moshan. He ridiculed the Japanese custom of closing holy places to women: what fault is there in being female, and what merit in being male?
 
 Some of his later writings, addressed to monks, seem to give monastic life a higher place and say less about women, and scholars disagree about whether he changed his mind. The Sōtō school that he founded did not live up to the sermon for centuries.
 
@@ -84,6 +84,6 @@ Several Zen communities have added women's names to the lineage that they chant 
 
 ## What it changes
 
-It would be easy to treat this as an appendix to the real history. But the question goes to the centre of Zen. If "no rank" means anything, it must apply here. When people who taught non-duality for a living were faced with a woman who had understood it, many of them saw a woman first. That is a precise demonstration of how deep the habit of [dividing in two](/library/not-two/) goes, and of how little it helps to have the right philosophy.
+It would be easy to treat this as an appendix to the real history. But the question goes to the centre of Zen. If "no rank" means anything, it must apply here. When people who taught non-duality for a living were faced with a woman who had understood it, many of them saw a woman first. That shows how deep the habit of [dividing in two](/library/not-two/) goes, and of how little it helps to have the right philosophy.
 
 Moshan's question is still a good one. What should I turn into?

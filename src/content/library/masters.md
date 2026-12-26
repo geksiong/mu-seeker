@@ -77,7 +77,7 @@ If you are new to koans, start with him.
 
 One day he sighed, "Difficult, difficult. Like spreading sesame seed all over a tree." "Easy, easy," said his wife. "Like putting your feet on the floor when you get out of bed." "Not difficult and not easy," said Lingzhao. "The ancestors' meaning is on the tip of every blade of grass."
 
-They are proof that the tradition did not only happen in monasteries, and in this story the last word goes to the daughter.
+The family shows that the tradition did not place awakening only in monasteries, and in this story the last word goes to the daughter.
 
 ## Shitou's family
 
@@ -117,4 +117,4 @@ Looking back, later generations saw a golden age. It may be fairer to say that i
 
 ## How to use this
 
-Choose one of them and stay in his company, or Lingzhao's, for a month. Read everything you can find that is attributed to that person. The sayings begin to explain each other, and after a while you can guess what they would say about your day.
+Choose one of them and stay in his company, or Lingzhao's, for a month. Read everything you can find that is attributed to that person. The sayings begin to explain each other, and after a while you may begin to guess what they would say about your day.
