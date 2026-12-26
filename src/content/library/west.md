@@ -66,7 +66,7 @@ Why did it go on for so long? These are some of the reasons that people have sug
 - **Loyalty and hope.** People had given years of their lives.
 - **Neglected precepts.** Newcomers were given meditation at once and [ethics](/library/precepts/) later, or never.
 
-People who did speak up were often discouraged. In Los Angeles in 1983 the two film-makers were told, by a nun in tears, that they could wreck the future of Buddhism in the West. What changed as a result is real. Many centres now have ethics codes, outside complaint procedures and shared leadership. But not all of them, so it is reasonable to [ask](/library/starting/).
+People who did speak up were often discouraged. In Los Angeles in 1983 the two film-makers were told, by a nun in tears, that they could wreck the future of Buddhism in the West. What changed as a result is real. Many centres now have ethics codes, outside complaint procedures and shared leadership. But not all of them, so it is reasonable to [ask](/library/starting/#how-to-recognise-a-good-one). If something has already happened to you, there is [somewhere to turn](/library/starting/#how-to-recognise-a-bad-one).
 
 ## What changed on the way
 

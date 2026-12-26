@@ -93,7 +93,7 @@ The other people matter just as much. Monks like to compare it to washing potato
 
 **It is not only for men.** Nuns have their own training halls in Japan, long treated as second-class, and [their story](/library/women/) deserves to be better known. Many centres in the West train women and men together.
 
-**It is not above criticism.** A closed house with a strict order of rank is a place where bullying can be passed off as teaching. Memoirs describe slaps, kicks and hunger along with the beauty. Hardship that everyone shares and has agreed to is one thing. A senior who enjoys it is another, and there is nothing Zen about it.
+**It is not above criticism.** A closed house with a strict order of rank is a place where bullying can be passed off as teaching. Memoirs describe slaps, kicks and hunger along with the beauty. Hardship that everyone shares and has agreed to is one thing. A senior who enjoys it is another, and there is nothing Zen about it. See [How to recognise a bad teacher](/library/starting/#how-to-recognise-a-bad-one).
 
 ## At home
 

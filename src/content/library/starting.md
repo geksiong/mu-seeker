@@ -83,7 +83,7 @@ Most groups offer an introductory session, free or for a small donation. You wil
 
 ## How to recognise a bad one
 
-Zen has had serious scandals, in Japan and in the West, and several involved teachers who were famous and really gifted. Insight did not prevent it. Walk away if you see any of these.
+Zen has had serious scandals, in Asia and in the West, and several involved teachers who were famous and really gifted. Insight did not prevent it. Walk away if you see any of these.
 
 - Sexual or romantic approaches from a teacher to students, however they are explained.
 - Secrecy: "Don't discuss this with the others."
@@ -93,6 +93,10 @@ Zen has had serious scandals, in Japan and in the West, and several involved tea
 - Claims of being enlightened. See [Awakening](/library/awakening/).
 
 Before your first visit, search for the names of the teacher and the group together with words like "misconduct" and "abuse". If something feels wrong, you do not need to win the argument before you leave.
+
+If something has already happened to you, it is not your fault, and you can leave today. You do not need permission or a last interview. Tell someone outside the group whom you trust: a friend, a doctor, a counsellor. If you are in danger or have been assaulted, contact the emergency services, or a sexual assault helpline where you live.
+
+Two places know much more about this than we do. Lion's Roar magazine keeps [a list of support groups and guides](https://www.lionsroar.com/resources-for-confronting-abuse-in-spiritual-communities/). [An Olive Branch](https://www.an-olive-branch.org/) grew out of a Zen centre, and helps communities to respond to misconduct. Both are American, so look for help near you as well.
 
 ## A retreat
 

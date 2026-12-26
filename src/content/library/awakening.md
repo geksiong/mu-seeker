@@ -58,7 +58,7 @@ The trigger is often trivial. Traditional stories mention a pebble striking bamb
 
 **Not a cure.** Your temper, your debts and your childhood are all still there. An awakening does not replace therapy, and does not teach you anything about finance.
 
-**Not proof of goodness.** This is the hardest lesson that Zen has had to learn in modern times. Teachers with acknowledged insight have exploited their students, and in wartime others blessed killing. See [No-mind](/library/no-mind/). Seeing that the self is empty does not by itself remove selfish habits. It may even give them a good excuse.
+**Not proof of goodness.** This is the hardest lesson that Zen has had to learn in modern times. Teachers with acknowledged insight have [exploited their students](/library/west/#what-went-wrong), and in wartime others blessed killing. See [No-mind](/library/no-mind/). Seeing that the self is empty does not by itself remove selfish habits. It may even give them a good excuse.
 
 ## Sudden, then gradual
 
