@@ -87,7 +87,7 @@ The other people matter just as much. Monks like to compare it to washing potato
 
 ## What it is not
 
-**It is not a life sentence.** Most monks in Japan stay for between a few months and a few years. Many are the sons of temple priests, who need the training in order to take over from their fathers. Then they go home, marry and look after a parish. Some are glad when it is over, and do not sit much afterwards.
+**It is not a life sentence.** Most monks in Japan stay for between a few months and a few years. Many are the sons of temple priests, who need the training in order to take over from their fathers. Then they go home, marry and look after a parish. Some are glad when it is over, and do not sit much afterwards. A few, such as [Ryōkan](/library/ryokan/), finish the training and never want a temple at all.
 
 **It is not flourishing.** Numbers have been falling. In 2021 a monk from one Sōtō monastery wrote that only four training halls in the whole school had more than ten people in them.
 

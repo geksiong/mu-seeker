@@ -4,7 +4,7 @@ export interface Doc { kind: string; title: string; url: string; summary: string
 
 /* Other spellings and words, and what this site calls the same thing. Written without accents, spaces or hyphens. */
 export const aliases: Record<string, string> = {
-  joshu: 'zhaozhou', chaochou: 'zhaozhou', eno: 'huineng', linchi: 'linji', baso: 'mazu', matsu: 'mazu', hyakujo: 'baizhang', paichang: 'baizhang',
+  joshu: 'zhaozhou', kanzan: 'hanshan', jittoku: 'shide', shiwu: 'stonehouse', chaochou: 'zhaozhou', eno: 'huineng', linchi: 'linji', baso: 'mazu', matsu: 'mazu', hyakujo: 'baizhang', paichang: 'baizhang',
   obaku: 'huangbo', huangpo: 'huangbo', unmon: 'yunmen', tozan: 'dongshan', nansen: 'nanquan', eka: 'huike', daruma: 'bodhidharma', mumonkan: 'gateless',
   laotzu: 'laozi', laotse: 'laozi', chuangtzu: 'zhuangzi', tao: 'dao taoism', taoteching: 'daodejing', sunyata: 'emptiness', anatta: 'nonself', anatman: 'nonself',
   kannon: 'avalokiteshvara', guanyin: 'avalokiteshvara', kuanyin: 'avalokiteshvara', amida: 'amitabha', nibbana: 'nirvana',
