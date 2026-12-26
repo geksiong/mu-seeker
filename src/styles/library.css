@@ -5,6 +5,40 @@
 .shelf .list {
   margin-top: 14px;
 }
+.shelves {
+  margin-top: 44px;
+  border-top: 1.5px solid var(--ink);
+}
+.shelves .shelf {
+  margin: 0;
+  scroll-margin-top: 20px;
+}
+.shelves summary {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 18px 0;
+}
+.shelves summary::-webkit-details-marker {
+  display: none;
+}
+.shelves h2 {
+  flex: 1;
+  margin: 0;
+}
+.shelves small {
+  color: var(--soft);
+  font-weight: 400;
+  white-space: nowrap;
+}
+.shelves summary::after {
+  content: "+";
+  font-size: 22px;
+  line-height: 1;
+}
+.shelves [open]>summary::after {
+  content: "\2212";
+}
 .read>p,
 .read>ul,
 .read>ol {

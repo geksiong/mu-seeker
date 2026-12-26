@@ -55,3 +55,24 @@ test('taking everything out of Zen leaves nothing', async ({ page }) => {
   for (const part of await page.locator('[data-part]').all()) await part.click();
   await expect(page.locator('[data-remains]')).toContainText('Nothing left.');
 });
+
+test('shelves are folded, and the way back from an article opens its own', async ({ page }) => {
+  await seen(page);
+  await page.goto('/library/');
+  const poet = page.getByRole('link', { name: /Ryōkan and the hermit poets/ });
+  await expect(poet).toBeHidden();
+  await page.getByText('Zen and beauty').click();
+  await poet.click();
+  await page.getByRole('link', { name: 'Library' }).first().click();
+  await expect(page).toHaveURL('/library/#arts');
+  await expect(poet).toBeVisible();
+  await expect(page.locator('#arts summary')).toBeInViewport();
+  await expect(page.locator('details.shelf[open]')).toHaveCount(1);
+});
+
+test('the home page leads to the short path', async ({ page }) => {
+  await seen(page);
+  await page.goto('/');
+  await page.getByRole('link', { name: 'A short path' }).click();
+  await expect(page).toHaveURL('/library/short-path/');
+});

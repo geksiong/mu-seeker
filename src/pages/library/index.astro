@@ -6,19 +6,30 @@ import '../../styles/library.css';
 import { list } from '../../lib/content';
 import { href } from '../../lib/site';
 import { groups } from '../../lib/vocabulary';
-const articles = await list('library');
+const articles = await list('library'), [start, ...shelves] = groups;
+const on = (id: string) => articles.filter(a => a.data.group === id);
 ---
 <Base title="Library" tab="/library/">
   <header class="top"><h1>Library</h1><p>Longer articles for when a few lines are not enough. Each ends with books and free translations, so you can carry on without this app.</p></header>
   <SearchBox />
-  {groups.map(group => (
-    <section class="shelf"><h2>{group.name}</h2>
-      {'about' in group && <p>{group.about}</p>}
-      <ul class="list">
-        {group.id === 'start' && <li><a href={href('/zen/')}><strong>What is Zen?</strong><span>A short overview: what it is, what it stands on, and why it is still Buddhism.</span></a></li>}
-        {group.id === 'start' && <li><a href={href('/library/short-path/')}><strong>A short path</strong><span>Not sure where to begin? Five articles, and something to do after each.</span></a></li>}
-        {articles.filter(a => a.data.group === group.id).map(article => <ArticleItem article={article} />)}
-      </ul>
-    </section>
-  ))}
+  <section class="shelf" id={start.id}><h2>{start.name}</h2>
+    <ul class="list">
+      <li><a href={href('/zen/')}><strong>What is Zen?</strong><span>A short overview: what it is, what it stands on, and why it is still Buddhism.</span></a></li>
+      <li><a href={href('/library/short-path/')}><strong>A short path</strong><span>Not sure where to begin? Five articles, and something to do after each.</span></a></li>
+      {on(start.id).map(article => <ArticleItem article={article} />)}
+    </ul>
+  </section>
+  <div class="shelves">
+    {shelves.map(group => (
+      <details class="shelf" id={group.id}><summary><h2>{group.name}</h2><small>{on(group.id).length} articles</small></summary>
+        {'about' in group && <p>{group.about}</p>}
+        <ul class="list">{on(group.id).map(article => <ArticleItem article={article} />)}</ul>
+      </details>
+    ))}
+  </div>
+  <script>
+    /* the way back from an article opens the shelf it stands on */
+    const shelf = document.getElementById(location.hash.slice(1));
+    if (shelf instanceof HTMLDetailsElement) { shelf.open = true; shelf.scrollIntoView(); }
+  </script>
 </Base>
