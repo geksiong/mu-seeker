@@ -18,7 +18,7 @@ read:
     url: https://en.wikipedia.org/wiki/Death_poem
 ---
 
-In many Zen temples the day is marked by striking a thick wooden board with a mallet. Something like this is often written on it: *Birth and death are the great matter. All things pass swiftly away. Wake up, each of you. Do not waste your life.* The board is slowly worn hollow by the blows, which makes the point again.
+In many Zen temples the day is marked by striking a thick wooden board with a mallet. Something like this is often written on it: *Birth and death are the great matter. All things pass swiftly away. Wake up, each of you. Do not waste your life.* The board is slowly worn hollow by the blows.
 
 Zen calls death "the great matter" because it is the place where philosophy stops being optional. If you are grieving, or have recently had bad news, take this article slowly, or leave it for another day.
 
@@ -28,7 +28,7 @@ Impermanence is among the first teachings of the Buddha, and nobody disagrees wi
 
 The best-known story concerns a young mother, Kisa Gotami, whose child had died. She carried the body from door to door asking for medicine. The Buddha told her to bring him some mustard seed from a house where nobody had died. Every house had mustard seed. No house was without its dead. By evening she had understood. She buried her child, came back, and became a nun.
 
-It is important what the Buddha did not do. He did not tell her that death is an illusion, or that her son was in a better place, or that she should not be so attached. He sent her to talk to the neighbours. What she found was not an argument. It was that she had company.
+It is important what the Buddha did not do. He did not tell her that death is an illusion, or that her son was in a better place, or that she should not be so attached. He sent her to talk to the neighbours. What she found was that she had company.
 
 ## Zen's question
 
@@ -88,7 +88,7 @@ You could compare the three. The first is serene, the second is brisk, and in th
 
 Zen literature is full of masters who announce the date, bathe, sit up straight and stop breathing. Some of it is probably true. Much is the convention of a certain kind of biography, and it can do harm. It suggests that dying badly, in pain or confusion or fear, shows that a person's practice had failed.
 
-There are other stories. Yantou, one of the great teachers of the 9th century, was stabbed by bandits and gave a scream that could be heard for miles. As a young man [Hakuin](/library/hakuin/) was so disappointed by this that he nearly gave up Zen. After his first awakening he exclaimed that Yantou was alive and well. A scream can be a complete scream. It is also told of the painter-monk Sengai that when his students waited for his last profound words, he said, "I don't want to die." They pressed him for something better. He said, "I *really* don't want to die."
+There are other stories. Yantou, one of the great teachers of the 9th century, was stabbed by bandits and gave a scream that could be heard for miles. As a young man [Hakuin](/library/hakuin/) was so disappointed by this that he nearly gave up Zen. After his first awakening he exclaimed that Yantou was alive and well. It is also told of the painter-monk Sengai that when his students waited for his last profound words, he said, "I don't want to die." They pressed him for something better. He said, "I *really* don't want to die."
 
 Nobody has to die like a Zen master. Including, it seems, Zen masters.
 

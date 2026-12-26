@@ -59,7 +59,7 @@ There are three answers to it.
 - **Different levels.** Buddhism speaks of two truths. Ultimately no person or act has a fixed, separate nature. Conventionally, actions have results and people get hurt. The second is not cancelled by the first. Zen students take precepts, and are expected to keep them.
 - **It works the other way.** If the gap between you and me is not final, your pain is not simply someone else's business. The hand pulls the thorn out of the foot without a debate about whose foot it is. In Mahayana Buddhism, compassion is what non-duality looks like in action.
 
-When Huineng says, "Without thinking of good, without thinking of evil, what is your original face?", he is not giving a lesson in ethics. He is asking someone to look at what is here before the sorting begins. When that has been seen, there is still the washing-up, and there are still promises to keep.
+When Huineng says, "Without thinking of good, without thinking of evil, what is your original face?", he is not giving a lesson in ethics. He is asking someone to look at what is here before the sorting begins.
 
 ## In ordinary life
 
@@ -73,6 +73,6 @@ When Huineng says, "Without thinking of good, without thinking of evil, what is 
 
 There is a catch. "Dual" and "non-dual" are also a pair. If you now disapprove of dualistic thinking and try to have the other kind, you have built one more fence.
 
-In the Vimalakirti Sutra thirty-one bodhisattvas each explain non-duality, and explain it well. Manjushri says that explanations themselves still divide. Then Vimalakirti is asked, and says nothing. He is not being mysterious. He declines to add another half.
+In the Vimalakirti Sutra thirty-one bodhisattvas each explain non-duality, and explain it well. Manjushri says that explanations themselves still divide. Then Vimalakirti is asked, and says nothing. He declines to add another half.
 
 An article cannot do that. But you can put it down, and listen to whatever sound comes next, before you decide what it is.

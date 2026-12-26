@@ -25,7 +25,7 @@ When someone tells you a glass is empty, the natural question is: empty of what?
 
 Take a chair. It depends on its parts, and no single part is the chair. It depends on causes: trees, a carpenter, a design. It depends on being used and thought of as a chair, since to a termite it is lunch. Remove all these and nothing is left over that was "the chair itself". Yet you can sit on it.
 
-So two statements are true together. There is a chair, and there is no chair apart from its conditions. Emptiness is the second. It does not cancel the first. It explains it.
+So two statements are true together. There is a chair, and there is no chair apart from its conditions. Emptiness is the second. It does not cancel the first.
 
 ## Nagarjuna's argument
 
@@ -51,7 +51,7 @@ Bodhidharma's "Vast emptiness, nothing holy" has the same logic. If holiness wer
 
 ## Why it has to do with compassion
 
-In Mahayana Buddhism, emptiness and compassion are said to be the two wings of a bird. The link is direct. Much harshness, toward ourselves as well, depends on believing in fixed characters: he *is* selfish, I *am* a failure. If the person in front of you is made of conditions, then so is their behaviour, and conditions can change. You may still need to stop them. But you will be dealing with someone, not with something.
+In Mahayana Buddhism, emptiness and compassion are said to be the two wings of a bird. The link is direct. Much harshness, toward ourselves as well, depends on believing in fixed characters: he *is* selfish, I *am* a failure. If the person in front of you is made of conditions, then so is their behaviour, and conditions can change. You may still need to stop them.
 
 ## Seeing it
 

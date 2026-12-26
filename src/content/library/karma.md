@@ -61,7 +61,7 @@ Baizhang said, "Such a person does not *obscure* cause and effect."
 
 At these words the old man woke up. "I am free of the fox's body," he said, "and have left it on the far side of the mountain. Please bury it as you would a monk." Baizhang led his puzzled community round the mountain, poked a dead fox out from under a rock with his staff, and gave it a proper cremation.
 
-The first answer says that awakening is an exemption. It is what we would all like to hear: at a certain point you are above the consequences. The second says that awakening means seeing the consequences clearly, and not pretending. An awakened person who drives too fast still crashes. The story puts its finger on the exact mistake that Zen teachers have been most tempted to make.
+The first answer says that awakening is an exemption. It is what we would all like to hear: at a certain point you are above the consequences. The second says that awakening means seeing the consequences clearly, and not pretending. An awakened person who drives too fast still crashes. The story puts its finger on a mistake that Zen teachers have often been tempted to make.
 
 Having made this point, the Zen tradition immediately complicates it. Wumen's comment on the case suggests that the fox may have had five hundred quite enjoyable lives, and that if you think that one answer is right and the other wrong, you have missed something. Generations of teachers read it in this way, as a lesson in going beyond "falls" and "does not fall". Late in his life [Dōgen](/library/dogen/) lost patience with this. The first answer, he insisted, is simply wrong, because it denies cause and effect, and a Buddhism that does so is not Buddhism.
 
@@ -76,7 +76,7 @@ Different ones say different things.
 
 ## Do you have to believe it?
 
-No. No Zen centre will ask you to sign anything.
+No, and a good Zen centre will not insist on it.
 
 The Buddha once spoke with people called the Kalamas, who had heard many teachers contradict one another. He did not tell them to have faith. He told them to look at what leads to harm and what leads to welfare, and to act on that. A person who lives with a mind free from hostility, he said, has four assurances. If there is another world where actions bear fruit, they will be well placed. If there is not, they are happy here and now, in this life. The other two assurances apply the same reasoning to whether evil comes back to those who do it.
 
@@ -88,7 +88,7 @@ It is worth admitting that something is lost if the idea is dropped too quickly.
 
 If present suffering is the result of past wrongdoing, then the poor, the disabled and the oppressed have earned it. This conclusion does not follow from the early teachings, but it has been drawn often, and by people with power.
 
-In Japan it was preached to the families of outcaste communities, and to women, who were told that their bodies were the result of bad karma. Some Zen temples marked the names of outcaste families in their funeral registers. In 1979 the head of the Sōtō school's administration told an international conference that there was no such discrimination in Japan. After strong protests he retracted it, and the school began a long and public examination of its own teaching and records. Some of its scholars concluded that karma had been taught in a way that Buddhism ought to be ashamed of.
+In Japan it was preached to the families of outcaste communities, and to women, who were told that their bodies were the result of bad karma. Some Zen temples marked the names of outcaste families in their funeral registers. In 1979 the head of the Sōtō school's administration told an international conference that there was no such discrimination in Japan. After strong protests he retracted it, and the school began a long and public examination of its own teaching and records. Some of its own scholars were among the sharpest critics.
 
 There is a simple safeguard. Karma is a teaching about your own next action. As soon as you use it to explain somebody else's misfortune, you are using it wrongly.
 

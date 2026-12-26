@@ -47,7 +47,7 @@ It sounds like a job for a saviour, and that is not what is meant. To be *free*,
 
 But why should it be everyone? Why not get free yourself, and wish the others luck?
 
-Because of what you would be getting free from. If the hard line between me and the rest is part of the mistake, as the teaching of [non-self](/library/nonself/) says, then a private awakening keeps the mistake going. It would still have an owner. Seen in this way the vow is not a noble extra, added on top of insight. It is what insight looks like from outside.
+Because of what you would be getting free from. If the hard line between me and the rest is part of the mistake, as the teaching of [non-self](/library/nonself/) says, then a private awakening keeps the mistake going. It would still have an owner. Seen in this way the vow is not a noble extra, added on top of insight. It is what insight ought to look like from outside.
 
 Shantideva has a homely argument for this. The pain in the foot is not the hand's pain. Why then does the hand look after the foot? It does not stop to ask whose pain it is, or whether the foot deserves it.
 
@@ -119,10 +119,10 @@ The first version could still be about someone who *has* many hands. In the seco
 
 People who take the vow seriously sometimes break under it. They cannot say no, they become exhausted, and they are secretly angry with those they help. This is not the bodhisattva path. It is the old self with a new and larger job.
 
-Three things protect you. You are one of the beings you have vowed to free, and you are not last in the queue. Compassion is not the same as agreeing. Sometimes it says no, or calls the police. And the work does not rest on you alone. If the teaching is right, there is no you alone.
+Three things protect you. You are one of the beings you have vowed to free, and you are not last in the queue. Compassion is not the same as agreeing. Sometimes it says no, or calls the police. And the work does not rest on you alone.
 
 ## Something to do
 
 Once a day, do one useful thing that nobody will find out about. Pick up some litter, or fix something that is not yours. Do not mention it to anyone.
 
-You will notice how much you would like to mention it. This is the practice.
+You will notice how much you would like to mention it.

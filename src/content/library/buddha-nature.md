@@ -52,7 +52,7 @@ In a longer version the conversation goes on. "All beings have buddha-nature. Wh
 
 So the koan is neither nonsense nor a denial of the doctrine. It takes a teaching that has become a comfortable belief and makes it a question again.
 
-What no explanation can give you is Mu itself. That sentence is not a tease. An explanation of swimming can be accurate and complete, and you will still be dry. If you want to go further, the next step is [practice](/library/koans/), not more analysis.
+What no explanation can give you is Mu itself. An explanation of swimming can be accurate and complete, and you will still be dry. If you want to go further, the next step is [practice](/library/koans/), not more analysis.
 
 ## Already, and not yet
 

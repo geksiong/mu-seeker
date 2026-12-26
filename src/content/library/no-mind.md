@@ -49,7 +49,7 @@ By "all the minds" he means the calculating mind, the comparing mind, the mind t
 
 > When buddhas and bodhisattvas and gods walk over it, the sand is not pleased. When cattle, sheep, insects and ants tread on it, the sand is not angry. It does not long for jewels and perfume. It does not hate dung and filth. This mind is the mind of no-mind.
 
-This can sound cold, as if we were being told to become sand. But look at what the sand does. It carries everyone. It does not make its support depend on who they are or how they treat it. Huangbo is describing something steady, not something numb.
+This can sound cold, as if we were being told to become sand. But look at what the sand does. It carries everyone. It does not make its support depend on who they are or how they treat it.
 
 He also sees the trap:
 
@@ -65,7 +65,7 @@ Where, he asks, should you put your mind in a fight? If you put it on your oppon
 
 His best image is Kannon, the bodhisattva of compassion, who is shown with a thousand arms. If her mind stopped at the one hand that holds a bow, the other nine hundred and ninety-nine would be useless. Because it does not stop anywhere, all of them work. In the same way, if you stare at one red leaf you do not see the tree.
 
-He calls the mind that stops "the mind with something in it", and notes that it cannot even listen properly. You may be looking straight at someone who is talking to you and hear nothing, because your mind has stopped on a thought of its own. Most of us have done this today. Like Huangbo, he warns that thinking about getting rid of the thought is one more thought. Leave it alone, and it goes.
+He calls the mind that stops "the mind with something in it", and notes that it cannot even listen properly. You may be looking straight at someone who is talking to you and hear nothing, because your mind has stopped on a thought of its own. Like Huangbo, he warns that thinking about getting rid of the thought is one more thought. Leave it alone, and it goes.
 
 "Immovable wisdom", the letter's title, sounds like the opposite of all this. His point is that a mind that never gets caught is never pushed off balance. A spinning top is a fair comparison: it stands still because it keeps moving.
 
@@ -89,7 +89,7 @@ Takuan's letter already contains the problem. He tells the swordsman that both t
 
 In the 20th century it stopped being a matter of theory. During Japan's wars, Zen teachers used this language to encourage soldiers. In 1939 the Zen master Harada Sogaku wrote that if you are ordered to march, you march, "tramp, tramp", and if you are ordered to shoot, "bang, bang", and he called this the manifestation of the highest wisdom. Brian Victoria's book *Zen at War* collected many such statements. It is disputed in places, especially on D. T. Suzuki, whose defenders say that he has been misrepresented. But the general picture was accepted widely enough for several Zen institutions to apologise.
 
-What went wrong? A mind that does not hesitate is a capacity, like strength. It does not tell you what to do with it. Buddhism never offered it on its own. The first precept is not to kill, and it comes before advanced instruction, not after. Compassion is not an ornament on top of no-mind either. Look again at Takuan's own image. The thousand arms belong to the bodhisattva who hears the cries of the world, and the reason her mind must not stop is that so many people need help.
+What went wrong? A mind that does not hesitate is a capacity, like strength. It does not tell you what to do with it. Buddhism never offered it on its own. The first precept is not to kill, and it comes before advanced instruction, not after. Look again at Takuan's own image. The thousand arms belong to the bodhisattva who hears the cries of the world, and the reason her mind must not stop is that so many people need help.
 
 A practical test follows. If "no-mind" makes someone more careful with others, it is probably what these teachers meant. If it makes them harder to question, it is something else.
 
