@@ -139,4 +139,4 @@ It is also worth knowing that the poetic philosopher and the strict abbot were t
 
 ## Where to begin
 
-Read *Genjōkōan* slowly, a paragraph a day. Then read the *Instructions for the Cook*, which is warmer and full of stories, and the *Zuimonki*, informal talks written down by his closest student Ejō. Leave *Uji* until you have had some practice in being puzzled. And do not only read him. He would say that ten minutes on the cushion is a better commentary than any of these pages.
+Read *Genjōkōan* slowly, a paragraph a day. Then read the *Instructions for the Cook*, which is warmer and full of stories, and the *Zuimonki*, informal talks written down by his closest student Ejō. Leave *Uji* until you have had some practice in being puzzled. And do not only read him. Sit as well.

@@ -51,7 +51,7 @@ Zen texts were written for people who already knew basic Buddhism. When Linji te
 
 ## What they are
 
-There are thousands of these discourses. They fill four large collections, arranged not by subject but by form: the long ones, the middle-length ones, the ones grouped by topic, and the ones grouped by number. A fifth collection holds shorter works, many of them in verse.
+There are thousands of these discourses. They fill four large collections: the long ones, the middle-length ones, the ones grouped by topic, and the ones grouped by number. A fifth collection holds shorter works, many of them in verse.
 
 They were composed to be memorised, which is why they repeat themselves so much. Groups of monks recited them together for some centuries before they were written down, by tradition in Sri Lanka in the 1st century BCE.
 
@@ -94,7 +94,7 @@ Bahiya, a wandering holy man, travels day and night to find the Buddha, and catc
 
 Bahiya was freed on the spot. Shortly afterwards he was killed by a cow. He had been right about the time.
 
-If someone told you that this came from a Tang dynasty Zen record, you would believe it. The method is the same as in [Who is hearing?](/sit/who/). There is a sound. Everything after that, including the one who hears it, has been added.
+It could almost have come from a Tang dynasty Zen record. The method is the same as in [Who is hearing?](/sit/who/). There is a sound. Everything after that, including the one who hears it, has been added.
 
 ## The foundations of mindfulness
 
@@ -106,7 +106,7 @@ A companion discourse is devoted to the breath alone. It gives sixteen steps. Th
 
 Sona had been brought up in luxury, and as a monk he walked up and down in meditation until his feet bled. He was thinking of giving up. The Buddha came to see him and asked whether he used to play the lute. Yes. When the strings were too tight, was it in tune? No. And when they were too loose? No. In the same way, says the Buddha, too much energy leads to restlessness, and too little to laziness. Find the pitch.
 
-It is the most useful single piece of advice about meditation ever given, and it needs to be applied again every day.
+It is about as useful as advice on meditation gets, and it needs to be applied again every day.
 
 ## As a mother protects her child
 
@@ -116,7 +116,7 @@ The sit called [Goodwill](/sit/goodwill/) is one way to practise it.
 
 Another discourse takes this as far as it will go. Even if bandits were sawing you limb from limb with a two-handled saw, anyone who let hatred fill their mind would not be following my teaching. It is meant to be too much. If this is the standard, says the Buddha, is there any rude remark that you could not put up with? He is not telling anyone to stay with a person who hurts them. He is talking about what we do to ourselves by hating.
 
-Later this grew into the [bodhisattva path](/library/bodhisattva/).
+The [bodhisattva path](/library/bodhisattva/) later built on teachings like these.
 
 ## The snake and the raft
 

@@ -45,7 +45,7 @@ This is the *Avatamsaka*, or Huayan, one of the longest sutras of all. It claims
 
 **Four ways of seeing.** The Huayan teachers described events; principle, or emptiness; the free interplay of principle and event; and the free interplay of every event with every other. The last goes beyond "all is one". The rock is not absorbed into a unity. It is completely a rock, and everything else is involved in it. The scheme influenced Dongshan's Five Ranks, which Hakuin placed near the end of [koan training](/library/koans/).
 
-**The pilgrim.** The final book follows a youth, Sudhana, who visits some fifty teachers. They include monks, but also a perfumer, a sailor, a king, a courtesan and children. No one of them has the whole truth, and each sends him on to the next. It is a very good picture of a learning life.
+**The pilgrim.** The final book follows a youth, Sudhana, who visits some fifty teachers. They include monks, but also a perfumer, a sailor, a king, a courtesan and children. No one of them has the whole truth, and each sends him on to the next.
 
 ## In your own terms
 

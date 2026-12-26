@@ -44,7 +44,7 @@ Awakening is described as a "turning around at the basis": the whole structure, 
 
 ## 4. Known for oneself
 
-Another refrain is that this truth is realised inwardly, each person for themselves, and does not depend on another. The sutra distinguishes the *teaching*, which uses words and adapts to its listeners, from the *realisation* itself. It uses the image of the finger and the moon: fools look at the fingertip and miss the moon. In one striking passage the Buddha says that from the night of his awakening to the night of his passing he did not speak one word. Zen's motto of "not depending on words and letters" has its scriptural basis here. There is an irony in finding it in such a wordy book, and the sutra seems aware of it.
+Another refrain is that this truth is realised inwardly, each person for themselves, and does not depend on another. The sutra distinguishes the *teaching*, which uses words and adapts to its listeners, from the *realisation* itself. It uses the image of the finger and the moon: fools look at the fingertip and miss the moon. In one striking passage the Buddha says that from the night of his awakening to the night of his passing he did not speak one word. Zen's motto of "not depending on words and letters" has its scriptural basis here. There is an irony in finding it in such a wordy book.
 
 ## 5. The womb of the buddhas
 

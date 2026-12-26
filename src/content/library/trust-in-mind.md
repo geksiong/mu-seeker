@@ -164,4 +164,4 @@ The monk is logically right. But notice what Zhaozhou has seen. Clarity itself c
 
 The experiment [Picking and choosing](/inquire/choose/) is a quick way to see the habit at work. After that, try it in daily life.
 
-Take the first four lines only. For one day, notice each time you silently say "good" or "bad" to something: the weather, a message, your own face in the mirror. Do not try to stop. Just hear it happen. Most people are surprised by how often it does, and by how much quieter it becomes when it is heard.
+Take the first four lines only. For one day, notice each time you silently say "good" or "bad" to something: the weather, a message, your own face in the mirror. Do not try to stop. Just hear it happen. You may be surprised by how often it does.

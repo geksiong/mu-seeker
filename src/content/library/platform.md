@@ -60,4 +60,4 @@ None of this makes it worthless. It does mean that you should read it as what an
 
 ## Why it still matters
 
-Its hero cannot read, comes from a despised region, and is called a barbarian to his face. His answer is that people come from north and south, but buddha-nature has no north or south. The whole tradition rests on taking that literally.
+Its hero cannot read, comes from a despised region, and is called a barbarian to his face. His answer is that people come from north and south, but buddha-nature has no north or south. A good part of the tradition rests on taking that literally.

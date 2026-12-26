@@ -97,7 +97,7 @@ Linji offered a scheme that later Rinzai teachers studied closely. Sometimes he 
 
 The standard edition was printed in 1120, about 250 years after his death. An earlier version of the material was included in a collection completed in the 1030s. The people who compiled it belonged to a school that had become powerful, and that wanted a founder of heroic size. Scholars such as Albert Welter have shown how the portrait was developed. We are hearing Linji through his grandchildren's grandchildren.
 
-A caution about the method too. Shouts and blows made sense in a setting where people had chosen to be there, knew the code, and trusted the teacher. Taken out of it, "crazy wisdom" has often been an excuse for bullying. Roughness is not evidence of depth.
+A caution about the method too. Shouts and blows made sense in a setting where people had chosen to be there, knew the code, and trusted the teacher. Taken out of it, "crazy wisdom" has often been an excuse for [bullying](/library/starting/#how-to-recognise-a-bad-one). Roughness is not evidence of depth.
 
 ## Something to do with it
 
