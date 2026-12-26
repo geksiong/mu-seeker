@@ -14,7 +14,7 @@ const pairs = questions.flatMap(question => traditions.map(tradition => {
 }));
 ---
 <Base title="Compare" tab="/compare/" interactive>
-  <header class="top"><h1>Compare</h1><p>Five questions people have always asked. Put Zen beside another tradition and look at both the overlap and the gap.</p></header>
+  <header class="top"><h1>Compare</h1><p>Six questions people have always asked. Put Zen beside another tradition and look at both the overlap and the gap.</p></header>
   <div class="field">
     <Choice name="question" label="Question" options={questions.map(q => [q.id, q.data.name])} />
     <Choice name="tradition" label="Beside Zen" options={traditions.map(t => [t.id, t.data.name])} look="chips scroll quiet" />

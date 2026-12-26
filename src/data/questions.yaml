@@ -1,4 +1,37 @@
 # Comparison questions. "answers" needs one entry for every tradition.
+- id: seeking
+  name: Seeking
+  ask: What am I looking for?
+  zen: An end to the suffering that we make ourselves, and to do it for everyone’s sake. But then Zen asks what you think is missing. If it is your own nature, it was never somewhere else. You still have to look.
+  answers:
+    tao:
+      view: To be in accord with the Dao. In learning you gain something every day, says the Daodejing. In following the Dao you lose something every day.
+      meets: Both work by letting go, and both smile at people who try too hard.
+      parts: For the Taoist, death is one more change to go along with. Zen makes a burning question of it, and asks who it is that is born and dies. It also vows to free everyone, which the Taoist sage does not.
+    advaita:
+      view: Liberation, which is to know the Self that you have always been. Ten men cross a river, and each counts only nine. Each has forgotten to count himself.
+      meets: The seeker is what is sought. Zen’s boy looks for an ox that was never lost.
+      parts: In Advaita the search ends in finding the Self. In Zen it ends in finding no such thing, and going back to the market.
+    stoic:
+      view: "A good life, which means a good character: living in agreement with nature and reason, whatever happens."
+      meets: Both stop looking for happiness in things that can be taken away.
+      parts: The Stoic has a clear goal and works towards it. Zen comes to suspect the idea of a goal, and the one who wants to reach it.
+    christ:
+      view: God. Our heart is restless, says Augustine, until it rests in you.
+      meets: Eckhart warned against loving God as you love a cow, for the milk and the cheese. Zen too is wary of practising for profit.
+      parts: The Christian looks for someone, and trusts that this someone was looking first. In Zen nobody is waiting at the end.
+    sufi:
+      view: The Beloved. A prayer credited to Rabia asks for God alone, not out of hope for paradise or fear of hell.
+      meets: The wish for a reward has to go, even a holy one.
+      parts: The Sufi’s longing is for God, and is itself precious. Zen uses the longing, and then asks who is longing.
+    exist:
+      view: A meaning that the world does not supply. You will have to make one, or live well without.
+      meets: Neither will hand you a ready-made answer.
+      parts: The existentialist answers the lack by choosing and creating. Zen looks into the feeling of lack.
+    psych:
+      view: Usually relief, connection, or a life that feels worth living. We are often poor judges of what will bring them.
+      meets: Both notice that getting what you wanted satisfies for a shorter time than you expected.
+      parts: Psychology helps you to find and reach goals of your own. Zen asks you to look at the wanting as well.
 - id: self
   name: Self
   ask: What am I?
