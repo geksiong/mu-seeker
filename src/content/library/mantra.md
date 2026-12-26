@@ -67,7 +67,7 @@ Every day. A normal morning service in a Japanese Zen temple includes the Heart 
 - **The Shurangama mantra**, which is very long and is chanted in Zen temples from China to Vietnam, traditionally as a protection for those who meditate.
 - **The Ten-Line Life-Prolonging Kannon Sutra**, *Enmei Jukku Kannon Gyō*. It is not a dharani, but it is used like one. [Hakuin](/library/hakuin/) recommended it to everyone and collected stories of its miraculous effects.
 
-A recent study of Rinzai practice makes a point that surprises most Western readers. Services with sutras and dharanis, daily and monthly, take up *more* of the monks' time than any other activity, zazen included.
+A [study of Rinzai chanting](https://nirc.nanzan-u.ac.jp/journal/6/article/1495/pdf/download) by Erez Joskovich makes a point that may surprise Western readers. Services with sutras and dharanis, daily and monthly, take up *more* of the monks' time than any other activity, zazen included.
 
 ## How Zen explains it
 

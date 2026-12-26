@@ -21,7 +21,7 @@ read:
     note: The historical study of the quarrel between Dahui and the Caodong school that is described below.
 ---
 
-People new to Zen are often told that there are two kinds. In Rinzai they give you a riddle and shout at you. In Sōtō they face you to a wall and tell you that you are already enlightened. Both sides have been known to say this about each other. The truth is more friendly, and more interesting.
+People new to Zen are often told that there are two kinds. In Rinzai they give you a riddle and shout at you. In Sōtō they face you to a wall and tell you that you are already enlightened. Both sides have been known to say this about each other.
 
 ## Five houses
 

@@ -71,7 +71,7 @@ His school, Jōdo Shinshū, is one of the largest in Japan. Its priests marry, a
 
 Believers answer in several ways. For many he is as real as anyone, and the Pure Land is a real place. For others the story is the form that wisdom and compassion take so that human beings can relate to them. Shinran himself wrote that ultimate reality has no form or colour, and that it appears as Amida in order to let us know it. In China it was common to say that the Pure Land is one's own purified mind, *and* to look forward to going there.
 
-It resembles Christianity, and visitors have noticed this since the 16th century. There is faith, grace and a saviour. But Amida did not make the world, does not judge it, and was once an ordinary person. The goal is not to be with him for ever, but to become what he is.
+It resembles Christianity, and visitors have noticed this since the 16th century. There is faith, grace and a saviour. But Amida did not make the world, does not judge it, and was once a human being. The goal is not to be with him for ever, but to become what he is.
 
 ## Beside Zen
 

@@ -80,7 +80,7 @@ It is. "They all lead to the same place" is a pleasant thing to say, and many Bu
 
 **"Skilful means" can be condescending.** It usually comes with a ranking, in which my school has the full truth and yours is a kindness to beginners.
 
-**Some teachings come close to the edge.** Statements about an eternal [buddha-nature](/library/buddha-nature/) sound a good deal like the soul that the Buddha is supposed to have denied. In every century there have been Buddhists who said so. In the 1980s two Sōtō scholars argued that much of Japanese Buddhism, Zen included, was not Buddhism at all.
+**Some teachings come close to the edge.** Statements about an eternal [buddha-nature](/library/buddha-nature/) sound a good deal like the soul that the Buddha is supposed to have denied. Buddhists have been saying so for a very long time. In the 1980s two Sōtō scholars argued that much of Japanese Buddhism, Zen included, was not Buddhism at all.
 
 **Scholars are cautious.** Some prefer to speak of "Buddhisms". You could compare it to a family. No single feature is shared by everybody, but this one has the grandmother's nose, and that one has the uncle's laugh, and you can see that they are related.
 
@@ -92,6 +92,6 @@ What about Zen, with its slaps and its burnt statues? It passes, but only when i
 
 ## One answer
 
-So how can they be so different and still be Buddhism? Not because everyone believes the same things. They do not. They share an ancestor, a community that has been handed on from person to person, a diagnosis, and a direction. They look back to the same man under the same tree. They agree that the trouble lies in how we hold on, that it is not necessary, and that something can be done.
+So how can they be so different and still be Buddhism? Not because everyone believes the same things. They share an ancestor, a community that has been handed on from person to person, a diagnosis, and a direction. They look back to the same man under the same tree. They agree that the trouble lies in how we hold on, that it is not necessary, and that something can be done.
 
 And they agree, for the most part, that Buddhism is not the point. It is a finger and not the moon, a raft and not the shore. It would be odd if a tradition that says such things about itself had come in only one shape.

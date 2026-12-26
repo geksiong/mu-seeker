@@ -21,7 +21,7 @@ read:
     url: https://en.wikipedia.org/wiki/Hakuin_Ekaku
 ---
 
-Every Rinzai teacher in Japan today traces their line through one man: Hakuin Ekaku (1686 to 1769), the priest of a poor temple in a village below Mount Fuji. If you do koan practice, sit with your attention in the lower belly, or have heard of the sound of one hand, you have met his work. He is also one of the few old Zen masters whom we can know as a person, because he wrote a great deal about himself and hid very little.
+Nearly every Rinzai teacher in Japan today traces their line through one man: Hakuin Ekaku (1686 to 1769), the priest of a poor temple in a village below Mount Fuji. If you do koan practice, sit with your attention in the lower belly, or have heard of the sound of one hand, you have met his work. He is also one of the few old Zen masters whom we can know as a person, because he wrote a great deal about himself and hid very little.
 
 Much of what follows is from his own accounts. He liked a good story and his dates do not always agree, so they should be read as teaching as well as history.
 

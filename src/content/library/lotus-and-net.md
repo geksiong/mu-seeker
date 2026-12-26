@@ -41,7 +41,7 @@ In Japan the school became *Tendai*, on Mount Hiei near Kyoto. It took in esoter
 
 ## Huayan: everything is in everything
 
-This school grew out of the *Flower Garland Sutra*, a vast and dazzling scripture. Its best teacher was Fazang (643 to 712), who had to explain it to the Empress Wu. The story goes that he pointed to a golden lion in the palace. The gold is the principle, he said, and the lion is the appearance. There is no lion apart from the gold. Every hair of the lion is all gold.
+This school grew out of the *Flower Garland Sutra*, a vast and dazzling scripture. Its best-known teacher was Fazang (643 to 712), who had to explain it to the Empress Wu. The story goes that he pointed to a golden lion in the palace. The gold is the principle, he said, and the lion is the appearance. There is no lion apart from the gold. Every hair of the lion is all gold.
 
 Then he had a room lined with mirrors on all sides, above and below, and put a statue of the Buddha and a torch in the middle. In each mirror was the Buddha, and in each the reflection of all the other mirrors, without end.
 
@@ -63,16 +63,14 @@ Nichiren (1222 to 1282) was a fisherman's son who studied on Mount Hiei. Japan w
 
 **What they hope for.** To change their own lives, and through them the world. It is quite acceptable to chant for a job or for your health. Desire is not an obstacle. It is fuel. In trying to change your circumstances you find that you have to change yourself.
 
-Several modern movements come from here, above all Soka Gakkai, with millions of members around the world. It has no priests of its own since a bitter split in 1991. It has done a great deal for peace and education. It has also been criticised for aggressive recruiting in the past, and for its closeness to a political party in Japan.
+Several modern movements come from here, above all Soka Gakkai, with millions of members around the world. It has no priests of its own since a bitter split in 1991. It runs schools and a university, and campaigns for peace. It has also been criticised for aggressive recruiting in the past, and for its closeness to a political party in Japan.
 
 Nichiren is the reason why "all Buddhists respect each other's paths" is not quite true. He said that Pure Land leads to hell, that Zen is the work of devils, and that Shingon ruins the nation. He believed that people's lives depended on it.
 
 ## Beside Zen
 
-From **Tiantai** Zen took its sitting instructions, the habit of balancing calm and insight, and the confidence that buddhahood is here in the ordinary mind.
+From **Tiantai** Zen took much of its sitting instruction, the habit of balancing calm and insight, and the confidence that buddhahood is here in the ordinary mind.
 
-From **Huayan** it took a way of seeing. When a teacher answers the deepest question with "the cypress in the courtyard", one tree is being allowed to be everything.
+From **Huayan** it took a way of seeing. When a teacher answers the deepest question with "the cypress in the courtyard", you can hear it as one tree being allowed to be everything.
 
 With **Nichiren** it shares more than either would like: one simple act, whole-heartedly, and awakening in this body.
-
-And Zen has a question for all three. This is a wonderful system. Who is looking at it?

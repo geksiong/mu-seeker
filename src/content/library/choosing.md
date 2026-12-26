@@ -31,7 +31,7 @@ He was not simply being loyal to his school. In the same text he complains about
 
 Later teachers have often made the point with a picture. If you want water, dig one deep well, not ten shallow ones. There are good reasons behind it.
 
-- **Every practice becomes boring or uncomfortable.** This is generally where it starts to work. If you change at that point, you will always be a beginner, with a wide knowledge of beginnings.
+- **Every practice becomes boring or uncomfortable.** This is often where it starts to work. If you change at that point, you will always be a beginner, with a wide knowledge of beginnings.
 - **The one who chooses is part of the problem.** If I pick from each tradition what suits me, then "what suits me" is never questioned.
 - **Instructions contradict each other.** "Note each sensation as it arises" and "do not do anything with what arises" are both good advice. You cannot follow both in the same half hour.
 
@@ -67,11 +67,11 @@ So the traditional answer might be put like this: be broad in what you learn and
 
 ## When another school can really help
 
-Zen leaves a lot unsaid. There are times when a Zen student should look next door, and a good Zen teacher will send you there.
+Zen leaves a lot unsaid. There are times when a Zen student should look next door, and a good Zen teacher may well send you there.
 
 **You do not know the basics.** Zen texts take the four noble truths, the [precepts](/library/precepts/) and the [teachings on non-self](/library/nonself/) for granted. The [early discourses](/library/early/) and Theravada teachers explain them step by step.
 
-**Your mind will not settle at all.** "Just sit" can be useless advice for a very scattered mind. A few months of careful breath meditation in the Theravada style is an excellent foundation, and nobody will think less of you.
+**Your mind will not settle at all.** "Just sit" can be useless advice for a very scattered mind. A few months of careful breath meditation in the Theravada style is an excellent foundation.
 
 **You are hard on yourself, or cold to others.** Zen can be used to become a very calm person who does not feel much. The Theravada practice of loving-kindness, or the Tibetan practice of exchanging yourself with others, works on this directly.
 

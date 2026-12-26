@@ -72,7 +72,7 @@ Protection has its place too. Monks chant *parittas*, protective discourses, at 
 
 ## Beside Zen
 
-Both sit, watch, and find no owner. An old forest monk and an old Zen teacher often sound like brothers.
+Both sit, watch, and find no owner. An old forest monk and an old Zen teacher can sound very alike.
 
 The great difference is in how they see time. In Theravada there is a path, and you are at some point on it. You are not yet free, and you may be one day. Zen says that what you are looking for is what is looking. A Theravadin may reply that this sounds very fine, and ask how your temper is.
 

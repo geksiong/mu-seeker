@@ -57,7 +57,7 @@ You are not expected to come up with an answer. What matters is the *doubt*, a w
 
 Twice a year, in winter and in summer, Korean meditation halls close their gates for three months. The monks or nuns inside sit for many hours a day, commonly fifty minutes at a time with ten minutes of walking. In between they are free to travel, and may choose a different monastery for the next season.
 
-Robert Buswell, who lived this life in the 1970s, points out that the meditators are supported by everyone else: cooks, administrators, scholars and lay donors. They do very little manual work, so the picture of the Zen monk with a hoe does not fit here. (See [Work and ordinary life](/library/work/).) He found them disciplined, kind and mostly rather conventional people. Few of them shouted.
+Robert Buswell, who lived this life in the 1970s, points out that the meditators are supported by everyone else: cooks, administrators, scholars and lay donors. They do very little manual work, so the picture of the Zen monk with a hoe does not fit here. (See [Work and ordinary life](/library/work/).) He found them disciplined, kind and mostly rather conventional people.
 
 Korean Seon has survived a great deal. A Confucian dynasty restricted Buddhism for five hundred years. In the 1590s monks formed armies to resist a Japanese invasion. Under Japanese rule, from 1910 to 1945, monks were pressed to marry as Japanese priests did, and after liberation the struggle between married and celibate monks was bitter and sometimes violent. The largest order today, the Jogye, is celibate. It has a large and well-organised community of nuns with its own colleges and meditation halls. One of the most influential modern teachers was a nun, Daehaeng (1927 to 2012), who taught lay people to entrust everything to what she called their own foundation.
 
@@ -65,7 +65,7 @@ Korean Seon has survived a great deal. A Confucian dynasty restricted Buddhism f
 
 In the West, Korean Zen is known mostly through Seung Sahn (1927 to 2004), who arrived in the United States in 1972 and repaired washing machines in a laundromat while he learned English. His English stayed short, and he made a teaching out of it: "Only don't know." His Kwan Um School has centres in many countries.
 
-In the late 1980s it became known that he had had [sexual relationships with students](https://info-buddhism.com/Encountering_the_Shadow_in_Buddhist_America_Katy-Butler.html), although he was understood to be a celibate monk, and he [admitted it](https://en.wikipedia.org/wiki/Seungsahn). Some students left. The school later adopted an ethics policy. The advice on teachers in [Starting to sit](/library/starting/) applies to every tradition, and to the charming ones most of all.
+In the late 1980s it became known that he had had [sexual relationships with students](https://info-buddhism.com/Encountering_the_Shadow_in_Buddhist_America_Katy-Butler.html), although he was understood to be a celibate monk, and he [admitted it](https://en.wikipedia.org/wiki/Seungsahn). Some students left. The school later adopted an ethics policy. The advice on teachers in [Starting to sit](/library/starting/) applies to every tradition.
 
 ## Vietnam
 
@@ -85,7 +85,7 @@ The people in the book are not all inventions, however, and neither is their poe
 > Do not say that when spring is over all the flowers are gone.\
 > Last night, in the courtyard in front, a branch of plum.
 
-He died soon afterwards. Most Vietnamese people know this poem from school.
+He died soon afterwards. The poem is still well known in Vietnam.
 
 ### The emperor on the mountain
 
@@ -125,10 +125,10 @@ If you know only the Japanese forms, these cousins are a useful correction.
 - **Zen need not be spare.** Korean halls are painted in brilliant colours, and Vietnamese temples are full of flowers, incense and families.
 - **One question may be enough.** You do not have to collect koans.
 - **Study and sitting can be friends.** This was Jinul's whole life.
-- **The world is not a distraction.** Two of the clearest voices here, an emperor and a peace worker, found their Zen in the middle of a war.
+- **The world is not a distraction.** Two of the clearest voices here, an emperor and a peace worker, had lived through war.
 
 ## Try it
 
 Take Jinul's method for ten minutes. Sit, and let the breath settle. Then ask, silently, "What is this?" You are not asking about an object. Ask about whatever is aware just now. Do not answer. When an answer comes, and it will, let it go by and ask again, with real curiosity.
 
-If all you find is that you don't know, stay there. In Korea that is not where the practice fails. It is where it starts. The sit called [Who is hearing?](/sit/who/) works in much the same way.
+If all you find is that you don't know, stay there. In Korean practice, that is where it starts. The sit called [Who is hearing?](/sit/who/) works in much the same way.

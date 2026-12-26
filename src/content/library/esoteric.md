@@ -28,7 +28,7 @@ read:
 
 A Tibetan monk sits with closed eyes. In his imagination everything has dissolved into empty space. Out of the space comes a syllable made of light, and out of the syllable a figure, sixteen years old, white as snow, with four arms. It is the bodhisattva of compassion. The monk is not looking at this figure. He *is* it. From its heart, light goes out to every suffering being, and he repeats: *om mani padme hum*. After an hour the palace, the figure and the light all melt back into space. He gets up and has breakfast.
 
-This is the Buddhism that looks least like Buddhism. It is called *Vajrayana*, the "diamond" or "thunderbolt" vehicle, and also tantra, or esoteric Buddhism. It arose in India from about the 7th century. It reached China in the 8th century, and from there Kūkai took it to Japan. It survives mainly in Tibet, the Himalayas and Mongolia, and in Japan in the Shingon school and parts of Tendai.
+To many outsiders this is the Buddhism that looks least like Buddhism. It is called *Vajrayana*, the "diamond" or "thunderbolt" vehicle, and also tantra, or esoteric Buddhism. It arose in India from about the 7th century. It reached China in the 8th century, and from there Kūkai took it to Japan. It survives mainly in Tibet, the Himalayas and Mongolia, and in Japan in the Shingon school and parts of Tendai.
 
 ## What they believe
 
@@ -68,7 +68,7 @@ A Tibetan student does not begin with exotic deities. The normal order is roughl
 
 1. **The ordinary foundations.** Reflect on how rare this life is, on death, on cause and effect, and on the failure of worldly success to satisfy.
 2. **Training in compassion.** This includes *tonglen*. As you breathe in, you take in somebody's pain. As you breathe out, you send them relief. It reverses the habit of a lifetime.
-3. **The preliminaries**, *ngöndro*. A hundred thousand full-length prostrations, a hundred thousand recitations of a purifying mantra, a hundred thousand offerings, a hundred thousand prayers to join one's mind with the teacher's. It usually takes years. By the end, your opinion of yourself has been given a good beating.
+3. **The preliminaries**, *ngöndro*. A hundred thousand full-length prostrations, a hundred thousand recitations of a purifying mantra, a hundred thousand offerings, a hundred thousand prayers to join one's mind with the teacher's. It usually takes years.
 4. **Empowerment.** A teacher introduces you to a particular deity and gives permission to practise.
 5. **Deity yoga.** First comes the *generation stage*. You dissolve your ordinary self-image in emptiness and appear as the deity, vivid but transparent, like a rainbow. Then comes the *completion stage*, which works with subtle energies in the body and ends in formless meditation.
 
@@ -108,7 +108,7 @@ The custom began in the Kagyu school with the Karmapas. The second of them, in t
 
 **The Dalai Lama** is the most famous. A Mongol ruler gave the title to a Gelug teacher in 1578. *Dalai* is Mongolian for "ocean". It was applied backwards to his two predecessors, so the first to hold the name counts as the third. The fifth became ruler of Tibet in 1642. The present one, the fourteenth, was recognised as a small child in the 1930s and has lived in exile in India since 1959. He is considered an appearance of Avalokiteshvara. He is not a pope, and is not even formally the head of his own school.
 
-You need not believe in rebirth to see what the system did. It was a way to pass on authority and property without families, in a country where the great teachers were often celibate. It could pick a gifted child from a poor home. It could also be bent by powerful families, and it left gaps of twenty years while a child grew up, which regents enjoyed. Tibetans have criticised it themselves, the present Dalai Lama among them.
+You need not believe in rebirth to see what the system did. It was a way to pass on authority and property without families, in a country where the great teachers were often celibate. It could pick a gifted child from a poor home. It could also be bent by powerful families, and it left gaps of twenty years while a child grew up and regents ruled. Tibetans have criticised it themselves, the present Dalai Lama among them.
 
 It is a matter of state as well. In 1995 the Dalai Lama recognised a six-year-old boy as the Panchen Lama, the second figure of the Gelug school. The Chinese authorities took the child away and appointed another, and he [has not been seen in public since](https://en.wikipedia.org/wiki/11th_Panchen_Lama_controversy). Chinese officials [have said](https://en.wikipedia.org/wiki/Gedhun_Choekyi_Nyima) that he lives a normal life and does not wish to be disturbed. Who will choose the next Dalai Lama is openly disputed between Beijing and the Tibetans in exile.
 

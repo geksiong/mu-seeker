@@ -17,7 +17,7 @@ read:
 
 Zen books like to say that Zen is "a special transmission outside the scriptures", as if the other schools were busy with books and rituals while Zen kept the real thing. Every school has a story in which it comes out on top. This page puts them next to each other. Each has an article of its own, told as far as possible from the inside.
 
-Four questions are asked of each. What is in the way? What do you hope for? Who does the work? And what would you be doing on a Tuesday evening?
+Four questions are asked of each. What is in the way? What do you hope for? Who does the work? And what would you be doing on an ordinary Tuesday?
 
 ## Theravada
 
