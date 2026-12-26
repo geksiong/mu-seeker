@@ -13,7 +13,9 @@ npm run build      # make the finished site in dist/
 npm run preview    # look at the finished site
 ```
 
-`dist/` can go on any static host. For a subfolder, such as GitHub Pages: `BASE=/mu-seeker npm run build`. Offline use and installing on a phone need HTTPS.
+The site is at <https://geksiong.github.io/mu-seeker/>. Every push to `main` is tested and then published there by `.github/workflows/publish.yml`.
+
+`dist/` can also go on any other static host. For a subfolder, such as GitHub Pages: `BASE=/mu-seeker npm run build`. Offline use and installing on a phone need HTTPS.
 
 ## Where things are
 
