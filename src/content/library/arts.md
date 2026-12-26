@@ -37,7 +37,17 @@ Subjects were often comic: Bodhidharma glaring, a fat laughing monk with a sack,
 
 One of the most loved paintings is attributed to the 13th-century Chinese monk Muqi: six persimmons in a row, and nothing else. There is no lesson. Each fruit is exactly itself, and the space around them seems to be part of what is painted.
 
-The **circle**, *ensō*, is drawn with one or two strokes. It has been read as emptiness, completeness, the moon or a rice cake. Hakuin and Sengai both enjoyed the last. The one that opens this app is never the same twice, and is never quite closed.
+## The circle
+
+The *ensō*, which simply means "circle shape", is drawn with one or two strokes of the brush. It is probably the most familiar image in Zen, and it began as a way of teaching.
+
+Chinese masters drew circles in the air or on the ground, long before anyone hung one on a wall. Tradition traces the custom to Huizhong, the National Teacher, in the 8th century, and says that a set of his circle figures came down to Yangshan, who read it and burned it. When his teacher objected, he wrote it all out again from memory. In the [koan](/library/koans/) collection called the *Blue Cliff Record*, three friends are on their way to visit Huizhong. Nanquan draws a circle on the road and says: if you can speak, we will go on. One friend sits down in it. The other curtsies. Then we will not go, says Nanquan.
+
+What does it mean? An old Chinese poem, *Trust in Mind*, says that the way is round like vast space, with nothing lacking and nothing left over. So the circle can be read as completeness, and just as well as [emptiness](/library/emptiness/), since there is nothing in it. It is the eighth of the [ox-herding pictures](/library/oxherding/). It is also often the moon, an old image of awakening. Some painters leave a gap and others close the ring. People have explained the difference in many ways, and there is no official key.
+
+Painters often add a few words, which may take the solemnity away again. Beside one of his circles Sengai wrote: eat this, and have a cup of tea. The great symbol of the absolute is a bun.
+
+The circle that opens this app is never the same twice, and is never quite closed.
 
 ## Tea
 

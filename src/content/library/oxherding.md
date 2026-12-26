@@ -40,7 +40,7 @@ The ox is usually explained as your true nature, or the mind. Ask yourself from 
 
 **7. The ox forgotten, the person remains.** He sits at home in the moonlight. There is no ox. It was only ever a way of speaking about something that was never apart from him. Methods can be put down. But someone is still sitting there being content, and that is a subtle place to get stuck.
 
-**8. Ox and person both forgotten.** An empty circle. No seeker, nothing sought, no holiness, no delusion. This is the emptiness of the [Heart Sutra](/library/heart/), and the reason that Zen artists brush the *ensō*. Several earlier series stop here, as if this were the goal.
+**8. Ox and person both forgotten.** An empty circle. No seeker, nothing sought, no holiness, no delusion. This is the emptiness of the [Heart Sutra](/library/heart/), and one of the best-known relatives of the [*ensō*](/library/arts/#the-circle), the brushed circle of Zen art. Zen teachers were already drawing circles before Kuoan. Several earlier series stop here, as if this were the goal.
 
 **9. Returning to the source.** A flowering branch, a stream, birds. No person appears in the picture, but the world does. The river flows of itself, the flowers are red of themselves. Emptiness turns out to be this.
 
