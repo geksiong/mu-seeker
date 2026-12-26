@@ -28,7 +28,7 @@ This was not always a Buddhist idea. In India monks lived on alms, and their rul
 
 Zen tells of a change, and connects it with Baizhang, who died in 814. He is supposed to have written the first rules for a Zen monastery, under which everybody worked, the teacher included. The story goes that when he was old his students felt sorry for him and hid his tools. He could not find them, and he did not eat. "A day without work," he said, "is a day without food." They gave the tools back.
 
-Historians are cautious. The surviving rules are later, and many Zen monasteries were large landowners with tenants and servants. But the ideal was real, and it shaped the tradition. The word for this communal work is *samu* in Japanese. It is a normal part of the day in any Zen monastery or retreat, alongside sitting and chanting, and it is done in the same spirit.
+Historians are cautious. The surviving rules are later, and many Zen monasteries were large landowners with tenants and servants. But the ideal was real, and it shaped the tradition. The word for this communal work is *samu* in Japanese. It is a normal part of [the day in any Zen monastery](/library/monastery/) or retreat, alongside sitting and chanting, and it is done in the same spirit.
 
 ## The old cook
 
