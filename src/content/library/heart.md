@@ -86,7 +86,7 @@ This is the most widely chanted text in Zen, and in much of East Asian Buddhism.
 
 ## Who is speaking to whom
 
-Avalokiteshvara is the bodhisattva of compassion, known as Guanyin in China and Kannon in Japan. Shariputra was one of the Buddha's chief disciples and, in the early texts, the greatest expert in analysis. So this is compassion explaining wisdom to the analyst. The casting tells you something before a word of doctrine is spoken: seeing that things are empty is not a cold act.
+Avalokiteshvara is the bodhisattva of compassion, known as Guanyin in China and Kannon in Japan. Shariputra was one of the Buddha's chief disciples and, in the early texts, the greatest expert in analysis. So this is compassion explaining wisdom to the analyst. Seeing that things are empty is not a cold act.
 
 ## "All five aggregates are empty"
 
@@ -94,7 +94,7 @@ The [early discourses](/library/early/) break a person down into five processes 
 
 ## "Form is emptiness, emptiness is form"
 
-The first half says that solid-seeming things have no separate existence. If it stopped there you might go looking for emptiness behind or beneath the world. The second half closes that door. Emptiness is not somewhere else. It is only ever the emptiness *of* this cup, this face, this pain. There is no need to leave the ordinary world to find it, and no way to.
+The first half says that solid-seeming things have no separate existence. If it stopped there you might go looking for emptiness behind or beneath the world. The second half closes that door. Emptiness is only ever the emptiness *of* this cup, this face, this pain. There is no need to leave the ordinary world to find it, and no way to.
 
 ## "Not born and not destroyed"
 
@@ -104,22 +104,22 @@ If a wave is nothing apart from water, was anything new created when it rose, or
 
 This passage works through the main teachings of early Buddhism one at a time: the five aggregates, the six senses and their objects, the eighteen elements, the twelve links of dependent arising, and the four noble truths. A Buddhist hearing this for the first time would have felt the floor go. Everything they had been taught to rely on is being negated.
 
-It is not saying that the teachings were wrong. It says they too are empty: tools that work because of conditions, not final realities. A raft is not less useful for being a raft. "No attainment" is the last one to go, because the wish to acquire enlightenment is the subtlest form of holding on.
+It is not saying that the teachings were wrong. It says they too are empty: tools that work because of conditions, not final realities. "No attainment" is the last one to go, because the wish to acquire enlightenment is the subtlest form of holding on.
 
 ## "Because there is nothing to attain"
 
-Here the sutra turns from negation to its result: a mind without hindrance and without fear. If there is no separate self to be defended, and nothing that must be got in order to be complete, then what is there to be afraid of? This is the practical centre of the text. Everything before it was clearing the way.
+Here the sutra turns from negation to its result: a mind without hindrance and without fear. If there is no separate self to be defended, and nothing that must be got in order to be complete, then what is there to be afraid of? This is the practical centre of the text.
 
 ## The mantra
 
 The closing Sanskrit is usually left untranslated. Roughly, it means "gone, gone, gone across, gone completely across, awakening, hail". Having taken every concept away, the text ends with something you can only voice.
 
-This is not decoration. The sutra calls perfect wisdom a mantra four times over, and the text has for most of its history been chanted for its power as much as studied for its meaning. Zen temples chant it, and other dharanis too, every day. [Mantras and dharanis](/library/mantra/) looks at the grammar, at what such things are for, and at how Zen explains using them.
+The sutra calls perfect wisdom a mantra four times over, and the text has for most of its history been chanted for its power as much as studied for its meaning. Zen temples chant it, and other dharanis too, every day. [Mantras and dharanis](/library/mantra/) looks at the grammar, at what such things are for, and at how Zen explains using them.
 
 ## Where it came from
 
-The sutra belongs to the large Perfection of Wisdom literature, and part of it matches a passage in one of the longer sutras almost word for word. In 1992 the scholar Jan Nattier argued that the short text was put together in China and then translated back into Sanskrit. Some scholars have been persuaded and others have rejected this strongly. The oldest dated copy known is a stone inscription from 661. If Nattier is right, the best-known Indian sutra in Zen is itself partly Chinese. That would take nothing from what it says.
+The sutra belongs to the large Perfection of Wisdom literature, and part of it matches a passage in one of the longer sutras almost word for word. In 1992 the scholar Jan Nattier argued that the short text was put together in China and then translated back into Sanskrit. Some scholars have been persuaded and others have rejected this strongly. The oldest dated copy known is a stone inscription from 661. If Nattier is right, the best-known Indian sutra in Zen is itself partly Chinese.
 
 ## How to use it
 
-Read it aloud once a day for a week. Do not try to understand it all. Notice which "no" bothers you the most. That is probably where you are holding on.
+Read it aloud once a day for a week. Do not try to understand it all. Notice which "no" bothers you the most.

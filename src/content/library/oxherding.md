@@ -40,7 +40,7 @@ The ox is usually explained as your true nature, or the mind. Ask yourself from 
 
 **7. The ox forgotten, the person remains.** He sits at home in the moonlight. There is no ox. It was only ever a way of speaking about something that was never apart from him. Methods can be put down. But someone is still sitting there being content, and that is a subtle place to get stuck.
 
-**8. Ox and person both forgotten.** An empty circle. No seeker, nothing sought, no holiness, no delusion. This is the emptiness of the [Heart Sutra](/library/heart/), and one of the best-known relatives of the [*ensō*](/library/arts/#the-circle), the brushed circle of Zen art. Zen teachers were already drawing circles before Kuoan. Several earlier series stop here, as if this were the goal.
+**8. Ox and person both forgotten.** An empty circle. No seeker, nothing sought, no holiness, no delusion. This is the emptiness of the [Heart Sutra](/library/heart/), and one of the best-known relatives of the [*ensō*](/library/arts/#the-circle), the brushed circle of Zen art. Several earlier series stop here, as if this were the goal.
 
 **9. Returning to the source.** A flowering branch, a stream, birds. No person appears in the picture, but the world does. The river flows of itself, the flowers are red of themselves. Emptiness turns out to be this.
 
@@ -52,6 +52,6 @@ If the series ended with the circle, Zen would be a way out of the world. Kuoan'
 
 ## How to use the pictures
 
-They describe a direction. They are not a ranking of people. Most practitioners recognise several at once: tame on Monday, back in the long grass by Thursday. The useful question is not "Which stage am I at?" but "What is this week's ox doing?"
+They describe a direction, and do not rank people. Most practitioners recognise several at once: tame on Monday, back in the long grass by Thursday. The useful question is not "Which stage am I at?" but "What is this week's ox doing?"
 
 This app is named for the figure in the first picture, and its circle is the eighth.

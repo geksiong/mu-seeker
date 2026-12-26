@@ -63,4 +63,4 @@ There is also a caution. In clinical *depersonalisation* people feel unreal or d
 
 ## Why bother?
 
-Because so much energy goes into defending this someone. If you look closely at an insult, there is a sound, a tightness in the chest, a rush of thoughts. What exactly was injured? Seeing this even once does not turn you into a saint, but it loosens something. The point of the teaching is not to win an argument about metaphysics. It is to suffer less, and to have more attention left over for other people.
+Because so much energy goes into defending this someone. If you look closely at an insult, there is a sound, a tightness in the chest, a rush of thoughts. What exactly was injured? Seeing this even once does not turn you into a saint, but it loosens something. The point of the teaching is to suffer less, and to have more attention left over for other people.

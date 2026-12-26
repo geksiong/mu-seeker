@@ -34,7 +34,7 @@ Tradition sorts it into three kinds.
 - **The pain of change.** A good evening ends. While it lasts, some part of you already knows this.
 - **The unease of being put together.** The self has to be kept up all the time, like a tent in the wind. Even when nothing is wrong there is a low background effort.
 
-This is not pessimism. He does not say that life is nothing but suffering. He says that suffering is there, and asks you to look at it before you try to escape. A doctor who names the illness is not being gloomy.
+This is not pessimism. He does not say that life is nothing but suffering. He says that suffering is there, and asks you to look at it before you try to escape.
 
 ## 2. It has an origin
 
@@ -85,7 +85,7 @@ The path has eight parts. They are not steps to be done in order. They are more 
 
 ### Conduct
 
-**Right speech.** Not lying, not setting people against each other, not being harsh and not chattering uselessly. The last one is usually a surprise.
+**Right speech.** Not lying, not setting people against each other, not being harsh and not chattering uselessly.
 
 **Right action.** Not killing, not stealing and no sexual misconduct. These are part of the [precepts](/library/precepts/).
 

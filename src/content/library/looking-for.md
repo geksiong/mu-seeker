@@ -15,7 +15,7 @@ read:
     note: Short talks by the Sōtō priest who founded the San Francisco Zen Center. He comes back again and again to practising without an idea of gain.
 ---
 
-Nobody opens an app about Zen by accident. Something brought you, even if it was only an idle evening. It is worth asking what, because the old teachers asked it too. "Where do you come from?" and "What do you want?" were often the first things a new arrival heard, and they were not small talk.
+Nobody opens an app about Zen by accident. Something brought you, even if it was only an idle evening. It is worth asking what, because the old teachers asked it too. "Where do you come from?" and "What do you want?" were often the first things a new arrival heard.
 
 ## What people come for
 
@@ -42,7 +42,7 @@ It takes them seriously, and it rarely delivers them in the form that was ordere
 
 **If you want a better self,** Zen will ask to see the present one. This turns out to be harder than it sounds. You can [try it](/inquire/self/).
 
-**If you don't know,** you may be the best prepared of all.
+**If you don't know,** that will do to begin with.
 
 ## So is there a goal?
 
@@ -72,8 +72,6 @@ The [ox-herding pictures](/library/oxherding/) tell the same story. A boy looks 
 
 Perhaps, then, this is as near as one can get in a sentence. The seeker is looking for something that is missing. Zen looks into the sense that something is missing.
 
-That is a sentence, however, and will not do the looking for you.
-
 ## Try it
 
 Sit down for five minutes and ask: *what do I want?* Let an answer come. It might be "to be less anxious", or "lunch". Do not judge it. Then ask what you would have if you got that. And then the same again.
@@ -82,4 +80,4 @@ After a few rounds the answers tend to become simpler, and then to run out. Stay
 
 If this brings up more than you expected, stop, and do something ordinary. The question will keep.
 
-If you use the [timer](/sit/timer/), there is room for a few words at the end, and they are kept in your [journal](/journal/). Write down today's answer and look at it again in a year. Not to see if you got it. To see if you still want it.
+If you use the [timer](/sit/timer/), there is room for a few words at the end, and they are kept in your [journal](/journal/). Write down today's answer and look at it again in a year, to see whether you still want it.
